@@ -1,0 +1,1981 @@
+customer_id,store_name,transaction_date,product_name,quantity,unit_price,bill_amount,discount_amount,final_bill_amount
+9998,FamilyFood Express,15-07-2025,Apples,5,5.64,28.2,0,28.2
+9984,FamilyFood Express,10/2/2025,Cheese,4,2.31,9.24,3.56,5.68
+9977,FamilyFood Express,15-05-2025,Cereal,2,1.19,2.38,0.24,2.14
+9976,FamilyFood Express,18-07-2024,Potatoes,1,1.18,1.18,1.07,0.11
+9972,FamilyFood Express,8/7/2025,Carrots,2,10.11,20.22,4.04,16.18
+9967,FamilyFood Express,28-10-2024,Salmon,3,24.83,74.49,14.9,59.59
+9955,FamilyFood Express,7/12/2023,Cheese,2,13.14,26.28,3.94,22.34
+9954,FamilyFood Express,19-03-2025,Carrots,4,19.6,78.4,4.29,74.11
+9954,FamilyFood Express,20-08-2024,Eggs,3,23.75,71.25,7.12,64.13
+9951,FamilyFood Express,18-01-2025,Rice,5,2.84,14.2,2.13,12.07
+9950,FamilyFood Express,8/5/2024,Orange Juice,5,16.6,83,0,83
+9947,FamilyFood Express,19-04-2025,Bread,1,23.29,23.29,4.66,18.63
+9945,FamilyFood Express,25-04-2024,Bananas,1,5.81,5.81,0.58,5.23
+9939,FamilyFood Express,24-12-2023,Milk,3,8.94,26.82,0,26.82
+9938,FamilyFood Express,18-03-2024,Eggs,5,13.12,65.6,6.56,59.04
+9935,FamilyFood Express,13-10-2023,Orange Juice,5,8.66,43.3,1.5,41.8
+9928,FamilyFood Express,27-06-2024,Salmon,2,8.67,17.34,0,17.34
+9920,FamilyFood Express,1/7/2024,Bread,1,1.73,1.73,3.47,-1.74
+9903,FamilyFood Express,25-05-2024,Carrots,1,24.56,24.56,1.85,22.71
+9901,FamilyFood Express,17-09-2024,Onions,5,29.16,145.8,2.54,143.26
+9900,FamilyFood Express,3/2/2025,Orange Juice,3,12.23,36.69,0,36.69
+9899,FamilyFood Express,27-05-2024,Bananas,5,21.67,108.35,21.67,86.68
+9898,FamilyFood Express,7/5/2025,Bread,4,8.1,32.4,3.12,29.28
+9897,FamilyFood Express,17-10-2024,Carrots,5,23.71,118.55,23.71,94.84
+9897,FamilyFood Express,8/8/2024,Onions,3,26.98,80.94,0,80.94
+9889,FamilyFood Express,30-07-2024,Rice,3,27.7,83.1,3.17,79.93
+9883,FamilyFood Express,23-09-2023,Bread,3,18.63,55.89,8.38,47.51
+9882,FamilyFood Express,19-03-2024,Bread,2,6.7,13.4,3.5,9.9
+9882,FamilyFood Express,17-12-2024,Carrots,3,4.74,14.22,3.47,10.75
+9864,FamilyFood Express,3/9/2023,Onions,4,8.35,33.4,0,33.4
+9856,FamilyFood Express,20-04-2024,Apples,1,13.13,13.13,0,13.13
+9856,FamilyFood Express,17-05-2025,Onions,3,27.53,82.59,0,82.59
+9850,FamilyFood Express,27-06-2024,Cheese,3,23.79,71.37,10.71,60.66
+9850,FamilyFood Express,17-02-2024,Tomatoes,4,14.73,58.92,11.78,47.14
+9849,FamilyFood Express,8/10/2023,Tomatoes,4,6.38,25.52,4.09,21.43
+9843,FamilyFood Express,16-05-2025,Carrots,4,23.98,95.92,0,95.92
+9843,FamilyFood Express,22-01-2024,Pasta,3,19.05,57.15,5.71,51.44
+9837,FamilyFood Express,17-06-2025,Milk,2,14.35,28.7,3.66,25.04
+9837,FamilyFood Express,16-09-2023,Pasta,3,25.99,77.97,4.1,73.87
+9835,FamilyFood Express,18-11-2023,Bananas,5,28.03,140.15,0,140.15
+9835,FamilyFood Express,15-03-2025,Ground Beef,2,27.33,54.66,1.24,53.42
+9834,FamilyFood Express,17-11-2023,Tomatoes,2,15.35,30.7,4.86,25.84
+9830,FamilyFood Express,27-02-2024,Yogurt,5,14.71,73.55,0,73.55
+9827,FamilyFood Express,15-12-2023,Tomatoes,4,12.6,50.4,7.56,42.84
+9824,FamilyFood Express,4/3/2024,Orange Juice,1,10.79,10.79,4.4,6.39
+9824,FamilyFood Express,17-08-2024,Rice,4,16.99,67.96,10.19,57.77
+9821,FamilyFood Express,21-01-2025,Onions,3,16.83,50.49,2.94,47.55
+9817,FamilyFood Express,30-03-2025,Milk,5,24.28,121.4,24.28,97.12
+9813,FamilyFood Express,8/8/2024,Cereal,4,7.54,30.16,0,30.16
+9808,FamilyFood Express,19-01-2024,Chicken Breast,2,8.41,16.82,0,16.82
+9807,FamilyFood Express,20-11-2023,Chicken Breast,2,22.67,45.34,0,45.34
+9806,FamilyFood Express,20-04-2025,Bread,5,11.94,59.7,0,59.7
+9804,FamilyFood Express,26-01-2025,Pasta,5,28.88,144.4,2.79,141.61
+9797,FamilyFood Express,12/3/2025,Cheese,2,26.13,52.26,7.84,44.42
+9796,FamilyFood Express,30-12-2023,Cereal,5,8.24,41.2,0,41.2
+9796,FamilyFood Express,10/11/2024,Orange Juice,3,5.71,17.13,2.76,14.37
+9793,FamilyFood Express,13-08-2023,Yogurt,3,26,78,11.7,66.3
+9792,FamilyFood Express,1/12/2023,Milk,3,5.67,17.01,4.54,12.47
+9791,FamilyFood Express,27-09-2024,Tomatoes,2,14.63,29.26,4.39,24.87
+9786,FamilyFood Express,20-07-2024,Milk,3,23.86,71.58,0,71.58
+9785,FamilyFood Express,20-04-2024,Chicken Breast,4,4.87,19.48,1.95,17.53
+9782,FamilyFood Express,19-08-2023,Bananas,3,20.75,62.25,6.23,56.02
+9779,FamilyFood Express,21-03-2025,Ground Beef,5,4.01,20.05,3.01,17.04
+9775,FamilyFood Express,19-02-2025,Yogurt,3,19.46,58.38,0,58.38
+9756,FamilyFood Express,10/6/2024,Rice,2,27.76,55.52,4.02,51.5
+9751,FamilyFood Express,13-11-2023,Eggs,1,11.45,11.45,1.72,9.73
+9751,FamilyFood Express,27-08-2023,Yogurt,3,22.81,68.43,1.41,67.02
+9749,FamilyFood Express,8/2/2024,Potatoes,5,24.52,122.6,24.52,98.08
+9742,FamilyFood Express,28-05-2024,Tomatoes,2,20.94,41.88,6.28,35.6
+9740,FamilyFood Express,18-10-2023,Pasta,1,23.32,23.32,2.33,20.99
+9734,FamilyFood Express,28-04-2024,Carrots,3,20.11,60.33,2.96,57.37
+9728,FamilyFood Express,4/7/2024,Apples,4,28.67,114.68,3.35,111.33
+9727,FamilyFood Express,23-03-2025,Bread,5,19.24,96.2,19.24,76.96
+9725,FamilyFood Express,3/2/2025,Apples,1,27.23,27.23,2.72,24.51
+9715,FamilyFood Express,27-05-2024,Tomatoes,1,22.52,22.52,0,22.52
+9702,FamilyFood Express,14-10-2024,Cereal,3,23.13,69.39,6.94,62.45
+9701,FamilyFood Express,7/12/2023,Eggs,4,2.94,11.76,2.73,9.03
+9700,FamilyFood Express,29-01-2024,Chicken Breast,4,1.19,4.76,0.95,3.81
+9698,FamilyFood Express,30-04-2024,Apples,2,7.85,15.7,1.11,14.59
+9692,FamilyFood Express,23-03-2024,Tomatoes,5,18.85,94.25,18.85,75.4
+9691,FamilyFood Express,17-10-2024,Bread,3,14.09,42.27,4.52,37.75
+9691,FamilyFood Express,21-01-2024,Potatoes,1,4.67,4.67,0.7,3.97
+9689,FamilyFood Express,20-07-2025,Bananas,5,28.48,142.4,0,142.4
+9683,FamilyFood Express,19-11-2023,Salmon,2,8.73,17.46,2.62,14.84
+9666,FamilyFood Express,13-08-2023,Eggs,3,3.35,10.05,1.51,8.54
+9653,FamilyFood Express,20-07-2025,Ground Beef,2,5.25,10.5,2.1,8.4
+9647,FamilyFood Express,30-06-2024,Potatoes,3,26.45,79.35,11.9,67.45
+9645,FamilyFood Express,14-06-2025,Salmon,5,14.62,73.1,10.96,62.14
+9641,FamilyFood Express,27-06-2024,Onions,5,25.72,128.6,3.91,124.69
+9626,FamilyFood Express,5/9/2023,Carrots,3,16.72,50.16,4.96,45.2
+9625,FamilyFood Express,19-02-2024,Eggs,5,12.53,62.65,0,62.65
+9624,FamilyFood Express,18-10-2023,Chicken Breast,5,4.93,24.65,0,24.65
+9618,FamilyFood Express,2/10/2024,Apples,4,19.28,77.12,2.37,74.75
+9617,FamilyFood Express,14-07-2025,Yogurt,4,18.58,74.32,14.86,59.46
+9595,FamilyFood Express,12/11/2024,Tomatoes,3,16.82,50.46,3.6,46.86
+9592,FamilyFood Express,10/4/2024,Milk,1,2.38,2.38,0.36,2.02
+9589,FamilyFood Express,7/12/2024,Tomatoes,4,3.07,12.28,1.84,10.44
+9586,FamilyFood Express,16-09-2024,Potatoes,1,11.81,11.81,1.77,10.04
+9582,FamilyFood Express,25-09-2023,Bread,1,1.1,1.1,0.22,0.88
+9568,FamilyFood Express,11/9/2024,Bananas,3,12.03,36.09,3.61,32.48
+9565,FamilyFood Express,8/4/2024,Pasta,2,22.88,45.76,4.58,41.18
+9561,FamilyFood Express,28-05-2024,Eggs,5,26.49,132.45,26.49,105.96
+9548,FamilyFood Express,24-12-2024,Chicken Breast,5,20.54,102.7,0,102.7
+9543,FamilyFood Express,28-03-2024,Onions,2,2.41,4.82,0,4.82
+9540,FamilyFood Express,17-08-2024,Milk,2,7.12,14.24,2.14,12.1
+9540,FamilyFood Express,25-01-2024,Potatoes,1,29.71,29.71,2.81,26.9
+9537,FamilyFood Express,16-12-2023,Carrots,2,12.08,24.16,3.62,20.54
+9525,FamilyFood Express,15-07-2024,Rice,3,19.07,57.21,4.56,52.65
+9518,FamilyFood Express,25-07-2025,Carrots,2,17.26,34.52,2.51,32.01
+9515,FamilyFood Express,22-06-2024,Yogurt,4,22.5,90,13.5,76.5
+9507,FamilyFood Express,1/3/2024,Onions,3,7.19,21.57,2.36,19.21
+9502,FamilyFood Express,25-12-2024,Eggs,4,27.68,110.72,11.07,99.65
+9501,FamilyFood Express,2/7/2025,Eggs,1,9.55,9.55,1.91,7.64
+9499,FamilyFood Express,13-10-2024,Potatoes,5,1.77,8.85,1.77,7.08
+9486,FamilyFood Express,1/8/2024,Potatoes,2,21.16,42.32,4.23,38.09
+9482,FamilyFood Express,2/6/2024,Cereal,3,7.1,21.3,4.66,16.64
+9482,FamilyFood Express,20-11-2024,Cereal,2,29.62,59.24,8.89,50.35
+9479,FamilyFood Express,22-07-2024,Milk,2,14.63,29.26,4.39,24.87
+9476,FamilyFood Express,30-04-2024,Apples,2,1.61,3.22,1.08,2.14
+9452,FamilyFood Express,29-05-2025,Orange Juice,1,12.5,12.5,2.5,10
+9450,FamilyFood Express,11/9/2023,Salmon,5,27.1,135.5,2.8,132.7
+9447,FamilyFood Express,11/3/2025,Carrots,3,10.77,32.31,4.85,27.46
+9446,FamilyFood Express,23-11-2023,Cereal,1,19.37,19.37,0,19.37
+9445,FamilyFood Express,3/1/2025,Bread,5,29.82,149.1,14.91,134.19
+9443,FamilyFood Express,26-10-2024,Chicken Breast,3,5.45,16.35,0,16.35
+9433,FamilyFood Express,3/8/2024,Cereal,4,2.95,11.8,1.18,10.62
+9431,FamilyFood Express,8/5/2025,Rice,4,24.33,97.32,3.8,93.52
+9428,FamilyFood Express,6/7/2025,Milk,5,24.26,121.3,18.2,103.1
+9423,FamilyFood Express,7/2/2024,Potatoes,2,13.94,27.88,4.18,23.7
+9410,FamilyFood Express,29-11-2023,Potatoes,2,28.93,57.86,8.68,49.18
+9406,FamilyFood Express,20-04-2025,Cheese,4,7.74,30.96,1.18,29.78
+9401,FamilyFood Express,22-06-2025,Tomatoes,1,26.89,26.89,2.24,24.65
+9395,FamilyFood Express,18-06-2024,Bread,3,27.44,82.32,0,82.32
+9394,FamilyFood Express,3/11/2023,Cheese,3,8.45,25.35,3.8,21.55
+9379,FamilyFood Express,4/11/2023,Bananas,3,10.6,31.8,2.23,29.57
+9369,FamilyFood Express,2/11/2023,Onions,3,13.7,41.1,4.11,36.99
+9366,FamilyFood Express,9/3/2025,Tomatoes,3,27.03,81.09,2.58,78.51
+9363,FamilyFood Express,10/12/2024,Eggs,3,9.57,28.71,2.92,25.79
+9361,FamilyFood Express,18-07-2024,Bread,1,6.19,6.19,0.93,5.26
+9355,FamilyFood Express,4/1/2024,Apples,3,19.17,57.51,0,57.51
+9351,FamilyFood Express,23-09-2024,Pasta,4,28.58,114.32,0,114.32
+9348,FamilyFood Express,24-08-2024,Eggs,1,26.88,26.88,2.69,24.19
+9348,FamilyFood Express,31-12-2023,Eggs,2,18.35,36.7,3.67,33.03
+9346,FamilyFood Express,12/6/2024,Orange Juice,1,2.46,2.46,0.37,2.09
+9341,FamilyFood Express,13-06-2024,Ground Beef,4,15.06,60.24,1.24,59
+9336,FamilyFood Express,8/8/2023,Orange Juice,4,11.73,46.92,7.04,39.88
+9327,FamilyFood Express,8/3/2025,Orange Juice,1,17.04,17.04,1.17,15.87
+9318,FamilyFood Express,1/3/2024,Chicken Breast,2,22.03,44.06,6.61,37.45
+9317,FamilyFood Express,22-11-2024,Apples,5,28.99,144.95,14.49,130.46
+9316,FamilyFood Express,10/10/2024,Bread,4,9.7,38.8,7.76,31.04
+9313,FamilyFood Express,19-01-2024,Yogurt,2,26.72,53.44,10.69,42.75
+9312,FamilyFood Express,8/4/2025,Ground Beef,2,27.98,55.96,8.39,47.57
+9312,FamilyFood Express,3/10/2023,Milk,3,17.65,52.95,7.94,45.01
+9307,FamilyFood Express,31-05-2024,Orange Juice,1,10.45,10.45,3.11,7.34
+9300,FamilyFood Express,24-07-2025,Onions,3,3.62,10.86,1.63,9.23
+9289,FamilyFood Express,21-12-2024,Cheese,4,3.38,13.52,2.03,11.49
+9288,FamilyFood Express,28-02-2024,Potatoes,4,22.87,91.48,0,91.48
+9281,FamilyFood Express,26-12-2024,Bread,4,20.51,82.04,12.31,69.73
+9281,FamilyFood Express,11/1/2024,Cheese,5,3.92,19.6,3.35,16.25
+9279,FamilyFood Express,16-11-2024,Apples,5,22.13,110.65,11.07,99.58
+9270,FamilyFood Express,3/7/2024,Eggs,1,7.33,7.33,3.47,3.86
+9261,FamilyFood Express,4/8/2024,Chicken Breast,2,7.48,14.96,2.24,12.72
+9255,FamilyFood Express,18-03-2024,Carrots,3,18.01,54.03,5.4,48.63
+9254,FamilyFood Express,26-01-2024,Salmon,4,25.8,103.2,4.53,98.67
+9238,FamilyFood Express,14-07-2025,Cheese,2,27.7,55.4,2.18,53.22
+9234,FamilyFood Express,16-12-2024,Bananas,4,19.96,79.84,7.98,71.86
+9233,FamilyFood Express,23-07-2025,Orange Juice,1,6.89,6.89,1.03,5.86
+9229,FamilyFood Express,7/11/2024,Chicken Breast,2,13.01,26.02,2.6,23.42
+9228,FamilyFood Express,29-04-2025,Ground Beef,1,28,28,3.43,24.57
+9225,FamilyFood Express,10/1/2025,Onions,3,17.73,53.19,10.64,42.55
+9224,FamilyFood Express,23-05-2024,Onions,3,14.13,42.39,0,42.39
+9221,FamilyFood Express,16-07-2025,Chicken Breast,3,14.95,44.85,6.73,38.12
+9221,FamilyFood Express,30-03-2025,Salmon,3,1.33,3.99,2.96,1.03
+9209,FamilyFood Express,24-03-2025,Salmon,4,13.86,55.44,8.32,47.12
+9199,FamilyFood Express,29-09-2024,Chicken Breast,5,8.82,44.1,4.41,39.69
+9199,FamilyFood Express,2/12/2023,Pasta,4,6.2,24.8,2.48,22.32
+9193,FamilyFood Express,7/9/2023,Milk,1,7.11,7.11,0.71,6.4
+9189,FamilyFood Express,12/11/2024,Apples,4,27.68,110.72,0,110.72
+9189,FamilyFood Express,24-05-2025,Pasta,3,8.78,26.34,2.23,24.11
+9185,FamilyFood Express,4/6/2025,Apples,4,19.41,77.64,2.65,74.99
+9180,FamilyFood Express,23-11-2023,Apples,1,10.01,10.01,2.37,7.64
+9179,FamilyFood Express,9/6/2024,Cereal,5,10.09,50.45,0,50.45
+9171,FamilyFood Express,19-06-2025,Ground Beef,5,18.03,90.15,3.47,86.68
+9167,FamilyFood Express,4/12/2024,Milk,3,6.91,20.73,3.11,17.62
+9151,FamilyFood Express,18-05-2024,Tomatoes,2,26.54,53.08,2.34,50.74
+9147,FamilyFood Express,2/8/2024,Cereal,5,5.03,25.15,3.77,21.38
+9138,FamilyFood Express,14-05-2025,Bananas,1,20.23,20.23,2.02,18.21
+9133,FamilyFood Express,2/5/2024,Pasta,4,20.11,80.44,16.09,64.35
+9123,FamilyFood Express,10/11/2024,Pasta,5,10.34,51.7,3.6,48.1
+9120,FamilyFood Express,12/9/2023,Rice,4,15.3,61.2,9.18,52.02
+9117,FamilyFood Express,17-03-2024,Cereal,3,25.06,75.18,3.09,72.09
+9116,FamilyFood Express,29-12-2023,Onions,2,10.6,21.2,0,21.2
+9115,FamilyFood Express,6/10/2024,Ground Beef,3,29.61,88.83,1.41,87.42
+9109,FamilyFood Express,19-06-2024,Yogurt,1,23.11,23.11,2.22,20.89
+9108,FamilyFood Express,13-11-2024,Ground Beef,5,3.26,16.3,2.44,13.86
+9095,FamilyFood Express,1/8/2024,Onions,3,14.1,42.3,8.46,33.84
+9094,FamilyFood Express,27-08-2023,Cheese,5,18.95,94.75,9.47,85.28
+9092,FamilyFood Express,27-06-2025,Pasta,2,6.33,12.66,3.79,8.87
+9090,FamilyFood Express,12/7/2024,Chicken Breast,3,4.3,12.9,2.58,10.32
+9083,FamilyFood Express,29-03-2025,Bread,1,5.05,5.05,0,5.05
+9079,FamilyFood Express,28-11-2023,Potatoes,5,21.96,109.8,4.07,105.73
+9071,FamilyFood Express,5/11/2023,Potatoes,2,15.15,30.3,3.57,26.73
+9061,FamilyFood Express,22-09-2023,Ground Beef,5,26.81,134.05,26.81,107.24
+9056,FamilyFood Express,24-06-2024,Chicken Breast,3,27.89,83.67,12.55,71.12
+9056,FamilyFood Express,3/10/2023,Onions,3,26.45,79.35,0,79.35
+9056,FamilyFood Express,16-10-2023,Potatoes,4,26.2,104.8,15.72,89.08
+9047,FamilyFood Express,9/1/2024,Orange Juice,2,3.6,7.2,0,7.2
+9044,FamilyFood Express,27-10-2024,Yogurt,2,28.41,56.82,0,56.82
+9042,FamilyFood Express,25-10-2023,Orange Juice,5,13,65,1.24,63.76
+9041,FamilyFood Express,20-07-2024,Cheese,5,14.88,74.4,7.44,66.96
+9037,FamilyFood Express,29-07-2024,Salmon,1,17.35,17.35,3.58,13.77
+9031,FamilyFood Express,27-10-2023,Apples,1,1.36,1.36,0.27,1.09
+9025,FamilyFood Express,7/2/2025,Potatoes,1,24.06,24.06,4.07,19.99
+9022,FamilyFood Express,9/6/2025,Apples,1,10.07,10.07,0,10.07
+9019,FamilyFood Express,19-09-2024,Salmon,2,24.1,48.2,3.57,44.63
+9017,FamilyFood Express,27-11-2024,Cheese,4,11.58,46.32,6.95,39.37
+9011,FamilyFood Express,9/4/2024,Pasta,1,3.83,3.83,0.38,3.45
+9008,FamilyFood Express,16-10-2023,Cereal,2,28.08,56.16,8.42,47.74
+9005,FamilyFood Express,19-02-2025,Tomatoes,1,14.44,14.44,2.89,11.55
+9004,FamilyFood Express,18-02-2024,Ground Beef,4,26.64,106.56,10.66,95.9
+8996,FamilyFood Express,17-04-2024,Orange Juice,3,14.11,42.33,1.73,40.6
+8994,FamilyFood Express,14-06-2025,Tomatoes,2,12.97,25.94,5.19,20.75
+8993,FamilyFood Express,19-08-2023,Ground Beef,5,28.01,140.05,14.01,126.04
+8988,FamilyFood Express,18-01-2024,Salmon,3,7.76,23.28,4.66,18.62
+8973,FamilyFood Express,5/12/2023,Chicken Breast,1,14.8,14.8,3.37,11.43
+8972,FamilyFood Express,19-09-2024,Chicken Breast,4,21.74,86.96,1.28,85.68
+8967,FamilyFood Express,3/1/2024,Tomatoes,1,7.74,7.74,1.16,6.58
+8962,FamilyFood Express,1/5/2025,Potatoes,1,26.3,26.3,2.63,23.67
+8953,FamilyFood Express,20-01-2024,Tomatoes,2,25.81,51.62,7.74,43.88
+8951,FamilyFood Express,10/4/2025,Apples,4,22.99,91.96,4.99,86.97
+8941,FamilyFood Express,9/11/2023,Pasta,1,10.58,10.58,1.61,8.97
+8939,FamilyFood Express,21-11-2023,Pasta,4,19.29,77.16,2.14,75.02
+8933,FamilyFood Express,8/3/2024,Bananas,1,12.18,12.18,2.44,9.74
+8933,FamilyFood Express,5/4/2025,Eggs,1,5.69,5.69,1.14,4.55
+8933,FamilyFood Express,1/8/2024,Milk,2,26.67,53.34,0,53.34
+8932,FamilyFood Express,3/1/2024,Orange Juice,3,4.72,14.16,3.2,10.96
+8921,FamilyFood Express,2/8/2024,Cheese,3,8.86,26.58,3.01,23.57
+8916,FamilyFood Express,28-10-2023,Salmon,1,12.04,12.04,0,12.04
+8916,FamilyFood Express,31-12-2024,Tomatoes,3,2.96,8.88,1.33,7.55
+8912,FamilyFood Express,3/5/2024,Milk,5,4.23,21.15,3.95,17.2
+8909,FamilyFood Express,27-10-2023,Carrots,4,20.89,83.56,0,83.56
+8905,FamilyFood Express,7/8/2024,Tomatoes,4,10.17,40.68,1.02,39.66
+8900,FamilyFood Express,28-01-2024,Cereal,3,17.53,52.59,5.26,47.33
+8894,FamilyFood Express,24-04-2025,Eggs,3,23.34,70.02,7,63.02
+8886,FamilyFood Express,20-01-2024,Cheese,3,1.94,5.82,0.58,5.24
+8873,FamilyFood Express,15-06-2025,Cheese,4,19.75,79,15.8,63.2
+8871,FamilyFood Express,17-12-2023,Apples,1,16.88,16.88,0,16.88
+8861,FamilyFood Express,3/5/2024,Apples,5,22.11,110.55,3.12,107.43
+8851,FamilyFood Express,1/11/2024,Apples,1,28.53,28.53,5.71,22.82
+8849,FamilyFood Express,20-01-2024,Milk,5,14,70,14,56
+8847,FamilyFood Express,26-05-2025,Salmon,5,11.44,57.2,8.58,48.62
+8846,FamilyFood Express,17-07-2025,Yogurt,4,19.51,78.04,0,78.04
+8843,FamilyFood Express,14-07-2024,Eggs,1,28.52,28.52,5.7,22.82
+8842,FamilyFood Express,18-09-2024,Cheese,3,6.66,19.98,2.37,17.61
+8840,FamilyFood Express,9/12/2024,Potatoes,2,21.7,43.4,4.34,39.06
+8837,FamilyFood Express,18-09-2024,Onions,4,24.2,96.8,19.36,77.44
+8827,FamilyFood Express,3/11/2023,Cereal,3,16.06,48.18,0,48.18
+8811,FamilyFood Express,31-08-2024,Tomatoes,4,22.15,88.6,13.29,75.31
+8801,FamilyFood Express,21-10-2023,Bread,5,3.73,18.65,0,18.65
+8800,FamilyFood Express,20-12-2024,Pasta,4,26.61,106.44,0,106.44
+8798,FamilyFood Express,19-09-2023,Milk,1,17.04,17.04,2.85,14.19
+8793,FamilyFood Express,11/8/2024,Ground Beef,1,20.66,20.66,3.95,16.71
+8792,FamilyFood Express,30-08-2024,Bread,2,22.1,44.2,4.42,39.78
+8790,FamilyFood Express,4/3/2024,Chicken Breast,1,15.69,15.69,3.14,12.55
+8787,FamilyFood Express,7/10/2024,Cheese,3,17.48,52.44,10.49,41.95
+8777,FamilyFood Express,21-07-2024,Carrots,2,7.98,15.96,2.39,13.57
+8775,FamilyFood Express,29-02-2024,Cereal,3,15.56,46.68,7,39.68
+8770,FamilyFood Express,28-09-2023,Chicken Breast,2,16.72,33.44,5.02,28.42
+8761,FamilyFood Express,13-09-2024,Bananas,5,4.55,22.75,0,22.75
+8752,FamilyFood Express,14-04-2025,Salmon,1,20.72,20.72,4.6,16.12
+8749,FamilyFood Express,25-04-2025,Eggs,1,14.61,14.61,2.19,12.42
+8749,FamilyFood Express,4/2/2025,Onions,5,6.03,30.15,4.52,25.63
+8744,FamilyFood Express,11/2/2024,Salmon,1,16.24,16.24,0,16.24
+8740,FamilyFood Express,28-01-2025,Eggs,4,25.82,103.28,15.49,87.79
+8739,FamilyFood Express,24-10-2023,Apples,2,28.49,56.98,2.68,54.3
+8734,FamilyFood Express,31-08-2023,Cereal,1,5.35,5.35,0.54,4.81
+8726,FamilyFood Express,14-06-2025,Bananas,5,17.61,88.05,13.21,74.84
+8717,FamilyFood Express,27-03-2025,Milk,1,20.85,20.85,3.88,16.97
+8714,FamilyFood Express,17-03-2025,Pasta,5,15.54,77.7,7.77,69.93
+8711,FamilyFood Express,26-01-2024,Onions,3,4.62,13.86,3.56,10.3
+8710,FamilyFood Express,15-03-2024,Ground Beef,4,6.11,24.44,3.67,20.77
+8702,FamilyFood Express,9/9/2023,Chicken Breast,4,20.15,80.6,12.09,68.51
+8700,FamilyFood Express,3/5/2024,Pasta,1,15.69,15.69,1.57,14.12
+8699,FamilyFood Express,20-03-2024,Tomatoes,4,22.36,89.44,13.42,76.02
+8692,FamilyFood Express,20-03-2025,Apples,4,23.68,94.72,1.55,93.17
+8692,FamilyFood Express,5/4/2025,Chicken Breast,1,14.97,14.97,0,14.97
+8685,FamilyFood Express,20-07-2024,Salmon,2,11.71,23.42,1.04,22.38
+8684,FamilyFood Express,9/7/2025,Rice,5,12.65,63.25,0,63.25
+8682,FamilyFood Express,15-07-2024,Cereal,3,15.09,45.27,4.53,40.74
+8668,FamilyFood Express,20-09-2024,Tomatoes,4,1.16,4.64,0.46,4.18
+8657,FamilyFood Express,21-07-2025,Salmon,2,24.12,48.24,9.65,38.59
+8651,FamilyFood Express,7/6/2025,Apples,1,18.67,18.67,1.87,16.8
+8639,FamilyFood Express,24-09-2024,Potatoes,3,1.14,3.42,2.01,1.41
+8633,FamilyFood Express,24-06-2024,Rice,4,23.69,94.76,18.95,75.81
+8632,FamilyFood Express,16-01-2025,Rice,2,7.34,14.68,2.2,12.48
+8622,FamilyFood Express,6/7/2025,Yogurt,4,17.84,71.36,4.45,66.91
+8620,FamilyFood Express,9/6/2025,Bananas,3,11.32,33.96,1.58,32.38
+8613,FamilyFood Express,22-10-2024,Potatoes,1,29.19,29.19,1.18,28.01
+8612,FamilyFood Express,6/1/2025,Cereal,2,12.01,24.02,2.4,21.62
+8612,FamilyFood Express,28-01-2025,Cheese,4,25.6,102.4,2.95,99.45
+8606,FamilyFood Express,13-07-2025,Tomatoes,1,22.05,22.05,1.54,20.51
+8586,FamilyFood Express,28-03-2025,Apples,4,5.36,21.44,0,21.44
+8586,FamilyFood Express,17-07-2025,Eggs,5,4.05,20.25,3.04,17.21
+8585,FamilyFood Express,11/1/2025,Chicken Breast,5,23.73,118.65,1.64,117.01
+8581,FamilyFood Express,30-10-2024,Bananas,1,16.6,16.6,2.58,14.02
+8579,FamilyFood Express,17-02-2024,Cereal,1,14.57,14.57,2.91,11.66
+8575,FamilyFood Express,10/1/2025,Tomatoes,2,17.52,35.04,7.01,28.03
+8573,FamilyFood Express,27-05-2024,Onions,2,13.45,26.9,4.03,22.87
+8570,FamilyFood Express,25-10-2023,Orange Juice,4,12.63,50.52,10.1,40.42
+8564,FamilyFood Express,26-12-2023,Chicken Breast,2,9.85,19.7,0,19.7
+8563,FamilyFood Express,7/2/2025,Eggs,1,13.16,13.16,2.77,10.39
+8555,FamilyFood Express,14-12-2024,Bananas,5,28.77,143.85,21.58,122.27
+8546,FamilyFood Express,1/5/2024,Milk,3,3.4,10.2,0,10.2
+8541,FamilyFood Express,4/5/2024,Yogurt,5,13.07,65.35,6.54,58.81
+8538,FamilyFood Express,14-05-2025,Carrots,1,3.04,3.04,3.32,-0.28
+8532,FamilyFood Express,6/2/2025,Pasta,1,23.36,23.36,2.34,21.02
+8529,FamilyFood Express,19-08-2023,Potatoes,5,18.58,92.9,3.08,89.82
+8527,FamilyFood Express,26-09-2024,Yogurt,1,3.8,3.8,0.38,3.42
+8520,FamilyFood Express,18-10-2024,Bread,2,27.44,54.88,8.23,46.65
+8518,FamilyFood Express,22-12-2024,Bananas,3,7.35,22.05,4.41,17.64
+8517,FamilyFood Express,25-11-2023,Rice,4,10.45,41.8,1.51,40.29
+8511,FamilyFood Express,12/12/2024,Orange Juice,2,3.89,7.78,0,7.78
+8508,FamilyFood Express,1/12/2024,Rice,3,7.42,22.26,3.04,19.22
+8504,FamilyFood Express,18-12-2024,Eggs,1,20.33,20.33,3.05,17.28
+8501,FamilyFood Express,28-11-2024,Orange Juice,4,20.03,80.12,8.01,72.11
+8498,FamilyFood Express,4/9/2023,Ground Beef,5,7.36,36.8,4.41,32.39
+8492,FamilyFood Express,19-10-2024,Potatoes,5,14.62,73.1,0,73.1
+8491,FamilyFood Express,9/2/2024,Rice,1,7.63,7.63,1.14,6.49
+8489,FamilyFood Express,24-09-2023,Eggs,1,11.13,11.13,2.23,8.9
+8487,FamilyFood Express,30-11-2023,Salmon,5,20.89,104.45,2.65,101.8
+8486,FamilyFood Express,18-08-2023,Eggs,5,24.78,123.9,24.78,99.12
+8483,FamilyFood Express,13-08-2023,Eggs,3,1.72,5.16,2.47,2.69
+8479,FamilyFood Express,7/8/2023,Carrots,1,28.26,28.26,0,28.26
+8471,FamilyFood Express,22-05-2024,Bread,4,13.39,53.56,1.31,52.25
+8460,FamilyFood Express,7/4/2025,Milk,5,20.9,104.5,15.67,88.83
+8460,FamilyFood Express,31-07-2025,Pasta,5,26.92,134.6,0,134.6
+8457,FamilyFood Express,6/9/2024,Bananas,1,6.09,6.09,1.22,4.87
+8454,FamilyFood Express,15-03-2024,Apples,1,20.16,20.16,2.43,17.73
+8450,FamilyFood Express,17-10-2023,Cereal,4,12.4,49.6,7.44,42.16
+8444,FamilyFood Express,17-12-2024,Rice,1,28.71,28.71,0,28.71
+8438,FamilyFood Express,1/10/2023,Cereal,3,8.55,25.65,2.88,22.77
+8434,FamilyFood Express,4/3/2024,Yogurt,2,10.87,21.74,1.09,20.65
+8433,FamilyFood Express,2/9/2024,Potatoes,4,24.11,96.44,9.64,86.8
+8432,FamilyFood Express,27-04-2024,Salmon,3,24.42,73.26,7.33,65.93
+8430,FamilyFood Express,11/6/2024,Carrots,1,24.16,24.16,4.83,19.33
+8430,FamilyFood Express,2/10/2023,Salmon,5,2.12,10.6,0,10.6
+8428,FamilyFood Express,24-11-2024,Apples,4,26.92,107.68,0,107.68
+8417,FamilyFood Express,5/3/2024,Onions,4,11.44,45.76,2.01,43.75
+8412,FamilyFood Express,10/4/2024,Salmon,1,3.21,3.21,0.64,2.57
+8408,FamilyFood Express,11/10/2024,Cheese,1,21.53,21.53,0,21.53
+8405,FamilyFood Express,4/10/2023,Apples,4,10.34,41.36,4.14,37.22
+8404,FamilyFood Express,5/9/2023,Onions,2,16.47,32.94,3.29,29.65
+8398,FamilyFood Express,26-06-2025,Tomatoes,2,18.25,36.5,0,36.5
+8391,FamilyFood Express,24-06-2025,Ground Beef,4,12.26,49.04,7.36,41.68
+8389,FamilyFood Express,30-11-2024,Potatoes,1,13.81,13.81,3.17,10.64
+8385,FamilyFood Express,12/2/2024,Bananas,4,25.61,102.44,1.82,100.62
+8381,FamilyFood Express,23-01-2025,Cereal,2,21.91,43.82,6.57,37.25
+8381,FamilyFood Express,12/7/2025,Ground Beef,1,14.23,14.23,0,14.23
+8381,FamilyFood Express,22-08-2024,Pasta,2,3.77,7.54,3.39,4.15
+8381,FamilyFood Express,26-10-2023,Potatoes,5,29.6,148,1.03,146.97
+8378,FamilyFood Express,22-03-2025,Tomatoes,4,21.47,85.88,4.64,81.24
+8371,FamilyFood Express,21-05-2024,Carrots,5,12.16,60.8,2.27,58.53
+8369,FamilyFood Express,25-05-2025,Milk,5,8.71,43.55,6.53,37.02
+8366,FamilyFood Express,15-02-2024,Milk,5,1.13,5.65,1.13,4.52
+8365,FamilyFood Express,2/8/2024,Orange Juice,5,28.16,140.8,28.16,112.64
+8361,FamilyFood Express,10/7/2025,Milk,4,16.46,65.84,9.88,55.96
+8357,FamilyFood Express,13-11-2024,Pasta,1,15.2,15.2,2.28,12.92
+8355,FamilyFood Express,4/2/2024,Tomatoes,3,17.59,52.77,3.76,49.01
+8354,FamilyFood Express,17-01-2025,Bread,4,27.03,108.12,1.66,106.46
+8353,FamilyFood Express,12/10/2024,Chicken Breast,5,18.7,93.5,0,93.5
+8344,FamilyFood Express,2/4/2025,Apples,4,16.95,67.8,10.17,57.63
+8325,FamilyFood Express,8/9/2023,Rice,3,9.78,29.34,5.87,23.47
+8319,FamilyFood Express,20-09-2024,Chicken Breast,1,7.14,7.14,1.43,5.71
+8311,FamilyFood Express,20-01-2024,Bananas,4,20.49,81.96,2.43,79.53
+8305,FamilyFood Express,17-11-2024,Eggs,5,4.68,23.4,4.68,18.72
+8292,FamilyFood Express,14-10-2023,Bananas,5,18.81,94.05,4.75,89.3
+8291,FamilyFood Express,14-08-2023,Cheese,3,11.56,34.68,5.2,29.48
+8272,FamilyFood Express,6/5/2024,Cheese,1,4.5,4.5,3.09,1.41
+8272,FamilyFood Express,20-08-2024,Tomatoes,2,25.71,51.42,7.71,43.71
+8267,FamilyFood Express,3/10/2023,Milk,1,17.56,17.56,1.76,15.8
+8265,FamilyFood Express,26-04-2025,Ground Beef,2,14.89,29.78,0,29.78
+8264,FamilyFood Express,17-07-2024,Bananas,3,7.05,21.15,4.23,16.92
+8259,FamilyFood Express,2/1/2025,Bananas,1,1.34,1.34,0,1.34
+8253,FamilyFood Express,24-03-2024,Orange Juice,4,15.64,62.56,0,62.56
+8251,FamilyFood Express,24-11-2024,Milk,1,28.4,28.4,2.65,25.75
+8248,FamilyFood Express,4/6/2025,Salmon,1,20.38,20.38,4.08,16.3
+8247,FamilyFood Express,28-12-2024,Potatoes,4,15.93,63.72,6.37,57.35
+8245,FamilyFood Express,18-07-2025,Pasta,3,1.35,4.05,0,4.05
+8242,FamilyFood Express,23-06-2024,Chicken Breast,1,3.5,3.5,0.35,3.15
+8242,FamilyFood Express,19-03-2025,Onions,2,22.52,45.04,9.01,36.03
+8239,FamilyFood Express,8/10/2024,Cheese,1,18.82,18.82,3.76,15.06
+8238,FamilyFood Express,15-07-2024,Bread,5,13.95,69.75,4.67,65.08
+8231,FamilyFood Express,4/10/2024,Pasta,3,18.49,55.47,11.09,44.38
+8222,FamilyFood Express,1/9/2023,Salmon,5,14.12,70.6,14.12,56.48
+8218,FamilyFood Express,30-07-2024,Bread,3,15.62,46.86,0,46.86
+8213,FamilyFood Express,23-10-2023,Tomatoes,5,29.1,145.5,0,145.5
+8206,FamilyFood Express,6/10/2023,Eggs,4,27.93,111.72,1.96,109.76
+8205,FamilyFood Express,29-09-2023,Yogurt,1,1.63,1.63,3.58,-1.95
+8204,FamilyFood Express,1/7/2025,Milk,2,27.16,54.32,5.43,48.89
+8202,FamilyFood Express,24-06-2024,Cheese,4,12.15,48.6,0,48.6
+8191,FamilyFood Express,5/2/2024,Rice,2,24.02,48.04,4.8,43.24
+8179,FamilyFood Express,15-05-2025,Apples,1,8.17,8.17,3.09,5.08
+8179,FamilyFood Express,3/9/2023,Bananas,1,20.08,20.08,2.1,17.98
+8178,FamilyFood Express,17-02-2025,Pasta,3,29.17,87.51,0,87.51
+8172,FamilyFood Express,13-07-2024,Bread,5,22.61,113.05,2.74,110.31
+8170,FamilyFood Express,9/9/2023,Cereal,4,3.81,15.24,1.52,13.72
+8167,FamilyFood Express,23-02-2025,Cereal,2,9.39,18.78,3.76,15.02
+8167,FamilyFood Express,17-10-2023,Rice,1,19.71,19.71,0,19.71
+8155,FamilyFood Express,23-05-2025,Tomatoes,2,3.12,6.24,4.56,1.68
+8144,FamilyFood Express,8/8/2023,Cheese,5,23.46,117.3,0,117.3
+8141,FamilyFood Express,12/12/2024,Tomatoes,2,25.32,50.64,3.57,47.07
+8140,FamilyFood Express,18-08-2024,Salmon,5,21.01,105.05,2.93,102.12
+8138,FamilyFood Express,6/11/2024,Orange Juice,3,6.85,20.55,0,20.55
+8136,FamilyFood Express,9/5/2025,Ground Beef,5,29.45,147.25,4.51,142.74
+8126,FamilyFood Express,7/3/2024,Bananas,1,16.87,16.87,1.69,15.18
+8121,FamilyFood Express,8/3/2024,Pasta,2,22.89,45.78,3,42.78
+8119,FamilyFood Express,1/5/2024,Eggs,5,26.89,134.45,2.27,132.18
+8118,FamilyFood Express,5/11/2023,Potatoes,4,14.82,59.28,3.75,55.53
+8109,FamilyFood Express,19-12-2024,Apples,4,14.41,57.64,5.76,51.88
+8102,FamilyFood Express,14-05-2024,Carrots,5,23.7,118.5,23.7,94.8
+8096,FamilyFood Express,6/5/2025,Potatoes,3,16.44,49.32,7.4,41.92
+8080,FamilyFood Express,9/6/2024,Bananas,3,17.13,51.39,5.14,46.25
+8078,FamilyFood Express,27-02-2025,Bread,1,25.21,25.21,5.04,20.17
+8075,FamilyFood Express,21-10-2023,Salmon,5,11.3,56.5,0,56.5
+8066,FamilyFood Express,30-09-2023,Cereal,4,11.11,44.44,6.67,37.77
+8062,FamilyFood Express,8/5/2024,Chicken Breast,1,13.86,13.86,1.18,12.68
+8056,FamilyFood Express,28-11-2023,Pasta,5,24.57,122.85,0,122.85
+8055,FamilyFood Express,21-12-2023,Carrots,4,28.25,113,0,113
+8055,FamilyFood Express,16-11-2024,Rice,5,22.36,111.8,22.36,89.44
+8054,FamilyFood Express,24-04-2025,Bananas,5,14.97,74.85,0,74.85
+8052,FamilyFood Express,28-10-2023,Bread,2,7.84,15.68,3.9,11.78
+8048,FamilyFood Express,23-10-2023,Salmon,5,26.97,134.85,0,134.85
+8043,FamilyFood Express,8/4/2025,Chicken Breast,3,11.65,34.95,6.99,27.96
+8037,FamilyFood Express,4/6/2024,Cheese,3,22.78,68.34,10.25,58.09
+8035,FamilyFood Express,7/4/2024,Chicken Breast,3,17.27,51.81,7.77,44.04
+8034,FamilyFood Express,5/3/2024,Chicken Breast,5,4.53,22.65,4.53,18.12
+8033,FamilyFood Express,25-10-2024,Apples,4,18.74,74.96,11.24,63.72
+8032,FamilyFood Express,8/8/2023,Onions,5,12.05,60.25,12.05,48.2
+8030,FamilyFood Express,24-05-2025,Orange Juice,4,5.46,21.84,4.37,17.47
+8025,FamilyFood Express,31-03-2024,Orange Juice,4,18.22,72.88,3.21,69.67
+8022,FamilyFood Express,20-11-2023,Apples,3,27.63,82.89,0,82.89
+8019,FamilyFood Express,4/7/2025,Carrots,5,10.71,53.55,0,53.55
+8015,FamilyFood Express,13-12-2023,Onions,3,28.68,86.04,17.21,68.83
+8009,FamilyFood Express,11/1/2024,Apples,1,19.28,19.28,2.89,16.39
+8007,FamilyFood Express,10/9/2024,Chicken Breast,4,12.13,48.52,0,48.52
+8007,FamilyFood Express,15-10-2024,Orange Juice,1,28.64,28.64,2.86,25.78
+7999,FamilyFood Express,11/10/2024,Cereal,3,12.6,37.8,3.78,34.02
+7992,FamilyFood Express,5/4/2024,Bread,3,14.53,43.59,4.06,39.53
+7985,FamilyFood Express,30-07-2024,Salmon,2,14.39,28.78,5.76,23.02
+7981,FamilyFood Express,14-12-2023,Chicken Breast,2,14.2,28.4,2.48,25.92
+7971,FamilyFood Express,8/3/2025,Eggs,5,28.49,142.45,2.24,140.21
+7965,FamilyFood Express,23-01-2024,Pasta,4,20.53,82.12,1.75,80.37
+7955,FamilyFood Express,7/10/2023,Chicken Breast,1,25.4,25.4,1.19,24.21
+7951,FamilyFood Express,24-01-2025,Onions,5,2.37,11.85,1.86,9.99
+7947,FamilyFood Express,18-08-2024,Ground Beef,3,8.29,24.87,1.37,23.5
+7941,FamilyFood Express,30-04-2024,Salmon,4,16.21,64.84,12.97,51.87
+7939,FamilyFood Express,12/5/2025,Chicken Breast,3,23.94,71.82,10.77,61.05
+7939,FamilyFood Express,21-06-2024,Orange Juice,3,13.48,40.44,3.73,36.71
+7937,FamilyFood Express,4/9/2024,Milk,1,10.51,10.51,1.58,8.93
+7932,FamilyFood Express,18-01-2024,Bread,2,27.78,55.56,5.56,50
+7932,FamilyFood Express,10/4/2025,Milk,4,21.46,85.84,17.17,68.67
+7930,FamilyFood Express,29-01-2025,Cereal,1,6.04,6.04,0,6.04
+7929,FamilyFood Express,11/6/2025,Bread,3,7.03,21.09,2.11,18.98
+7924,FamilyFood Express,27-04-2024,Rice,5,18.65,93.25,18.65,74.6
+7919,FamilyFood Express,27-01-2025,Cheese,1,28.63,28.63,2.79,25.84
+7916,FamilyFood Express,12/11/2024,Ground Beef,3,10.73,32.19,6.44,25.75
+7912,FamilyFood Express,31-08-2023,Onions,3,25.04,75.12,1.77,73.35
+7906,FamilyFood Express,18-02-2024,Pasta,2,16.58,33.16,3.97,29.19
+7899,FamilyFood Express,26-03-2024,Salmon,4,15.91,63.64,2.7,60.94
+7897,FamilyFood Express,18-09-2024,Onions,2,12.39,24.78,1.72,23.06
+7895,FamilyFood Express,16-05-2024,Pasta,2,11.14,22.28,2.23,20.05
+7888,FamilyFood Express,4/1/2025,Salmon,5,16.2,81,2.87,78.13
+7887,FamilyFood Express,23-05-2024,Orange Juice,1,9.75,9.75,0,9.75
+7883,FamilyFood Express,4/6/2024,Tomatoes,3,13.76,41.28,6.19,35.09
+7882,FamilyFood Express,6/5/2025,Cheese,2,2.67,5.34,2.81,2.53
+7878,FamilyFood Express,15-12-2024,Milk,4,11.33,45.32,4.53,40.79
+7870,FamilyFood Express,28-01-2024,Potatoes,4,13.61,54.44,5.44,49
+7868,FamilyFood Express,26-11-2024,Cereal,4,24.44,97.76,4.61,93.15
+7865,FamilyFood Express,28-09-2024,Potatoes,5,12.61,63.05,1.15,61.9
+7853,FamilyFood Express,2/10/2024,Pasta,1,27.73,27.73,2.77,24.96
+7850,FamilyFood Express,15-02-2024,Tomatoes,4,4.49,17.96,2.69,15.27
+7843,FamilyFood Express,18-03-2024,Ground Beef,4,23.33,93.32,14,79.32
+7841,FamilyFood Express,23-03-2024,Rice,1,24.35,24.35,1.27,23.08
+7825,FamilyFood Express,30-12-2023,Eggs,1,9.65,9.65,0,9.65
+7825,FamilyFood Express,29-11-2024,Yogurt,2,9.43,18.86,1.89,16.97
+7821,FamilyFood Express,19-06-2024,Tomatoes,3,21.25,63.75,2.84,60.91
+7819,FamilyFood Express,18-07-2025,Potatoes,2,13.06,26.12,0,26.12
+7818,FamilyFood Express,19-11-2024,Bread,2,13.8,27.6,0,27.6
+7815,FamilyFood Express,23-02-2025,Carrots,3,23.48,70.44,3.71,66.73
+7807,FamilyFood Express,21-12-2023,Milk,3,23.48,70.44,14.09,56.35
+7806,FamilyFood Express,26-07-2024,Cereal,3,3.41,10.23,1.53,8.7
+7806,FamilyFood Express,1/7/2024,Tomatoes,2,21.97,43.94,8.79,35.15
+7798,FamilyFood Express,26-04-2024,Milk,5,14.37,71.85,10.78,61.07
+7797,FamilyFood Express,18-06-2024,Cheese,4,23.59,94.36,3.08,91.28
+7797,FamilyFood Express,27-12-2024,Potatoes,5,6.74,33.7,3.46,30.24
+7790,FamilyFood Express,25-06-2025,Cereal,5,18.33,91.65,18.33,73.32
+7786,FamilyFood Express,24-05-2024,Milk,2,29.4,58.8,0,58.8
+7775,FamilyFood Express,27-03-2024,Tomatoes,2,17.71,35.42,0,35.42
+7770,FamilyFood Express,18-09-2023,Orange Juice,5,14.92,74.6,0,74.6
+7761,FamilyFood Express,25-06-2024,Rice,5,19.79,98.95,3.98,94.97
+7755,FamilyFood Express,26-08-2023,Cereal,3,21.57,64.71,9.71,55
+7751,FamilyFood Express,19-10-2024,Bananas,4,4.36,17.44,0,17.44
+7745,FamilyFood Express,21-04-2025,Rice,4,29.98,119.92,2.64,117.28
+7745,FamilyFood Express,27-11-2024,Yogurt,5,5.49,27.45,2.75,24.7
+7744,FamilyFood Express,26-01-2025,Potatoes,3,21.75,65.25,0,65.25
+7743,FamilyFood Express,20-07-2025,Chicken Breast,2,1.86,3.72,0.37,3.35
+7739,FamilyFood Express,16-08-2023,Cereal,4,8.56,34.24,6.85,27.39
+7731,FamilyFood Express,15-05-2024,Ground Beef,2,7.79,15.58,0,15.58
+7730,FamilyFood Express,26-03-2025,Cereal,5,17.41,87.05,8.71,78.34
+7730,FamilyFood Express,9/9/2023,Yogurt,5,27.31,136.55,13.66,122.89
+7718,FamilyFood Express,25-08-2023,Ground Beef,2,28.54,57.08,2.28,54.8
+7708,FamilyFood Express,7/5/2025,Chicken Breast,4,26.4,105.6,10.56,95.04
+7703,FamilyFood Express,10/1/2025,Apples,4,2.28,9.12,0,9.12
+7697,FamilyFood Express,30-03-2025,Cereal,3,24.97,74.91,11.24,63.67
+7691,FamilyFood Express,16-04-2024,Onions,2,12.79,25.58,2.56,23.02
+7690,FamilyFood Express,21-04-2024,Salmon,4,24.23,96.92,9.69,87.23
+7689,FamilyFood Express,5/11/2023,Carrots,5,17.54,87.7,1.15,86.55
+7686,FamilyFood Express,5/8/2025,Apples,3,18.86,56.58,1.58,55
+7684,FamilyFood Express,18-10-2023,Orange Juice,4,7.96,31.84,3.73,28.11
+7669,FamilyFood Express,1/1/2024,Bread,3,25.71,77.13,11.57,65.56
+7658,FamilyFood Express,20-08-2024,Milk,4,2.46,9.84,0,9.84
+7658,FamilyFood Express,18-08-2024,Onions,4,18.02,72.08,7.21,64.87
+7658,FamilyFood Express,1/12/2024,Orange Juice,3,12.09,36.27,1.61,34.66
+7655,FamilyFood Express,15-05-2024,Carrots,4,23.08,92.32,18.46,73.86
+7653,FamilyFood Express,25-03-2024,Salmon,1,24.9,24.9,2.32,22.58
+7643,FamilyFood Express,10/5/2025,Eggs,1,13.36,13.36,3.9,9.46
+7642,FamilyFood Express,20-01-2025,Bread,5,21.72,108.6,0,108.6
+7640,FamilyFood Express,27-05-2024,Cheese,5,2.51,12.55,4.05,8.5
+7636,FamilyFood Express,8/12/2024,Orange Juice,1,7.01,7.01,1.05,5.96
+7626,FamilyFood Express,8/2/2025,Onions,2,6.56,13.12,2.45,10.67
+7625,FamilyFood Express,25-01-2025,Bananas,3,18.31,54.93,4.23,50.7
+7625,FamilyFood Express,31-05-2025,Chicken Breast,2,5.03,10.06,1.01,9.05
+7624,FamilyFood Express,19-02-2025,Bread,3,2.29,6.87,4.4,2.47
+7622,FamilyFood Express,8/6/2025,Tomatoes,4,29.4,117.6,17.64,99.96
+7606,FamilyFood Express,17-05-2024,Bananas,1,25.98,25.98,2.6,23.38
+7596,FamilyFood Express,22-02-2025,Salmon,3,6.77,20.31,1.95,18.36
+7594,FamilyFood Express,5/3/2024,Pasta,4,21.34,85.36,12.8,72.56
+7592,FamilyFood Express,29-01-2025,Cereal,3,19.72,59.16,0,59.16
+7590,FamilyFood Express,10/10/2023,Yogurt,5,11.53,57.65,8.65,49
+7580,FamilyFood Express,3/7/2024,Tomatoes,1,22.98,22.98,3.45,19.53
+7570,FamilyFood Express,7/7/2025,Orange Juice,1,29.44,29.44,2.59,26.85
+7568,FamilyFood Express,29-09-2023,Eggs,3,25.58,76.74,15.35,61.39
+7567,FamilyFood Express,7/1/2025,Cereal,1,6.86,6.86,1.37,5.49
+7566,FamilyFood Express,30-09-2023,Potatoes,4,15.86,63.44,6.34,57.1
+7566,FamilyFood Express,25-09-2024,Yogurt,4,11.05,44.2,8.84,35.36
+7563,FamilyFood Express,22-05-2024,Ground Beef,4,24.23,96.92,9.69,87.23
+7561,FamilyFood Express,29-04-2025,Apples,4,5.06,20.24,2.02,18.22
+7560,FamilyFood Express,16-09-2024,Eggs,1,25.69,25.69,5.14,20.55
+7553,FamilyFood Express,6/3/2025,Bread,3,10.12,30.36,3.04,27.32
+7547,FamilyFood Express,12/2/2024,Cereal,4,12.83,51.32,10.26,41.06
+7547,FamilyFood Express,13-03-2025,Cereal,1,29.13,29.13,4.37,24.76
+7543,FamilyFood Express,14-05-2024,Yogurt,2,1.7,3.4,4.4,-1
+7525,FamilyFood Express,28-07-2025,Chicken Breast,2,13.9,27.8,4.17,23.63
+7524,FamilyFood Express,10/4/2024,Cheese,4,10.48,41.92,8.38,33.54
+7524,FamilyFood Express,1/5/2025,Ground Beef,1,17.29,17.29,2.59,14.7
+7523,FamilyFood Express,8/3/2024,Chicken Breast,3,15.05,45.15,9.03,36.12
+7520,FamilyFood Express,3/9/2024,Orange Juice,1,13.51,13.51,2.84,10.67
+7512,FamilyFood Express,23-12-2024,Orange Juice,5,24.32,121.6,12.16,109.44
+7511,FamilyFood Express,24-05-2025,Orange Juice,4,1.01,4.04,0,4.04
+7505,FamilyFood Express,6/6/2025,Apples,3,2.82,8.46,0.85,7.61
+7504,FamilyFood Express,10/4/2025,Potatoes,3,10.68,32.04,0,32.04
+7502,FamilyFood Express,7/10/2023,Orange Juice,5,9.48,47.4,4.57,42.83
+7499,FamilyFood Express,29-03-2025,Cereal,2,28.64,57.28,5.73,51.55
+7493,FamilyFood Express,4/12/2024,Bananas,1,6.49,6.49,3.15,3.34
+7492,FamilyFood Express,8/9/2024,Milk,3,17.97,53.91,10.78,43.13
+7484,FamilyFood Express,7/3/2024,Chicken Breast,1,2.84,2.84,1.22,1.62
+7483,FamilyFood Express,21-04-2024,Yogurt,2,21.12,42.24,6.34,35.9
+7471,FamilyFood Express,26-08-2024,Rice,5,15.88,79.4,15.88,63.52
+7464,FamilyFood Express,3/5/2025,Pasta,1,27.62,27.62,0,27.62
+7464,FamilyFood Express,17-08-2023,Yogurt,5,20.8,104,2.13,101.87
+7461,FamilyFood Express,4/10/2023,Milk,4,13.53,54.12,10.82,43.3
+7455,FamilyFood Express,8/11/2024,Orange Juice,3,6.71,20.13,0,20.13
+7442,FamilyFood Express,2/9/2024,Eggs,3,10.2,30.6,4.17,26.43
+7439,FamilyFood Express,20-09-2024,Tomatoes,1,28.24,28.24,2.13,26.11
+7438,FamilyFood Express,27-11-2024,Eggs,4,24.1,96.4,19.28,77.12
+7438,FamilyFood Express,1/2/2025,Onions,2,10.29,20.58,2.06,18.52
+7437,FamilyFood Express,16-05-2024,Yogurt,5,17.22,86.1,8.61,77.49
+7434,FamilyFood Express,21-08-2024,Bread,1,21.79,21.79,4.36,17.43
+7431,FamilyFood Express,4/11/2024,Chicken Breast,5,19.76,98.8,9.88,88.92
+7421,FamilyFood Express,15-11-2023,Bread,2,25.52,51.04,2.39,48.65
+7418,FamilyFood Express,23-03-2024,Pasta,4,21.01,84.04,8.4,75.64
+7396,FamilyFood Express,28-02-2024,Eggs,5,1.07,5.35,1.07,4.28
+7389,FamilyFood Express,30-05-2025,Rice,2,8.32,16.64,1.66,14.98
+7383,FamilyFood Express,8/4/2024,Orange Juice,4,16.37,65.48,9.82,55.66
+7375,FamilyFood Express,13-01-2025,Eggs,5,15.32,76.6,15.32,61.28
+7367,FamilyFood Express,23-11-2024,Cheese,5,29.86,149.3,4.13,145.17
+7367,FamilyFood Express,24-07-2024,Rice,5,2.18,10.9,1.64,9.26
+7364,FamilyFood Express,26-06-2024,Apples,5,14.97,74.85,3.67,71.18
+7363,FamilyFood Express,11/2/2024,Onions,1,11.27,11.27,1.13,10.14
+7353,FamilyFood Express,3/4/2025,Rice,3,13.32,39.96,5.99,33.97
+7338,FamilyFood Express,22-05-2024,Bread,5,1.46,7.3,1.46,5.84
+7337,FamilyFood Express,5/6/2025,Carrots,2,23.28,46.56,3.28,43.28
+7334,FamilyFood Express,26-04-2024,Onions,3,21.91,65.73,4.31,61.42
+7333,FamilyFood Express,14-03-2024,Salmon,5,16.16,80.8,16.16,64.64
+7329,FamilyFood Express,1/9/2024,Salmon,2,8.36,16.72,1.47,15.25
+7322,FamilyFood Express,2/11/2023,Onions,3,5.84,17.52,0,17.52
+7311,FamilyFood Express,5/7/2025,Potatoes,3,29.04,87.12,0,87.12
+7311,FamilyFood Express,16-08-2023,Tomatoes,2,24.72,49.44,1.31,48.13
+7302,FamilyFood Express,30-05-2025,Onions,2,29.39,58.78,8.82,49.96
+7293,FamilyFood Express,8/6/2025,Cheese,5,4.11,20.55,3.51,17.04
+7291,FamilyFood Express,24-08-2024,Cheese,5,15.36,76.8,0,76.8
+7291,FamilyFood Express,6/5/2024,Rice,4,12.71,50.84,5.08,45.76
+7290,FamilyFood Express,16-10-2024,Apples,4,1.18,4.72,0.47,4.25
+7288,FamilyFood Express,15-03-2025,Milk,4,1.68,6.72,1.34,5.38
+7286,FamilyFood Express,30-06-2024,Yogurt,3,15.45,46.35,0,46.35
+7276,FamilyFood Express,15-10-2023,Yogurt,4,9.97,39.88,5.98,33.9
+7274,FamilyFood Express,4/2/2024,Orange Juice,1,7.34,7.34,2.06,5.28
+7272,FamilyFood Express,20-10-2024,Eggs,3,28.6,85.8,3.46,82.34
+7270,FamilyFood Express,29-03-2025,Cereal,1,3.72,3.72,0.37,3.35
+7267,FamilyFood Express,30-11-2024,Cereal,3,7.33,21.99,4.4,17.59
+7266,FamilyFood Express,20-07-2024,Salmon,4,12.89,51.56,4.9,46.66
+7256,FamilyFood Express,31-08-2024,Bananas,5,26.01,130.05,26.01,104.04
+7252,FamilyFood Express,11/11/2024,Salmon,4,2.8,11.2,1.12,10.08
+7246,FamilyFood Express,1/6/2024,Pasta,4,29.2,116.8,17.52,99.28
+7244,FamilyFood Express,8/4/2025,Apples,1,6.53,6.53,4.96,1.57
+7242,FamilyFood Express,6/5/2025,Onions,4,24.83,99.32,2.06,97.26
+7237,FamilyFood Express,16-12-2023,Salmon,2,17.75,35.5,7.1,28.4
+7232,FamilyFood Express,11/8/2024,Potatoes,5,23.67,118.35,17.75,100.6
+7229,FamilyFood Express,29-11-2023,Tomatoes,1,4.79,4.79,0,4.79
+7227,FamilyFood Express,12/10/2023,Bread,2,22.08,44.16,2.34,41.82
+7225,FamilyFood Express,9/2/2025,Bread,5,25.85,129.25,2.74,126.51
+7224,FamilyFood Express,22-04-2025,Salmon,5,5.53,27.65,4.15,23.5
+7223,FamilyFood Express,22-10-2024,Ground Beef,5,8.54,42.7,0,42.7
+7211,FamilyFood Express,14-01-2025,Cereal,2,22.19,44.38,0,44.38
+7211,FamilyFood Express,17-04-2024,Onions,2,17.08,34.16,6.83,27.33
+7211,FamilyFood Express,10/3/2024,Salmon,4,5.84,23.36,4.67,18.69
+7209,FamilyFood Express,24-04-2024,Cheese,3,14.29,42.87,1.38,41.49
+7209,FamilyFood Express,8/8/2023,Yogurt,1,25.05,25.05,1.86,23.19
+7201,FamilyFood Express,7/10/2023,Salmon,2,13.22,26.44,5.29,21.15
+7184,FamilyFood Express,24-05-2024,Apples,4,13.41,53.64,2.74,50.9
+7179,FamilyFood Express,9/10/2024,Cereal,3,24.49,73.47,2.36,71.11
+7176,FamilyFood Express,3/10/2023,Ground Beef,2,8.9,17.8,2.67,15.13
+7173,FamilyFood Express,6/4/2024,Apples,1,17.3,17.3,4.92,12.38
+7172,FamilyFood Express,4/12/2023,Chicken Breast,5,20.57,102.85,10.29,92.56
+7171,FamilyFood Express,18-12-2024,Apples,5,1.12,5.6,1.12,4.48
+7167,FamilyFood Express,27-12-2023,Chicken Breast,5,16.29,81.45,0,81.45
+7164,FamilyFood Express,27-05-2025,Carrots,4,5.63,22.52,3.38,19.14
+7163,FamilyFood Express,28-06-2024,Pasta,3,25.87,77.61,1.7,75.91
+7161,FamilyFood Express,11/3/2024,Cheese,3,6.15,18.45,1.84,16.61
+7150,FamilyFood Express,7/7/2024,Cheese,4,16.1,64.4,9.66,54.74
+7149,FamilyFood Express,10/6/2024,Apples,4,11.17,44.68,4.47,40.21
+7129,FamilyFood Express,5/6/2024,Yogurt,1,7.12,7.12,1.07,6.05
+7126,FamilyFood Express,21-03-2025,Salmon,5,18.69,93.45,2.98,90.47
+7121,FamilyFood Express,24-06-2024,Salmon,1,9.31,9.31,0,9.31
+7118,FamilyFood Express,12/7/2024,Pasta,1,3.64,3.64,0,3.64
+7114,FamilyFood Express,15-04-2025,Cheese,3,22.25,66.75,10.01,56.74
+7112,FamilyFood Express,17-06-2024,Carrots,1,2.56,2.56,0,2.56
+7108,FamilyFood Express,7/11/2023,Ground Beef,2,28.38,56.76,8.51,48.25
+7108,FamilyFood Express,19-07-2025,Pasta,3,13.16,39.48,2.16,37.32
+7105,FamilyFood Express,28-04-2025,Salmon,5,4.81,24.05,2.82,21.23
+7102,FamilyFood Express,28-07-2024,Bananas,3,23.33,69.99,10.5,59.49
+7095,FamilyFood Express,16-07-2024,Bread,4,1.83,7.32,2.08,5.24
+7092,FamilyFood Express,13-11-2023,Orange Juice,3,17.01,51.03,7.65,43.38
+7086,FamilyFood Express,30-10-2023,Rice,1,28.38,28.38,3.9,24.48
+7081,FamilyFood Express,10/10/2024,Bananas,3,23.89,71.67,0,71.67
+7079,FamilyFood Express,17-10-2023,Tomatoes,4,12.38,49.52,4.95,44.57
+7078,FamilyFood Express,8/1/2025,Eggs,1,20.53,20.53,3.3,17.23
+7071,FamilyFood Express,29-09-2023,Yogurt,1,27.74,27.74,2.15,25.59
+7070,FamilyFood Express,22-01-2024,Eggs,3,1.39,4.17,0.63,3.54
+7070,FamilyFood Express,9/9/2024,Potatoes,3,25.4,76.2,1.4,74.8
+7065,FamilyFood Express,8/5/2024,Apples,4,25.17,100.68,4.94,95.74
+7049,FamilyFood Express,1/11/2024,Tomatoes,5,14.72,73.6,11.04,62.56
+7046,FamilyFood Express,25-07-2024,Bananas,5,4.65,23.25,1.48,21.77
+7046,FamilyFood Express,8/8/2024,Onions,1,23.15,23.15,4.39,18.76
+7044,FamilyFood Express,4/8/2024,Eggs,5,8.42,42.1,0,42.1
+7044,FamilyFood Express,9/1/2024,Tomatoes,5,5.54,27.7,4.75,22.95
+7043,FamilyFood Express,15-12-2023,Rice,2,26.35,52.7,3.62,49.08
+7038,FamilyFood Express,10/1/2025,Potatoes,5,19.09,95.45,2.47,92.98
+7033,FamilyFood Express,8/11/2024,Rice,3,17.39,52.17,1.22,50.95
+7029,FamilyFood Express,11/7/2024,Carrots,3,28.36,85.08,3.87,81.21
+7022,FamilyFood Express,4/11/2023,Onions,1,1.01,1.01,4.44,-3.43
+7018,FamilyFood Express,2/10/2024,Salmon,1,2.92,2.92,0,2.92
+7012,FamilyFood Express,11/6/2024,Milk,1,24.56,24.56,0,24.56
+7010,FamilyFood Express,1/10/2024,Eggs,1,26.24,26.24,3.94,22.3
+7001,FamilyFood Express,14-05-2024,Chicken Breast,1,16.7,16.7,3.34,13.36
+6994,FamilyFood Express,22-09-2024,Tomatoes,3,28.14,84.42,0,84.42
+6993,FamilyFood Express,16-04-2024,Bananas,5,26.61,133.05,3.05,130
+6992,FamilyFood Express,16-10-2023,Orange Juice,5,7.91,39.55,0,39.55
+6992,FamilyFood Express,22-03-2025,Potatoes,1,10.65,10.65,2.13,8.52
+6990,FamilyFood Express,15-03-2025,Yogurt,1,22.74,22.74,3.41,19.33
+6977,FamilyFood Express,25-02-2025,Eggs,1,29.11,29.11,2.13,26.98
+6977,FamilyFood Express,11/12/2023,Onions,2,15.66,31.32,4.52,26.8
+6963,FamilyFood Express,30-05-2024,Eggs,4,11.6,46.4,9.28,37.12
+6947,FamilyFood Express,19-06-2025,Rice,3,7.68,23.04,3.46,19.58
+6942,FamilyFood Express,23-10-2023,Carrots,1,8.4,8.4,1.68,6.72
+6940,FamilyFood Express,2/4/2024,Potatoes,3,6.19,18.57,0,18.57
+6931,FamilyFood Express,8/9/2024,Eggs,2,23.3,46.6,6.99,39.61
+6928,FamilyFood Express,14-10-2023,Cereal,2,23.58,47.16,1.95,45.21
+6928,FamilyFood Express,21-08-2023,Rice,4,7.54,30.16,3.02,27.14
+6927,FamilyFood Express,2/12/2024,Milk,2,8.73,17.46,2.62,14.84
+6927,FamilyFood Express,6/10/2023,Milk,2,8.8,17.6,4.95,12.65
+6925,FamilyFood Express,28-10-2024,Cheese,4,14.95,59.8,1.66,58.14
+6922,FamilyFood Express,5/9/2024,Chicken Breast,1,29.25,29.25,2.93,26.32
+6912,FamilyFood Express,10/10/2024,Yogurt,1,3.97,3.97,4.16,-0.19
+6909,FamilyFood Express,28-10-2023,Potatoes,4,24.1,96.4,2.92,93.48
+6908,FamilyFood Express,28-09-2023,Potatoes,3,17.32,51.96,5.2,46.76
+6905,FamilyFood Express,17-02-2024,Cereal,3,18.87,56.61,8.49,48.12
+6900,FamilyFood Express,19-09-2023,Yogurt,1,21.37,21.37,4.27,17.1
+6896,FamilyFood Express,20-03-2025,Potatoes,4,18.42,73.68,2.16,71.52
+6890,FamilyFood Express,26-01-2025,Eggs,4,13.94,55.76,1.45,54.31
+6890,FamilyFood Express,1/2/2025,Orange Juice,1,5.59,5.59,0.84,4.75
+6886,FamilyFood Express,2/4/2024,Carrots,5,5.49,27.45,5.49,21.96
+6882,FamilyFood Express,14-08-2023,Yogurt,5,24.36,121.8,2.01,119.79
+6881,FamilyFood Express,26-10-2024,Cereal,3,19.93,59.79,3.58,56.21
+6876,FamilyFood Express,23-09-2023,Bananas,3,26.14,78.42,15.68,62.74
+6873,FamilyFood Express,24-05-2024,Carrots,1,17.19,17.19,2.58,14.61
+6870,FamilyFood Express,27-03-2025,Tomatoes,3,24.92,74.76,14.95,59.81
+6869,FamilyFood Express,28-05-2025,Cheese,2,9.06,18.12,2.72,15.4
+6862,FamilyFood Express,17-01-2024,Salmon,1,22.07,22.07,4.99,17.08
+6848,FamilyFood Express,6/6/2025,Potatoes,1,5.46,5.46,1.09,4.37
+6816,FamilyFood Express,14-12-2023,Cheese,4,23.44,93.76,1.11,92.65
+6813,FamilyFood Express,17-04-2025,Chicken Breast,2,14.03,28.06,3.14,24.92
+6807,FamilyFood Express,1/3/2024,Pasta,5,6.96,34.8,6.96,27.84
+6802,FamilyFood Express,1/10/2023,Tomatoes,3,4.49,13.47,2.02,11.45
+6793,FamilyFood Express,15-06-2025,Tomatoes,5,12.98,64.9,1.64,63.26
+6781,FamilyFood Express,13-09-2023,Tomatoes,5,10.32,51.6,4.48,47.12
+6780,FamilyFood Express,9/2/2024,Bread,1,25.71,25.71,2.57,23.14
+6776,FamilyFood Express,26-11-2024,Cheese,1,28.16,28.16,5.63,22.53
+6772,FamilyFood Express,24-01-2024,Pasta,2,9.79,19.58,2.94,16.64
+6770,FamilyFood Express,16-12-2023,Orange Juice,5,25.81,129.05,19.36,109.69
+6766,FamilyFood Express,24-05-2025,Salmon,4,23.83,95.32,14.3,81.02
+6753,FamilyFood Express,18-02-2025,Orange Juice,1,26.28,26.28,2.5,23.78
+6747,FamilyFood Express,23-09-2024,Potatoes,5,11.38,56.9,11.38,45.52
+6744,FamilyFood Express,5/6/2025,Eggs,2,9.94,19.88,3.41,16.47
+6733,FamilyFood Express,28-01-2024,Orange Juice,5,19.34,96.7,19.34,77.36
+6731,FamilyFood Express,3/4/2024,Chicken Breast,5,6.95,34.75,6.95,27.8
+6727,FamilyFood Express,29-07-2025,Ground Beef,3,7.09,21.27,2.13,19.14
+6724,FamilyFood Express,5/5/2024,Cereal,5,1.94,9.7,0,9.7
+6718,FamilyFood Express,21-06-2025,Milk,3,15.7,47.1,4.71,42.39
+6697,FamilyFood Express,7/11/2023,Salmon,5,17.85,89.25,8.93,80.32
+6692,FamilyFood Express,8/2/2025,Milk,2,2.35,4.7,2.8,1.9
+6675,FamilyFood Express,12/12/2024,Bread,1,6.79,6.79,1.36,5.43
+6666,FamilyFood Express,17-09-2023,Orange Juice,4,27.4,109.6,0,109.6
+6661,FamilyFood Express,5/11/2024,Cheese,4,6.68,26.72,2.67,24.05
+6658,FamilyFood Express,11/6/2024,Yogurt,4,2.09,8.36,0,8.36
+6655,FamilyFood Express,5/7/2024,Tomatoes,3,29.87,89.61,17.92,71.69
+6654,FamilyFood Express,29-03-2025,Cheese,4,6.3,25.2,2.15,23.05
+6654,FamilyFood Express,21-04-2024,Yogurt,3,22.26,66.78,0,66.78
+6651,FamilyFood Express,26-08-2023,Chicken Breast,4,24.29,97.16,14.57,82.59
+6642,FamilyFood Express,18-12-2024,Ground Beef,1,24.93,24.93,3.74,21.19
+6635,FamilyFood Express,17-11-2024,Cereal,1,18.05,18.05,1.28,16.77
+6631,FamilyFood Express,1/7/2025,Potatoes,4,13.22,52.88,7.93,44.95
+6629,FamilyFood Express,2/5/2025,Potatoes,5,10.08,50.4,0,50.4
+6626,FamilyFood Express,11/2/2025,Apples,5,14.39,71.95,14.39,57.56
+6620,FamilyFood Express,22-12-2024,Potatoes,2,23.05,46.1,0,46.1
+6617,FamilyFood Express,12/1/2024,Eggs,3,2.5,7.5,4.74,2.76
+6598,FamilyFood Express,24-03-2025,Chicken Breast,2,2.87,5.74,0.86,4.88
+6590,FamilyFood Express,16-08-2023,Bread,5,27.7,138.5,2.31,136.19
+6582,FamilyFood Express,28-12-2023,Eggs,1,13.27,13.27,2.65,10.62
+6573,FamilyFood Express,1/11/2023,Bread,4,1.55,6.2,0.93,5.27
+6567,FamilyFood Express,5/5/2024,Potatoes,3,4.27,12.81,2.56,10.25
+6562,FamilyFood Express,26-01-2024,Cheese,2,8.18,16.36,4.79,11.57
+6559,FamilyFood Express,19-04-2025,Rice,3,1.63,4.89,0.73,4.16
+6555,FamilyFood Express,13-10-2024,Yogurt,4,6.27,25.08,2.51,22.57
+6553,FamilyFood Express,10/5/2025,Yogurt,5,9.76,48.8,4.11,44.69
+6549,FamilyFood Express,22-04-2025,Eggs,4,7.74,30.96,3.1,27.86
+6543,FamilyFood Express,15-01-2025,Onions,5,11.19,55.95,11.19,44.76
+6539,FamilyFood Express,23-08-2023,Milk,4,3.54,14.16,4.88,9.28
+6531,FamilyFood Express,22-05-2025,Onions,1,11.86,11.86,1.78,10.08
+6530,FamilyFood Express,22-02-2024,Yogurt,4,14.92,59.68,2.97,56.71
+6523,FamilyFood Express,12/4/2025,Tomatoes,2,13.93,27.86,4.18,23.68
+6517,FamilyFood Express,17-06-2025,Salmon,3,25.72,77.16,1.13,76.03
+6514,FamilyFood Express,25-10-2023,Eggs,2,20.12,40.24,6.04,34.2
+6511,FamilyFood Express,4/9/2024,Cheese,1,5.64,5.64,0.56,5.08
+6507,FamilyFood Express,7/1/2025,Salmon,2,16.1,32.2,2.75,29.45
+6493,FamilyFood Express,12/4/2025,Tomatoes,5,13.43,67.15,4.83,62.32
+6491,FamilyFood Express,18-10-2023,Cheese,2,23.29,46.58,6.99,39.59
+6489,FamilyFood Express,15-03-2024,Chicken Breast,4,2.95,11.8,2.36,9.44
+6484,FamilyFood Express,6/7/2024,Tomatoes,3,17.26,51.78,3.37,48.41
+6482,FamilyFood Express,27-09-2023,Yogurt,5,18.78,93.9,9.39,84.51
+6464,FamilyFood Express,12/2/2024,Tomatoes,5,28.85,144.25,14.43,129.82
+6456,FamilyFood Express,3/4/2025,Milk,1,29.74,29.74,2.97,26.77
+6456,FamilyFood Express,22-04-2025,Milk,3,26.31,78.93,2.83,76.1
+6455,FamilyFood Express,29-03-2024,Potatoes,3,29.69,89.07,13.36,75.71
+6447,FamilyFood Express,18-11-2023,Yogurt,1,7.06,7.06,0,7.06
+6442,FamilyFood Express,5/4/2025,Bananas,3,17.06,51.18,1.52,49.66
+6439,FamilyFood Express,12/6/2025,Yogurt,5,5.67,28.35,1.97,26.38
+6438,FamilyFood Express,6/3/2024,Carrots,2,3.46,6.92,1.04,5.88
+6432,FamilyFood Express,16-04-2025,Apples,4,1.01,4.04,0.81,3.23
+6432,FamilyFood Express,10/11/2023,Bread,2,23.4,46.8,7.02,39.78
+6427,FamilyFood Express,11/1/2025,Orange Juice,2,25.74,51.48,3.95,47.53
+6427,FamilyFood Express,19-10-2024,Potatoes,5,7.31,36.55,5.48,31.07
+6421,FamilyFood Express,1/10/2024,Eggs,3,9.72,29.16,1.67,27.49
+6419,FamilyFood Express,6/5/2024,Bread,1,7.74,7.74,2.91,4.83
+6413,FamilyFood Express,1/10/2023,Pasta,4,10.85,43.4,2.13,41.27
+6411,FamilyFood Express,14-02-2025,Yogurt,3,2.16,6.48,0,6.48
+6411,FamilyFood Express,21-12-2024,Yogurt,3,6.48,19.44,3.43,16.01
+6409,FamilyFood Express,3/12/2024,Onions,4,26.97,107.88,21.58,86.3
+6404,FamilyFood Express,1/2/2024,Salmon,4,2.6,10.4,1.04,9.36
+6401,FamilyFood Express,19-10-2023,Chicken Breast,2,27.77,55.54,8.33,47.21
+6400,FamilyFood Express,8/1/2025,Potatoes,4,25.52,102.08,3.3,98.78
+6399,FamilyFood Express,13-07-2024,Pasta,3,24.79,74.37,3.92,70.45
+6383,FamilyFood Express,30-05-2025,Yogurt,1,21.56,21.56,3.09,18.47
+6381,FamilyFood Express,29-04-2025,Orange Juice,5,6.36,31.8,6.36,25.44
+6378,FamilyFood Express,10/3/2024,Chicken Breast,1,9.41,9.41,1.88,7.53
+6375,FamilyFood Express,8/11/2023,Ground Beef,4,12.26,49.04,4.9,44.14
+6374,FamilyFood Express,17-07-2025,Tomatoes,5,10.78,53.9,8.08,45.82
+6373,FamilyFood Express,30-07-2025,Salmon,2,18.59,37.18,5.58,31.6
+6372,FamilyFood Express,13-10-2023,Ground Beef,1,8.75,8.75,4.83,3.92
+6372,FamilyFood Express,1/1/2025,Yogurt,4,3.25,13,3.24,9.76
+6370,FamilyFood Express,30-11-2023,Ground Beef,5,29.53,147.65,22.15,125.5
+6364,FamilyFood Express,1/8/2025,Bread,3,19.84,59.52,4.54,54.98
+6355,FamilyFood Express,25-04-2024,Tomatoes,5,15.65,78.25,0,78.25
+6353,FamilyFood Express,5/6/2024,Bread,3,28.01,84.03,0,84.03
+6347,FamilyFood Express,30-08-2023,Cereal,1,11.06,11.06,1.66,9.4
+6345,FamilyFood Express,10/4/2024,Tomatoes,3,14.55,43.65,8.73,34.92
+6327,FamilyFood Express,28-05-2024,Bread,3,9.7,29.1,1.46,27.64
+6325,FamilyFood Express,2/1/2025,Chicken Breast,2,28.99,57.98,11.6,46.38
+6325,FamilyFood Express,26-12-2023,Rice,3,25.67,77.01,0,77.01
+6315,FamilyFood Express,7/6/2025,Bananas,2,19.31,38.62,2.09,36.53
+6314,FamilyFood Express,16-04-2025,Onions,3,22.05,66.15,9.92,56.23
+6314,FamilyFood Express,1/4/2025,Pasta,1,2.51,2.51,0.25,2.26
+6313,FamilyFood Express,22-05-2025,Apples,1,12.08,12.08,2.42,9.66
+6310,FamilyFood Express,20-08-2024,Rice,2,12.72,25.44,0,25.44
+6304,FamilyFood Express,19-08-2023,Tomatoes,1,17.16,17.16,3.43,13.73
+6302,FamilyFood Express,3/2/2025,Bread,4,28.42,113.68,22.74,90.94
+6301,FamilyFood Express,2/8/2025,Bananas,2,1.69,3.38,0.68,2.7
+6295,FamilyFood Express,8/6/2025,Potatoes,2,26.36,52.72,7.91,44.81
+6286,FamilyFood Express,2/8/2025,Ground Beef,2,14.1,28.2,5.64,22.56
+6280,FamilyFood Express,17-11-2024,Bread,1,27.23,27.23,2.72,24.51
+6279,FamilyFood Express,2/8/2024,Salmon,5,11.83,59.15,4.21,54.94
+6277,FamilyFood Express,11/5/2025,Pasta,2,10.35,20.7,3.67,17.03
+6272,FamilyFood Express,15-02-2024,Chicken Breast,1,28.63,28.63,2.16,26.47
+6272,FamilyFood Express,12/6/2025,Tomatoes,2,26.84,53.68,10.74,42.94
+6269,FamilyFood Express,31-03-2025,Eggs,5,29.02,145.1,21.76,123.34
+6260,FamilyFood Express,8/1/2025,Chicken Breast,4,22.6,90.4,9.04,81.36
+6253,FamilyFood Express,17-11-2024,Pasta,5,20.38,101.9,20.38,81.52
+6253,FamilyFood Express,7/2/2024,Yogurt,4,17.45,69.8,1.26,68.54
+6246,FamilyFood Express,17-07-2025,Carrots,3,14.57,43.71,4.37,39.34
+6241,FamilyFood Express,4/3/2024,Rice,5,13.43,67.15,2.13,65.02
+6238,FamilyFood Express,30-06-2025,Bananas,3,23.71,71.13,14.23,56.9
+6236,FamilyFood Express,6/1/2025,Cheese,4,8.94,35.76,3.58,32.18
+6231,FamilyFood Express,27-02-2025,Salmon,1,3.11,3.11,0.31,2.8
+6224,FamilyFood Express,28-10-2024,Orange Juice,3,5.2,15.6,2.27,13.33
+6221,FamilyFood Express,29-07-2025,Cheese,3,6.26,18.78,1.9,16.88
+6218,FamilyFood Express,11/12/2023,Chicken Breast,4,9.51,38.04,4.5,33.54
+6213,FamilyFood Express,7/3/2025,Milk,3,3.98,11.94,0,11.94
+6198,FamilyFood Express,15-03-2025,Apples,2,21.88,43.76,4.96,38.8
+6194,FamilyFood Express,17-12-2024,Yogurt,4,6.33,25.32,1.29,24.03
+6188,FamilyFood Express,5/12/2024,Cheese,5,8.35,41.75,2.46,39.29
+6185,FamilyFood Express,17-11-2023,Ground Beef,4,18.83,75.32,7.53,67.79
+6180,FamilyFood Express,28-07-2025,Cheese,3,4.33,12.99,2.6,10.39
+6179,FamilyFood Express,2/12/2023,Onions,2,14.73,29.46,0,29.46
+6168,FamilyFood Express,13-06-2024,Carrots,4,20.7,82.8,1.46,81.34
+6161,FamilyFood Express,26-07-2025,Orange Juice,1,18.33,18.33,1.66,16.67
+6155,FamilyFood Express,19-01-2024,Bananas,5,27.83,139.15,20.87,118.28
+6152,FamilyFood Express,19-08-2023,Carrots,5,19.27,96.35,3.93,92.42
+6150,FamilyFood Express,23-12-2024,Milk,4,8.92,35.68,5.35,30.33
+6147,FamilyFood Express,22-12-2023,Bananas,3,3.25,9.75,1.95,7.8
+6147,FamilyFood Express,8/2/2024,Yogurt,3,28.4,85.2,12.78,72.42
+6145,FamilyFood Express,17-06-2024,Chicken Breast,2,19.56,39.12,0,39.12
+6143,FamilyFood Express,3/1/2025,Rice,1,11.03,11.03,0,11.03
+6139,FamilyFood Express,27-06-2024,Milk,1,29.42,29.42,2.74,26.68
+6139,FamilyFood Express,10/7/2024,Rice,5,10.74,53.7,0,53.7
+6138,FamilyFood Express,20-09-2023,Tomatoes,5,16.38,81.9,4.17,77.73
+6134,FamilyFood Express,12/11/2024,Ground Beef,4,21.93,87.72,0,87.72
+6133,FamilyFood Express,18-05-2024,Chicken Breast,1,18.79,18.79,0,18.79
+6129,FamilyFood Express,27-10-2024,Eggs,3,16.16,48.48,9.7,38.78
+6126,FamilyFood Express,23-06-2024,Carrots,3,4.68,14.04,4.02,10.02
+6123,FamilyFood Express,1/1/2024,Potatoes,1,21.65,21.65,3.25,18.4
+6119,FamilyFood Express,6/5/2024,Onions,1,24.83,24.83,2.48,22.35
+6111,FamilyFood Express,27-10-2024,Tomatoes,2,19.6,39.2,3.12,36.08
+6110,FamilyFood Express,29-04-2024,Salmon,4,2.4,9.6,4.47,5.13
+6107,FamilyFood Express,11/6/2024,Carrots,5,15.31,76.55,7.66,68.89
+6105,FamilyFood Express,17-02-2025,Cheese,4,7.89,31.56,6.31,25.25
+6095,FamilyFood Express,24-01-2025,Eggs,1,2.72,2.72,0.54,2.18
+6090,FamilyFood Express,17-04-2024,Chicken Breast,3,22.26,66.78,4.2,62.58
+6085,FamilyFood Express,28-01-2024,Apples,5,12.39,61.95,4.02,57.93
+6085,FamilyFood Express,30-07-2024,Onions,1,20.29,20.29,4.06,16.23
+6083,FamilyFood Express,8/3/2025,Cheese,5,15.18,75.9,7.59,68.31
+6080,FamilyFood Express,10/9/2024,Apples,2,25,50,2.35,47.65
+6070,FamilyFood Express,26-04-2025,Cheese,2,15.4,30.8,1.86,28.94
+6067,FamilyFood Express,11/6/2024,Cereal,3,11.69,35.07,1.95,33.12
+6067,FamilyFood Express,5/1/2025,Chicken Breast,4,10.57,42.28,0,42.28
+6062,FamilyFood Express,22-07-2025,Potatoes,2,21.64,43.28,3.31,39.97
+6055,FamilyFood Express,27-08-2024,Ground Beef,4,22.95,91.8,1.55,90.25
+6053,FamilyFood Express,11/9/2023,Bananas,4,5.31,21.24,3.66,17.58
+6051,FamilyFood Express,31-07-2024,Orange Juice,4,1.3,5.2,0.78,4.42
+6050,FamilyFood Express,17-07-2024,Apples,4,28.72,114.88,17.23,97.65
+6050,FamilyFood Express,16-05-2024,Bread,4,18.46,73.84,2.18,71.66
+6049,FamilyFood Express,18-02-2025,Bread,3,14.5,43.5,1.34,42.16
+6040,FamilyFood Express,16-04-2025,Ground Beef,1,12.45,12.45,1.87,10.58
+6039,FamilyFood Express,11/11/2024,Potatoes,3,22.74,68.22,1.91,66.31
+6038,FamilyFood Express,8/2/2024,Apples,2,7.27,14.54,0,14.54
+6038,FamilyFood Express,26-10-2023,Pasta,4,4.45,17.8,2.78,15.02
+6026,FamilyFood Express,9/12/2023,Ground Beef,4,13.13,52.52,3.14,49.38
+6023,FamilyFood Express,18-02-2024,Carrots,3,28.85,86.55,1.4,85.15
+6005,FamilyFood Express,20-02-2025,Bread,2,3.7,7.4,1.11,6.29
+6003,FamilyFood Express,5/11/2023,Pasta,2,1.8,3.6,0.72,2.88
+6000,FamilyFood Express,5/5/2025,Rice,4,8.09,32.36,4.85,27.51
+5991,FamilyFood Express,12/8/2023,Bananas,3,13.06,39.18,4.97,34.21
+5984,FamilyFood Express,9/5/2025,Tomatoes,1,28.91,28.91,2.89,26.02
+5982,FamilyFood Express,31-01-2025,Bananas,1,20.99,20.99,2.1,18.89
+5979,FamilyFood Express,3/3/2025,Milk,3,17.01,51.03,7.65,43.38
+5978,FamilyFood Express,12/10/2023,Cereal,3,10.01,30.03,0,30.03
+5961,FamilyFood Express,26-11-2024,Cereal,3,9.77,29.31,5.86,23.45
+5961,FamilyFood Express,16-04-2025,Eggs,3,5.97,17.91,1.79,16.12
+5961,FamilyFood Express,10/2/2024,Salmon,1,4.36,4.36,0,4.36
+5956,FamilyFood Express,24-11-2024,Cereal,1,10.55,10.55,1.58,8.97
+5951,FamilyFood Express,23-12-2024,Rice,2,7.22,14.44,0,14.44
+5949,FamilyFood Express,8/1/2024,Pasta,3,1.57,4.71,0,4.71
+5949,FamilyFood Express,16-08-2024,Yogurt,3,13.52,40.56,8.11,32.45
+5947,FamilyFood Express,1/11/2024,Rice,3,26.38,79.14,0,79.14
+5945,FamilyFood Express,8/12/2023,Salmon,1,10.4,10.4,2.08,8.32
+5944,FamilyFood Express,17-06-2025,Yogurt,5,7.3,36.5,0,36.5
+5942,FamilyFood Express,13-01-2024,Bananas,1,27.73,27.73,4.16,23.57
+5941,FamilyFood Express,28-05-2025,Rice,2,16,32,0,32
+5934,FamilyFood Express,9/11/2023,Potatoes,2,17.1,34.2,1.76,32.44
+5933,FamilyFood Express,2/3/2024,Onions,2,7.01,14.02,2,12.02
+5930,FamilyFood Express,17-06-2024,Carrots,3,3.51,10.53,2.11,8.42
+5920,FamilyFood Express,3/9/2024,Ground Beef,2,2.46,4.92,0,4.92
+5915,FamilyFood Express,27-07-2024,Bananas,4,27.7,110.8,2.72,108.08
+5914,FamilyFood Express,29-05-2025,Potatoes,4,24.42,97.68,14.65,83.03
+5911,FamilyFood Express,9/8/2024,Cereal,4,27.38,109.52,0,109.52
+5906,FamilyFood Express,8/7/2025,Ground Beef,1,29.28,29.28,2.93,26.35
+5905,FamilyFood Express,30-07-2025,Tomatoes,2,18.25,36.5,5.47,31.03
+5902,FamilyFood Express,21-11-2023,Ground Beef,5,23.43,117.15,3.6,113.55
+5902,FamilyFood Express,10/11/2024,Potatoes,5,7.98,39.9,0,39.9
+5901,FamilyFood Express,15-12-2024,Cheese,4,4.89,19.56,1.96,17.6
+5896,FamilyFood Express,25-02-2024,Potatoes,4,8.21,32.84,3.28,29.56
+5892,FamilyFood Express,14-03-2025,Salmon,2,13.71,27.42,2.74,24.68
+5891,FamilyFood Express,18-05-2025,Cereal,5,20.11,100.55,3.27,97.28
+5890,FamilyFood Express,28-01-2024,Onions,2,3.04,6.08,0,6.08
+5889,FamilyFood Express,21-05-2025,Cheese,3,19.42,58.26,0,58.26
+5888,FamilyFood Express,21-10-2024,Bread,5,18.94,94.7,18.94,75.76
+5876,FamilyFood Express,27-03-2025,Carrots,5,5.75,28.75,4.31,24.44
+5873,FamilyFood Express,20-07-2025,Pasta,3,9.55,28.65,2.87,25.78
+5847,FamilyFood Express,31-01-2025,Orange Juice,5,16.1,80.5,16.1,64.4
+5846,FamilyFood Express,23-05-2025,Eggs,1,3.88,3.88,0.39,3.49
+5844,FamilyFood Express,10/10/2024,Milk,2,13.11,26.22,4.99,21.23
+5843,FamilyFood Express,1/4/2024,Potatoes,4,29.89,119.56,0,119.56
+5840,FamilyFood Express,25-06-2024,Milk,3,13.31,39.93,4.23,35.7
+5839,FamilyFood Express,17-04-2025,Carrots,1,21.49,21.49,2.15,19.34
+5837,FamilyFood Express,24-08-2023,Eggs,2,20.19,40.38,8.08,32.3
+5835,FamilyFood Express,8/3/2025,Cereal,1,2.72,2.72,0,2.72
+5835,FamilyFood Express,16-04-2024,Rice,4,29.93,119.72,17.96,101.76
+5833,FamilyFood Express,21-10-2024,Bread,4,6.25,25,5,20
+5833,FamilyFood Express,18-05-2024,Milk,2,4.39,8.78,0.88,7.9
+5820,FamilyFood Express,26-01-2024,Onions,4,10.97,43.88,4.39,39.49
+5813,FamilyFood Express,12/4/2024,Ground Beef,1,10.5,10.5,1.57,8.93
+5808,FamilyFood Express,9/7/2024,Bread,1,22.86,22.86,4.57,18.29
+5807,FamilyFood Express,10/1/2024,Rice,4,28.82,115.28,11.53,103.75
+5803,FamilyFood Express,12/5/2025,Onions,1,2.46,2.46,4.71,-2.25
+5794,FamilyFood Express,18-03-2024,Tomatoes,4,1.45,5.8,0,5.8
+5786,FamilyFood Express,29-01-2025,Orange Juice,4,11.7,46.8,7.02,39.78
+5781,FamilyFood Express,23-06-2024,Bananas,1,22.53,22.53,3.94,18.59
+5781,FamilyFood Express,5/9/2024,Eggs,1,14.31,14.31,1.29,13.02
+5778,FamilyFood Express,25-02-2024,Milk,5,25.22,126.1,25.22,100.88
+5777,FamilyFood Express,17-10-2024,Yogurt,5,14.14,70.7,10.61,60.09
+5775,FamilyFood Express,27-02-2025,Tomatoes,4,21.47,85.88,2.27,83.61
+5773,FamilyFood Express,13-05-2025,Cereal,2,27.26,54.52,1.06,53.46
+5742,FamilyFood Express,17-06-2025,Orange Juice,2,19.85,39.7,4.55,35.15
+5741,FamilyFood Express,7/10/2023,Bread,5,2.96,14.8,1.48,13.32
+5735,FamilyFood Express,4/2/2025,Bananas,5,8.17,40.85,1.44,39.41
+5732,FamilyFood Express,23-11-2023,Eggs,5,9.77,48.85,9.77,39.08
+5729,FamilyFood Express,15-12-2023,Yogurt,2,18.9,37.8,1.3,36.5
+5728,FamilyFood Express,13-07-2024,Bananas,5,15.62,78.1,0,78.1
+5728,FamilyFood Express,3/10/2023,Potatoes,1,27.71,27.71,0,27.71
+5720,FamilyFood Express,7/2/2024,Cheese,3,27.17,81.51,2.25,79.26
+5720,FamilyFood Express,6/2/2025,Onions,2,9.51,19.02,0,19.02
+5719,FamilyFood Express,12/7/2024,Chicken Breast,4,2.17,8.68,1.74,6.94
+5712,FamilyFood Express,14-01-2025,Pasta,2,8.8,17.6,2.64,14.96
+5708,FamilyFood Express,30-01-2024,Onions,5,21.2,106,21.2,84.8
+5706,FamilyFood Express,12/4/2024,Apples,2,9.14,18.28,0,18.28
+5703,FamilyFood Express,19-06-2024,Cheese,3,16.09,48.27,9.65,38.62
+5703,FamilyFood Express,5/10/2023,Rice,5,20.33,101.65,15.25,86.4
+5700,FamilyFood Express,17-01-2024,Milk,1,14.49,14.49,0,14.49
+5697,FamilyFood Express,20-08-2023,Milk,4,15.71,62.84,6.28,56.56
+5693,FamilyFood Express,7/12/2024,Tomatoes,2,25.35,50.7,5.07,45.63
+5689,FamilyFood Express,31-03-2025,Pasta,5,13.89,69.45,3.39,66.06
+5681,FamilyFood Express,5/2/2024,Onions,3,12.12,36.36,0,36.36
+5678,FamilyFood Express,27-01-2025,Chicken Breast,4,11.73,46.92,1.89,45.03
+5676,FamilyFood Express,20-12-2024,Cheese,2,14.73,29.46,0,29.46
+5669,FamilyFood Express,7/12/2023,Eggs,1,14.06,14.06,0,14.06
+5668,FamilyFood Express,3/4/2025,Apples,5,11.74,58.7,11.74,46.96
+5668,FamilyFood Express,13-03-2025,Carrots,4,8.72,34.88,1.09,33.79
+5658,FamilyFood Express,5/8/2024,Bread,4,27.17,108.68,3.28,105.4
+5653,FamilyFood Express,25-05-2025,Carrots,5,10.74,53.7,5.37,48.33
+5646,FamilyFood Express,25-04-2024,Pasta,3,1.3,3.9,1.41,2.49
+5637,FamilyFood Express,28-05-2024,Bread,3,1.44,4.32,0.65,3.67
+5636,FamilyFood Express,24-10-2023,Salmon,1,24.17,24.17,2.27,21.9
+5634,FamilyFood Express,2/6/2024,Bread,5,6.61,33.05,3.4,29.65
+5632,FamilyFood Express,3/2/2025,Apples,3,19.97,59.91,11.98,47.93
+5625,FamilyFood Express,29-03-2025,Potatoes,3,18.53,55.59,0,55.59
+5616,FamilyFood Express,18-11-2024,Ground Beef,5,7.93,39.65,7.93,31.72
+5616,FamilyFood Express,2/4/2025,Yogurt,4,12.66,50.64,0,50.64
+5605,FamilyFood Express,12/11/2024,Carrots,3,14.85,44.55,4.46,40.09
+5593,FamilyFood Express,5/7/2025,Bananas,2,11.67,23.34,1.1,22.24
+5584,FamilyFood Express,18-10-2023,Cereal,4,29.53,118.12,11.81,106.31
+5583,FamilyFood Express,1/9/2023,Yogurt,3,5.51,16.53,3.96,12.57
+5582,FamilyFood Express,9/5/2025,Cheese,3,21.05,63.15,2.23,60.92
+5581,FamilyFood Express,20-06-2025,Milk,2,25.23,50.46,3.84,46.62
+5573,FamilyFood Express,5/5/2024,Bananas,1,28.4,28.4,5.68,22.72
+5566,FamilyFood Express,16-02-2024,Carrots,3,2.31,6.93,1.04,5.89
+5564,FamilyFood Express,25-10-2024,Cheese,5,12.42,62.1,6.21,55.89
+5562,FamilyFood Express,7/1/2025,Tomatoes,4,28.04,112.16,0,112.16
+5560,FamilyFood Express,13-03-2025,Bananas,5,25.06,125.3,0,125.3
+5558,FamilyFood Express,27-01-2025,Onions,4,20.22,80.88,2.05,78.83
+5557,FamilyFood Express,26-04-2025,Apples,4,18.29,73.16,4.98,68.18
+5557,FamilyFood Express,25-12-2023,Carrots,5,3.75,18.75,1.88,16.87
+5554,FamilyFood Express,24-07-2024,Rice,4,10.16,40.64,2.83,37.81
+5552,FamilyFood Express,5/12/2023,Bananas,5,10.39,51.95,7.79,44.16
+5543,FamilyFood Express,23-03-2025,Bread,4,25.5,102,4.91,97.09
+5537,FamilyFood Express,19-12-2024,Cereal,1,16.48,16.48,1.65,14.83
+5533,FamilyFood Express,10/9/2023,Potatoes,4,18.84,75.36,2.02,73.34
+5526,FamilyFood Express,11/10/2024,Carrots,1,20.63,20.63,4.81,15.82
+5508,FamilyFood Express,23-09-2023,Rice,2,25.4,50.8,4.67,46.13
+5506,FamilyFood Express,13-02-2024,Cheese,1,1.85,1.85,3.41,-1.56
+5501,FamilyFood Express,26-09-2024,Bread,5,14.87,74.35,0,74.35
+5500,FamilyFood Express,8/11/2024,Milk,2,11.23,22.46,4.7,17.76
+5496,FamilyFood Express,12/11/2023,Chicken Breast,1,11.44,11.44,1.72,9.72
+5494,FamilyFood Express,11/9/2023,Chicken Breast,1,6.99,6.99,2.89,4.1
+5489,FamilyFood Express,18-10-2023,Onions,3,22.47,67.41,13.48,53.93
+5480,FamilyFood Express,17-03-2024,Pasta,5,3.86,19.3,2.9,16.4
+5479,FamilyFood Express,24-06-2024,Onions,1,17.66,17.66,1.77,15.89
+5478,FamilyFood Express,6/4/2025,Salmon,2,26.67,53.34,4.01,49.33
+5475,FamilyFood Express,21-01-2024,Apples,3,9.53,28.59,0,28.59
+5470,FamilyFood Express,3/1/2024,Eggs,3,27.88,83.64,0,83.64
+5465,FamilyFood Express,13-05-2025,Yogurt,1,7.83,7.83,1.67,6.16
+5451,FamilyFood Express,23-04-2024,Orange Juice,1,3.82,3.82,0.57,3.25
+5450,FamilyFood Express,21-11-2023,Rice,4,9.5,38,0,38
+5425,FamilyFood Express,27-11-2024,Milk,1,8.08,8.08,0.81,7.27
+5422,FamilyFood Express,25-07-2025,Yogurt,2,20.33,40.66,4,36.66
+5419,FamilyFood Express,25-10-2023,Cheese,1,17.3,17.3,0,17.3
+5415,FamilyFood Express,27-10-2024,Chicken Breast,4,12.6,50.4,5.04,45.36
+5403,FamilyFood Express,26-02-2025,Bread,3,25.97,77.91,4.24,73.67
+5402,FamilyFood Express,6/12/2024,Pasta,2,10.5,21,3.95,17.05
+5399,FamilyFood Express,13-04-2024,Tomatoes,1,22.04,22.04,4.41,17.63
+5398,FamilyFood Express,25-05-2024,Apples,3,20.75,62.25,9.34,52.91
+5397,FamilyFood Express,13-04-2024,Cereal,1,17.03,17.03,3.41,13.62
+5390,FamilyFood Express,4/12/2023,Potatoes,2,15.04,30.08,4.51,25.57
+5386,FamilyFood Express,27-09-2023,Pasta,1,4.13,4.13,0,4.13
+5381,FamilyFood Express,29-08-2023,Cheese,4,26.9,107.6,1.72,105.88
+5380,FamilyFood Express,3/6/2025,Eggs,2,6.13,12.26,1.62,10.64
+5375,FamilyFood Express,6/10/2024,Salmon,2,27.42,54.84,3.19,51.65
+5374,FamilyFood Express,19-04-2024,Carrots,3,18.38,55.14,11.03,44.11
+5374,FamilyFood Express,2/2/2025,Onions,2,8.89,17.78,0,17.78
+5371,FamilyFood Express,25-03-2025,Yogurt,4,10.47,41.88,6.28,35.6
+5352,FamilyFood Express,10/5/2025,Bananas,1,19.16,19.16,0,19.16
+5351,FamilyFood Express,9/6/2024,Chicken Breast,1,15.41,15.41,3.08,12.33
+5349,FamilyFood Express,5/9/2023,Orange Juice,3,17.17,51.51,10.3,41.21
+5342,FamilyFood Express,25-04-2024,Cheese,3,26.36,79.08,15.82,63.26
+5341,FamilyFood Express,30-05-2025,Yogurt,3,13.42,40.26,0,40.26
+5339,FamilyFood Express,23-11-2023,Tomatoes,2,18.84,37.68,4.33,33.35
+5336,FamilyFood Express,24-12-2024,Cereal,5,28.89,144.45,1.69,142.76
+5334,FamilyFood Express,9/4/2025,Eggs,2,10.93,21.86,4.37,17.49
+5333,FamilyFood Express,24-04-2025,Bread,1,25.92,25.92,3.89,22.03
+5333,FamilyFood Express,22-02-2025,Pasta,4,14.44,57.76,5.78,51.98
+5332,FamilyFood Express,26-09-2024,Cereal,1,3.78,3.78,4.34,-0.56
+5331,FamilyFood Express,22-11-2024,Milk,2,5.1,10.2,2.04,8.16
+5325,FamilyFood Express,2/9/2024,Rice,1,23.12,23.12,1.59,21.53
+5315,FamilyFood Express,29-08-2024,Bananas,3,17.69,53.07,5.31,47.76
+5308,FamilyFood Express,10/2/2025,Tomatoes,3,19.13,57.39,11.48,45.91
+5305,FamilyFood Express,3/5/2024,Salmon,4,26.78,107.12,0,107.12
+5295,FamilyFood Express,21-01-2024,Tomatoes,3,20.87,62.61,0,62.61
+5295,FamilyFood Express,3/11/2024,Yogurt,4,27.91,111.64,11.16,100.48
+5291,FamilyFood Express,10/12/2023,Onions,1,19.32,19.32,0,19.32
+5285,FamilyFood Express,12/5/2024,Bread,3,7.34,22.02,4.4,17.62
+5279,FamilyFood Express,23-12-2023,Salmon,5,9.1,45.5,9.1,36.4
+5272,FamilyFood Express,30-05-2024,Apples,1,7.5,7.5,1.12,6.38
+5272,FamilyFood Express,9/10/2024,Eggs,5,22.46,112.3,22.46,89.84
+5272,FamilyFood Express,12/1/2024,Potatoes,5,20.34,101.7,10.17,91.53
+5264,FamilyFood Express,3/2/2025,Onions,4,23.1,92.4,0,92.4
+5247,FamilyFood Express,14-12-2023,Pasta,4,10.72,42.88,4.29,38.59
+5246,FamilyFood Express,12/3/2025,Bread,3,28.81,86.43,0,86.43
+5240,FamilyFood Express,19-07-2025,Eggs,1,14.84,14.84,2.97,11.87
+5239,FamilyFood Express,26-01-2024,Potatoes,4,25.1,100.4,2.55,97.85
+5232,FamilyFood Express,27-04-2024,Rice,4,8.68,34.72,6.94,27.78
+5215,FamilyFood Express,15-02-2025,Onions,5,4.08,20.4,0,20.4
+5201,FamilyFood Express,9/3/2025,Yogurt,1,21.7,21.7,4.34,17.36
+5198,FamilyFood Express,24-03-2025,Salmon,1,29.75,29.75,0,29.75
+5193,FamilyFood Express,21-01-2024,Milk,1,8.35,8.35,1.25,7.1
+5193,FamilyFood Express,7/1/2024,Onions,1,17.25,17.25,3.45,13.8
+5186,FamilyFood Express,18-03-2024,Bread,4,22.31,89.24,17.85,71.39
+5183,FamilyFood Express,5/1/2025,Eggs,1,16.24,16.24,1.13,15.11
+5177,FamilyFood Express,11/1/2024,Carrots,3,2.53,7.59,1.2,6.39
+5176,FamilyFood Express,23-05-2024,Rice,2,10.3,20.6,3.09,17.51
+5169,FamilyFood Express,2/5/2025,Potatoes,1,9.06,9.06,0.91,8.15
+5161,FamilyFood Express,28-07-2024,Pasta,4,6.29,25.16,2.52,22.64
+5155,FamilyFood Express,9/3/2025,Milk,1,13.06,13.06,1.96,11.1
+5150,FamilyFood Express,4/9/2023,Salmon,1,29.26,29.26,1.17,28.09
+5139,FamilyFood Express,30-12-2024,Cereal,5,19.16,95.8,1.87,93.93
+5135,FamilyFood Express,14-04-2024,Carrots,2,28.94,57.88,4.74,53.14
+5128,FamilyFood Express,19-02-2025,Chicken Breast,2,4.72,9.44,0,9.44
+5123,FamilyFood Express,14-02-2024,Eggs,5,13.12,65.6,2.74,62.86
+5119,FamilyFood Express,9/10/2024,Onions,5,27.03,135.15,20.27,114.88
+5106,FamilyFood Express,14-01-2025,Rice,5,7.7,38.5,7.7,30.8
+5102,FamilyFood Express,27-08-2023,Salmon,1,3.88,3.88,0.58,3.3
+5097,FamilyFood Express,26-07-2024,Chicken Breast,4,22.58,90.32,13.55,76.77
+5096,FamilyFood Express,16-09-2023,Eggs,2,1.79,3.58,0.36,3.22
+5093,FamilyFood Express,19-10-2023,Cheese,4,1.96,7.84,1.26,6.58
+5088,FamilyFood Express,6/1/2025,Milk,1,20.45,20.45,4.2,16.25
+5082,FamilyFood Express,19-07-2025,Carrots,4,14.5,58,8.7,49.3
+5067,FamilyFood Express,29-12-2024,Cereal,4,20.67,82.68,16.54,66.14
+5066,FamilyFood Express,7/11/2023,Eggs,3,29.24,87.72,13.16,74.56
+5066,FamilyFood Express,9/5/2024,Salmon,1,15.55,15.55,0,15.55
+5065,FamilyFood Express,1/3/2024,Bread,2,29.19,58.38,5.84,52.54
+5064,FamilyFood Express,12/8/2023,Rice,2,27.72,55.44,0,55.44
+5059,FamilyFood Express,6/2/2025,Rice,4,6.19,24.76,1.48,23.28
+5055,FamilyFood Express,25-03-2024,Bread,1,17.38,17.38,1.63,15.75
+5055,FamilyFood Express,20-03-2025,Potatoes,5,6.68,33.4,6.68,26.72
+5054,FamilyFood Express,16-01-2025,Cereal,4,24.98,99.92,14.99,84.93
+5050,FamilyFood Express,20-05-2025,Bread,1,3.7,3.7,2.9,0.8
+5040,FamilyFood Express,7/3/2025,Yogurt,4,23.78,95.12,9.51,85.61
+5038,FamilyFood Express,10/3/2024,Apples,4,14.22,56.88,0,56.88
+5037,FamilyFood Express,10/2/2025,Cereal,2,25.39,50.78,0,50.78
+5033,FamilyFood Express,29-10-2024,Carrots,2,11.9,23.8,4.76,19.04
+5026,FamilyFood Express,28-08-2024,Eggs,1,6.35,6.35,1.27,5.08
+5022,FamilyFood Express,13-05-2025,Rice,5,8.02,40.1,8.02,32.08
+5016,FamilyFood Express,1/12/2023,Apples,1,23.11,23.11,4.62,18.49
+5012,FamilyFood Express,23-04-2025,Yogurt,5,21.78,108.9,21.78,87.12
+5011,FamilyFood Express,10/8/2024,Bananas,2,6.97,13.94,1.39,12.55
+5010,FamilyFood Express,11/12/2023,Cheese,5,1.27,6.35,1.14,5.21
+5005,FamilyFood Express,12/10/2023,Ground Beef,1,20.24,20.24,4.02,16.22
+5002,FamilyFood Express,20-05-2024,Onions,1,14.03,14.03,2.1,11.93
+5000,FamilyFood Express,22-09-2024,Potatoes,2,22.96,45.92,0,45.92
+4996,FamilyFood Express,10/9/2024,Pasta,4,18.36,73.44,1.89,71.55
+4993,FamilyFood Express,26-07-2024,Milk,1,11.36,11.36,1.7,9.66
+4986,FamilyFood Express,31-03-2024,Orange Juice,5,29.98,149.9,1.99,147.91
+4984,FamilyFood Express,29-01-2025,Chicken Breast,3,22.01,66.03,4.91,61.12
+4978,FamilyFood Express,25-10-2023,Eggs,2,9.02,18.04,3.4,14.64
+4977,FamilyFood Express,24-10-2024,Bread,2,29.03,58.06,5.81,52.25
+4974,FamilyFood Express,1/8/2024,Bananas,4,19.73,78.92,11.84,67.08
+4974,FamilyFood Express,28-01-2025,Carrots,2,8.68,17.36,2.6,14.76
+4971,FamilyFood Express,16-04-2024,Onions,4,15.2,60.8,0,60.8
+4968,FamilyFood Express,31-08-2023,Apples,5,4.98,24.9,3.73,21.17
+4963,FamilyFood Express,15-02-2025,Pasta,5,20.07,100.35,0,100.35
+4960,FamilyFood Express,3/8/2024,Salmon,3,6.15,18.45,0,18.45
+4954,FamilyFood Express,16-02-2025,Bread,2,27.16,54.32,4.62,49.7
+4950,FamilyFood Express,26-02-2025,Apples,4,14.33,57.32,8.6,48.72
+4949,FamilyFood Express,29-08-2024,Onions,3,9.25,27.75,4.04,23.71
+4948,FamilyFood Express,27-05-2025,Onions,2,20.11,40.22,0,40.22
+4945,FamilyFood Express,27-08-2024,Yogurt,2,22.32,44.64,8.93,35.71
+4939,FamilyFood Express,20-10-2024,Pasta,3,10.9,32.7,3.27,29.43
+4937,FamilyFood Express,24-01-2025,Bananas,4,20.8,83.2,16.64,66.56
+4929,FamilyFood Express,20-12-2023,Orange Juice,5,19.76,98.8,14.82,83.98
+4921,FamilyFood Express,25-08-2024,Ground Beef,1,19.48,19.48,1.95,17.53
+4921,FamilyFood Express,8/10/2024,Orange Juice,3,4.19,12.57,0,12.57
+4920,FamilyFood Express,11/2/2024,Bananas,5,14.34,71.7,1.02,70.68
+4920,FamilyFood Express,8/2/2025,Carrots,2,28.74,57.48,1.64,55.84
+4919,FamilyFood Express,7/3/2024,Pasta,5,17.33,86.65,13,73.65
+4912,FamilyFood Express,24-10-2024,Apples,5,5.06,25.3,4.79,20.51
+4909,FamilyFood Express,20-09-2023,Chicken Breast,5,27.39,136.95,3.21,133.74
+4902,FamilyFood Express,28-06-2024,Rice,2,26.7,53.4,8.01,45.39
+4898,FamilyFood Express,6/11/2024,Milk,5,4.16,20.8,4.16,16.64
+4891,FamilyFood Express,17-07-2024,Chicken Breast,3,5.91,17.73,2.84,14.89
+4886,FamilyFood Express,29-05-2024,Cereal,4,19.3,77.2,1.32,75.88
+4882,FamilyFood Express,17-01-2024,Cereal,5,14.26,71.3,4.7,66.6
+4878,FamilyFood Express,8/6/2025,Pasta,2,28.85,57.7,5.77,51.93
+4872,FamilyFood Express,14-12-2023,Chicken Breast,2,26.72,53.44,5.34,48.1
+4871,FamilyFood Express,24-09-2023,Eggs,1,10.36,10.36,1.04,9.32
+4868,FamilyFood Express,1/6/2025,Pasta,5,15,75,0,75
+4866,FamilyFood Express,2/4/2025,Bananas,3,13.66,40.98,2.27,38.71
+4862,FamilyFood Express,1/6/2024,Salmon,2,1.08,2.16,0.32,1.84
+4858,FamilyFood Express,18-07-2024,Cereal,1,11.44,11.44,3.42,8.02
+4853,FamilyFood Express,15-06-2024,Onions,1,18.65,18.65,1.72,16.93
+4848,FamilyFood Express,10/1/2025,Tomatoes,4,3.32,13.28,0,13.28
+4836,FamilyFood Express,1/5/2025,Apples,3,13.44,40.32,8.06,32.26
+4836,FamilyFood Express,5/7/2024,Onions,3,12.5,37.5,4.38,33.12
+4830,FamilyFood Express,7/8/2024,Yogurt,2,16.25,32.5,4,28.5
+4827,FamilyFood Express,4/10/2023,Orange Juice,4,14.06,56.24,2.37,53.87
+4824,FamilyFood Express,24-07-2025,Yogurt,5,4.46,22.3,2.19,20.11
+4817,FamilyFood Express,18-04-2024,Bananas,3,26.51,79.53,11.93,67.6
+4817,FamilyFood Express,30-09-2024,Tomatoes,1,15.79,15.79,3.68,12.11
+4814,FamilyFood Express,10/6/2025,Ground Beef,5,18.23,91.15,9.12,82.03
+4814,FamilyFood Express,16-09-2023,Orange Juice,3,11.56,34.68,4.25,30.43
+4804,FamilyFood Express,25-09-2024,Yogurt,1,26.06,26.06,2.23,23.83
+4803,FamilyFood Express,19-05-2025,Orange Juice,4,11.99,47.96,3.89,44.07
+4798,FamilyFood Express,17-04-2025,Tomatoes,3,12.68,38.04,0,38.04
+4792,FamilyFood Express,3/7/2025,Bananas,3,13.9,41.7,1.21,40.49
+4791,FamilyFood Express,28-09-2023,Bread,5,1.69,8.45,1.69,6.76
+4788,FamilyFood Express,30-05-2024,Orange Juice,1,3.64,3.64,0.36,3.28
+4777,FamilyFood Express,8/11/2023,Eggs,2,22.23,44.46,0,44.46
+4770,FamilyFood Express,6/11/2024,Bananas,5,14.39,71.95,2.45,69.5
+4770,FamilyFood Express,29-08-2024,Bread,1,4.3,4.3,4.22,0.08
+4770,FamilyFood Express,20-11-2024,Onions,3,27.35,82.05,2.77,79.28
+4762,FamilyFood Express,15-02-2024,Ground Beef,2,9.6,19.2,0,19.2
+4743,FamilyFood Express,23-06-2024,Pasta,4,3.51,14.04,2.11,11.93
+4737,FamilyFood Express,9/5/2024,Onions,2,1.18,2.36,0.35,2.01
+4733,FamilyFood Express,29-03-2025,Milk,5,14.82,74.1,4.84,69.26
+4728,FamilyFood Express,27-01-2024,Milk,2,13.74,27.48,5.5,21.98
+4728,FamilyFood Express,17-02-2025,Yogurt,4,9.44,37.76,4.92,32.84
+4727,FamilyFood Express,13-05-2024,Potatoes,1,13.5,13.5,4.56,8.94
+4711,FamilyFood Express,21-11-2023,Tomatoes,3,14.79,44.37,4.44,39.93
+4705,FamilyFood Express,24-04-2025,Onions,2,20.2,40.4,8.08,32.32
+4705,FamilyFood Express,13-09-2024,Tomatoes,5,26.76,133.8,0,133.8
+4700,FamilyFood Express,26-03-2024,Salmon,1,1.61,1.61,0.24,1.37
+4697,FamilyFood Express,31-03-2025,Orange Juice,1,15.93,15.93,2.39,13.54
+4696,FamilyFood Express,5/6/2025,Onions,2,2.99,5.98,0.9,5.08
+4694,FamilyFood Express,1/5/2024,Tomatoes,5,5.55,27.75,4.16,23.59
+4692,FamilyFood Express,27-03-2024,Potatoes,1,7.15,7.15,0.72,6.43
+4683,FamilyFood Express,22-12-2024,Eggs,5,13.57,67.85,6.79,61.06
+4683,FamilyFood Express,27-09-2024,Orange Juice,1,10.32,10.32,1.55,8.77
+4681,FamilyFood Express,25-09-2023,Chicken Breast,2,10.55,21.1,3.17,17.93
+4681,FamilyFood Express,21-05-2025,Chicken Breast,4,8.43,33.72,4.65,29.07
+4678,FamilyFood Express,28-08-2023,Potatoes,2,8.55,17.1,2.56,14.54
+4673,FamilyFood Express,9/11/2023,Eggs,1,27.64,27.64,4.15,23.49
+4657,FamilyFood Express,23-11-2023,Onions,4,7.38,29.52,4.04,25.48
+4656,FamilyFood Express,22-04-2025,Cereal,5,26.53,132.65,2.29,130.36
+4648,FamilyFood Express,16-05-2025,Carrots,5,10.2,51,10.2,40.8
+4641,FamilyFood Express,16-11-2023,Ground Beef,2,5.26,10.52,2.49,8.03
+4637,FamilyFood Express,2/5/2025,Ground Beef,3,17.02,51.06,0,51.06
+4626,FamilyFood Express,22-12-2024,Cereal,3,12.95,38.85,0,38.85
+4625,FamilyFood Express,4/3/2025,Chicken Breast,3,18.23,54.69,2.93,51.76
+4621,FamilyFood Express,18-07-2024,Cereal,5,24.86,124.3,3.58,120.72
+4618,FamilyFood Express,24-01-2024,Orange Juice,1,21.33,21.33,2.13,19.2
+4613,FamilyFood Express,20-08-2024,Tomatoes,3,29,87,1.39,85.61
+4613,FamilyFood Express,20-03-2024,Tomatoes,4,1.15,4.6,4.87,-0.27
+4612,FamilyFood Express,9/6/2024,Cereal,4,17.65,70.6,7.06,63.54
+4611,FamilyFood Express,20-07-2024,Tomatoes,3,7.35,22.05,4.02,18.03
+4608,FamilyFood Express,12/8/2023,Salmon,1,6.89,6.89,1.03,5.86
+4598,FamilyFood Express,19-01-2025,Apples,4,1.71,6.84,0.68,6.16
+4595,FamilyFood Express,5/3/2024,Carrots,5,17.83,89.15,8.92,80.23
+4593,FamilyFood Express,22-11-2023,Cheese,5,6.63,33.15,3.31,29.84
+4583,FamilyFood Express,2/9/2024,Carrots,4,6.5,26,2.41,23.59
+4582,FamilyFood Express,3/2/2024,Orange Juice,2,11.73,23.46,0,23.46
+4580,FamilyFood Express,2/7/2024,Cheese,4,12.48,49.92,1.24,48.68
+4578,FamilyFood Express,20-03-2025,Milk,2,12.37,24.74,0,24.74
+4571,FamilyFood Express,2/8/2024,Milk,1,3.88,3.88,1.5,2.38
+4570,FamilyFood Express,29-10-2024,Potatoes,2,2.56,5.12,0,5.12
+4568,FamilyFood Express,5/7/2024,Potatoes,2,23.16,46.32,4.63,41.69
+4566,FamilyFood Express,21-09-2023,Potatoes,4,13.35,53.4,0,53.4
+4559,FamilyFood Express,13-10-2023,Ground Beef,4,6.45,25.8,3.87,21.93
+4555,FamilyFood Express,13-08-2024,Chicken Breast,1,24.74,24.74,4.95,19.79
+4545,FamilyFood Express,2/3/2025,Bananas,3,7.07,21.21,3.18,18.03
+4538,FamilyFood Express,29-04-2025,Bread,5,16.45,82.25,16.45,65.8
+4527,FamilyFood Express,22-03-2025,Milk,2,26.45,52.9,3.93,48.97
+4524,FamilyFood Express,2/11/2024,Onions,1,27.28,27.28,0,27.28
+4522,FamilyFood Express,6/7/2024,Bread,2,9.12,18.24,1.82,16.42
+4519,FamilyFood Express,13-01-2024,Salmon,3,24.95,74.85,14.97,59.88
+4505,FamilyFood Express,25-09-2023,Bananas,1,11.25,11.25,1.12,10.13
+4501,FamilyFood Express,7/9/2024,Onions,5,6.85,34.25,6.85,27.4
+4496,FamilyFood Express,11/8/2024,Yogurt,2,1.35,2.7,2.93,-0.23
+4490,FamilyFood Express,6/12/2024,Apples,5,5.31,26.55,3.49,23.06
+4475,FamilyFood Express,17-12-2024,Rice,2,29.87,59.74,3.5,56.24
+4470,FamilyFood Express,25-08-2024,Cheese,4,18.14,72.56,1.91,70.65
+4467,FamilyFood Express,25-07-2024,Salmon,5,2.54,12.7,1.27,11.43
+4463,FamilyFood Express,7/7/2025,Milk,3,29.27,87.81,3.87,83.94
+4460,FamilyFood Express,25-03-2025,Bread,4,23.04,92.16,18.43,73.73
+4457,FamilyFood Express,28-02-2024,Pasta,4,26.96,107.84,10.78,97.06
+4456,FamilyFood Express,16-07-2025,Carrots,1,12.16,12.16,1.82,10.34
+4453,FamilyFood Express,24-03-2025,Milk,5,15.16,75.8,4.65,71.15
+4450,FamilyFood Express,14-02-2025,Salmon,4,23.3,93.2,3.11,90.09
+4434,FamilyFood Express,12/7/2024,Chicken Breast,5,9.04,45.2,0,45.2
+4432,FamilyFood Express,8/1/2025,Onions,3,28.01,84.03,12.6,71.43
+4422,FamilyFood Express,12/6/2025,Apples,2,23.47,46.94,0,46.94
+4404,FamilyFood Express,4/12/2024,Eggs,2,18.42,36.84,5.53,31.31
+4401,FamilyFood Express,23-07-2024,Bananas,3,4.5,13.5,2.01,11.49
+4397,FamilyFood Express,15-10-2024,Onions,5,23.71,118.55,3.08,115.47
+4396,FamilyFood Express,24-01-2025,Bread,3,19.56,58.68,8.8,49.88
+4394,FamilyFood Express,4/11/2024,Eggs,4,29.86,119.44,0,119.44
+4394,FamilyFood Express,4/11/2024,Potatoes,5,16.08,80.4,16.08,64.32
+4390,FamilyFood Express,23-04-2025,Milk,4,13.71,54.84,5.48,49.36
+4389,FamilyFood Express,14-09-2024,Onions,3,6.17,18.51,2.79,15.72
+4385,FamilyFood Express,29-04-2025,Eggs,4,4.56,18.24,2.78,15.46
+4376,FamilyFood Express,28-09-2023,Chicken Breast,2,18.57,37.14,3.05,34.09
+4365,FamilyFood Express,13-02-2025,Bananas,2,23.21,46.42,4.64,41.78
+4362,FamilyFood Express,29-09-2023,Yogurt,2,17.84,35.68,7.14,28.54
+4361,FamilyFood Express,21-09-2024,Yogurt,2,4.26,8.52,0,8.52
+4350,FamilyFood Express,10/6/2024,Cheese,3,9.96,29.88,1.49,28.39
+4349,FamilyFood Express,28-03-2024,Rice,4,2.59,10.36,1.55,8.81
+4342,FamilyFood Express,27-04-2024,Bread,2,27.34,54.68,8.2,46.48
+4340,FamilyFood Express,20-06-2024,Apples,4,23.49,93.96,9.4,84.56
+4329,FamilyFood Express,25-04-2025,Salmon,2,26.16,52.32,7.85,44.47
+4328,FamilyFood Express,20-05-2024,Bananas,5,1.76,8.8,4.02,4.78
+4321,FamilyFood Express,20-11-2023,Cereal,5,19.34,96.7,1.56,95.14
+4310,FamilyFood Express,11/5/2025,Eggs,5,11.24,56.2,5.62,50.58
+4295,FamilyFood Express,10/2/2025,Rice,4,4.6,18.4,0,18.4
+4292,FamilyFood Express,13-04-2025,Chicken Breast,1,17.21,17.21,1.72,15.49
+4290,FamilyFood Express,13-08-2024,Yogurt,1,27.95,27.95,5.59,22.36
+4289,FamilyFood Express,17-11-2023,Tomatoes,1,4.53,4.53,0.45,4.08
+4273,FamilyFood Express,8/11/2024,Orange Juice,3,15.57,46.71,3.59,43.12
+4271,FamilyFood Express,20-04-2025,Cheese,3,25.94,77.82,0,77.82
+4269,FamilyFood Express,2/5/2025,Cereal,5,2.18,10.9,1.18,9.72
+4268,FamilyFood Express,25-06-2025,Apples,5,15.26,76.3,7.63,68.67
+4267,FamilyFood Express,16-03-2025,Rice,3,15.08,45.24,9.05,36.19
+4266,FamilyFood Express,19-05-2025,Tomatoes,4,5.11,20.44,0,20.44
+4262,FamilyFood Express,29-11-2023,Onions,4,16.42,65.68,13.14,52.54
+4258,FamilyFood Express,3/12/2023,Pasta,3,25.69,77.07,11.56,65.51
+4257,FamilyFood Express,13-02-2025,Tomatoes,3,2.91,8.73,1.75,6.98
+4249,FamilyFood Express,5/10/2023,Bread,1,5.05,5.05,0.76,4.29
+4246,FamilyFood Express,7/5/2025,Chicken Breast,5,20.3,101.5,15.22,86.28
+4241,FamilyFood Express,2/7/2024,Bread,4,10.64,42.56,0,42.56
+4232,FamilyFood Express,21-07-2024,Chicken Breast,5,9.38,46.9,0,46.9
+4228,FamilyFood Express,15-05-2024,Onions,3,7.51,22.53,3.38,19.15
+4228,FamilyFood Express,27-07-2024,Salmon,3,21.96,65.88,6.59,59.29
+4216,FamilyFood Express,12/12/2024,Bread,3,27.13,81.39,12.21,69.18
+4203,FamilyFood Express,27-07-2024,Carrots,2,24.27,48.54,3.42,45.12
+4201,FamilyFood Express,25-02-2025,Orange Juice,3,10.8,32.4,2.97,29.43
+4196,FamilyFood Express,1/5/2025,Onions,2,10.88,21.76,0,21.76
+4189,FamilyFood Express,14-05-2024,Potatoes,3,21.19,63.57,6.36,57.21
+4185,FamilyFood Express,14-02-2025,Carrots,2,12.98,25.96,4.79,21.17
+4180,FamilyFood Express,24-03-2024,Cereal,2,26.74,53.48,4.77,48.71
+4178,FamilyFood Express,18-05-2024,Cereal,3,2.94,8.82,0.88,7.94
+4164,FamilyFood Express,11/6/2024,Carrots,5,4.07,20.35,2.07,18.28
+4164,FamilyFood Express,21-12-2023,Rice,1,9.98,9.98,1,8.98
+4155,FamilyFood Express,8/4/2024,Onions,5,23.81,119.05,11.91,107.14
+4150,FamilyFood Express,4/2/2025,Pasta,4,9.26,37.04,7.41,29.63
+4144,FamilyFood Express,30-11-2024,Bread,1,4.66,4.66,2.26,2.4
+4139,FamilyFood Express,1/1/2024,Yogurt,5,8.26,41.3,0,41.3
+4131,FamilyFood Express,16-03-2024,Chicken Breast,2,27.41,54.82,0,54.82
+4130,FamilyFood Express,12/10/2023,Yogurt,4,11.78,47.12,3.34,43.78
+4122,FamilyFood Express,23-07-2025,Apples,5,7.37,36.85,2.18,34.67
+4120,FamilyFood Express,16-09-2023,Apples,5,27.32,136.6,0,136.6
+4115,FamilyFood Express,1/12/2024,Onions,1,20.94,20.94,3.14,17.8
+4114,FamilyFood Express,20-02-2024,Potatoes,2,16.19,32.38,6.48,25.9
+4113,FamilyFood Express,4/3/2025,Bananas,2,29.37,58.74,0,58.74
+4111,FamilyFood Express,24-03-2024,Ground Beef,5,2.25,11.25,1.12,10.13
+4109,FamilyFood Express,9/11/2023,Salmon,5,27.85,139.25,27.85,111.4
+4090,FamilyFood Express,29-01-2025,Carrots,1,12.5,12.5,0,12.5
+4088,FamilyFood Express,4/8/2025,Bread,4,25.48,101.92,10.19,91.73
+4084,FamilyFood Express,12/4/2024,Tomatoes,3,1.34,4.02,0.6,3.42
+4073,FamilyFood Express,12/9/2024,Cheese,1,16.15,16.15,3.23,12.92
+4070,FamilyFood Express,6/7/2024,Cereal,1,9.94,9.94,4.5,5.44
+4065,FamilyFood Express,7/4/2024,Chicken Breast,5,26.56,132.8,0,132.8
+4060,FamilyFood Express,26-08-2024,Eggs,4,13.93,55.72,0,55.72
+4050,FamilyFood Express,17-08-2023,Onions,2,24.68,49.36,7.4,41.96
+4048,FamilyFood Express,28-08-2024,Cereal,3,29.4,88.2,13.23,74.97
+4044,FamilyFood Express,29-09-2023,Chicken Breast,5,15.7,78.5,15.7,62.8
+4043,FamilyFood Express,15-01-2025,Salmon,4,15.29,61.16,9.17,51.99
+4043,FamilyFood Express,19-08-2024,Yogurt,3,20.25,60.75,9.11,51.64
+4033,FamilyFood Express,2/1/2024,Orange Juice,3,5.86,17.58,0,17.58
+4022,FamilyFood Express,29-12-2023,Salmon,4,1.85,7.4,2.41,4.99
+4015,FamilyFood Express,19-07-2025,Potatoes,4,28.9,115.6,3.83,111.77
+4006,FamilyFood Express,10/3/2024,Carrots,5,27.48,137.4,20.61,116.79
+3999,FamilyFood Express,22-05-2024,Orange Juice,5,22.61,113.05,11.3,101.75
+3986,FamilyFood Express,28-04-2025,Bread,3,26.88,80.64,2.98,77.66
+3981,FamilyFood Express,25-03-2025,Apples,5,29.33,146.65,0,146.65
+3956,FamilyFood Express,3/10/2024,Ground Beef,3,9.67,29.01,0,29.01
+3955,FamilyFood Express,6/3/2024,Onions,4,12.15,48.6,4.86,43.74
+3953,FamilyFood Express,20-01-2024,Salmon,5,20.09,100.45,20.09,80.36
+3950,FamilyFood Express,17-12-2023,Ground Beef,3,12.95,38.85,0,38.85
+3948,FamilyFood Express,26-03-2025,Chicken Breast,1,7.33,7.33,0,7.33
+3939,FamilyFood Express,28-03-2024,Chicken Breast,3,6.95,20.85,0,20.85
+3938,FamilyFood Express,1/3/2025,Apples,3,15.74,47.22,9.44,37.78
+3937,FamilyFood Express,29-10-2023,Cheese,5,4.99,24.95,4.93,20.02
+3927,FamilyFood Express,4/9/2024,Ground Beef,1,21.21,21.21,4.13,17.08
+3924,FamilyFood Express,27-09-2024,Salmon,5,12.04,60.2,2.4,57.8
+3900,FamilyFood Express,21-06-2025,Yogurt,1,4.93,4.93,0.99,3.94
+3885,FamilyFood Express,26-02-2025,Orange Juice,1,15.48,15.48,2.32,13.16
+3881,FamilyFood Express,22-04-2025,Potatoes,2,26.2,52.4,1.85,50.55
+3880,FamilyFood Express,1/8/2025,Cereal,1,6.26,6.26,0,6.26
+3877,FamilyFood Express,7/11/2023,Chicken Breast,2,28.88,57.76,0,57.76
+3870,FamilyFood Express,6/8/2024,Potatoes,5,20.66,103.3,15.49,87.81
+3869,FamilyFood Express,5/12/2024,Bananas,1,14.62,14.62,0,14.62
+3868,FamilyFood Express,26-06-2024,Chicken Breast,3,11.53,34.59,0,34.59
+3868,FamilyFood Express,7/10/2023,Rice,1,12.56,12.56,3.22,9.34
+3868,FamilyFood Express,12/5/2025,Salmon,5,8.03,40.15,2.34,37.81
+3858,FamilyFood Express,31-10-2023,Bananas,3,28.55,85.65,17.13,68.52
+3858,FamilyFood Express,8/10/2024,Ground Beef,1,18.72,18.72,2.68,16.04
+3854,FamilyFood Express,29-02-2024,Tomatoes,3,23.43,70.29,14.06,56.23
+3852,FamilyFood Express,14-04-2025,Bread,5,18.96,94.8,0,94.8
+3851,FamilyFood Express,27-11-2024,Cereal,3,17.46,52.38,10.48,41.9
+3848,FamilyFood Express,31-08-2023,Apples,2,10.85,21.7,4.34,17.36
+3842,FamilyFood Express,16-11-2024,Onions,1,19.81,19.81,0,19.81
+3838,FamilyFood Express,11/10/2024,Ground Beef,3,24.11,72.33,14.47,57.86
+3837,FamilyFood Express,29-07-2024,Orange Juice,5,5.97,29.85,5.97,23.88
+3830,FamilyFood Express,21-03-2025,Salmon,1,25.45,25.45,1.64,23.81
+3828,FamilyFood Express,5/7/2025,Eggs,1,4.69,4.69,3.92,0.77
+3827,FamilyFood Express,6/9/2023,Ground Beef,1,23.94,23.94,3.59,20.35
+3826,FamilyFood Express,30-04-2025,Chicken Breast,3,19.61,58.83,0,58.83
+3815,FamilyFood Express,20-04-2025,Salmon,1,4.02,4.02,0.8,3.22
+3807,FamilyFood Express,10/10/2023,Pasta,1,29.96,29.96,4.49,25.47
+3803,FamilyFood Express,24-09-2024,Bananas,3,23.35,70.05,14.01,56.04
+3780,FamilyFood Express,30-12-2024,Salmon,2,15.87,31.74,2.85,28.89
+3762,FamilyFood Express,8/11/2024,Yogurt,4,7.77,31.08,0,31.08
+3756,FamilyFood Express,26-02-2025,Orange Juice,2,14.56,29.12,4.37,24.75
+3754,FamilyFood Express,5/10/2023,Potatoes,1,14.11,14.11,4.01,10.1
+3740,FamilyFood Express,10/10/2023,Cheese,3,7.62,22.86,3.43,19.43
+3734,FamilyFood Express,18-05-2024,Cheese,3,24.9,74.7,1.03,73.67
+3733,FamilyFood Express,21-08-2024,Milk,5,8.7,43.5,0,43.5
+3725,FamilyFood Express,27-01-2025,Yogurt,1,23.72,23.72,1.68,22.04
+3712,FamilyFood Express,17-02-2025,Milk,1,18.11,18.11,2.72,15.39
+3711,FamilyFood Express,16-09-2023,Potatoes,3,10.76,32.28,6.46,25.82
+3705,FamilyFood Express,28-02-2024,Bread,2,7.95,15.9,3.18,12.72
+3704,FamilyFood Express,20-05-2025,Apples,2,15.95,31.9,4.78,27.12
+3697,FamilyFood Express,10/12/2023,Potatoes,4,14.73,58.92,0,58.92
+3695,FamilyFood Express,22-02-2024,Chicken Breast,4,23.88,95.52,4.13,91.39
+3695,FamilyFood Express,17-04-2024,Yogurt,2,23.29,46.58,4.66,41.92
+3692,FamilyFood Express,29-07-2025,Bananas,4,7,28,0,28
+3688,FamilyFood Express,13-07-2024,Orange Juice,1,28.71,28.71,5.74,22.97
+3683,FamilyFood Express,4/4/2024,Bread,1,1.02,1.02,0.2,0.82
+3662,FamilyFood Express,19-04-2025,Onions,1,8.58,8.58,1.72,6.86
+3662,FamilyFood Express,24-02-2025,Pasta,2,12.83,25.66,3.85,21.81
+3661,FamilyFood Express,18-10-2024,Eggs,5,8.09,40.45,0,40.45
+3658,FamilyFood Express,25-12-2023,Carrots,1,12.34,12.34,3.71,8.63
+3655,FamilyFood Express,2/5/2025,Yogurt,3,14.4,43.2,0,43.2
+3646,FamilyFood Express,28-09-2024,Potatoes,2,11.28,22.56,3.38,19.18
+3634,FamilyFood Express,19-04-2024,Orange Juice,1,24.67,24.67,3.7,20.97
+3626,FamilyFood Express,5/3/2024,Yogurt,2,4.09,8.18,0.82,7.36
+3623,FamilyFood Express,20-04-2024,Tomatoes,4,27.96,111.84,16.78,95.06
+3621,FamilyFood Express,31-08-2023,Bread,2,21.5,43,3.58,39.42
+3621,FamilyFood Express,13-04-2025,Pasta,5,15.04,75.2,7.52,67.68
+3616,FamilyFood Express,29-04-2025,Bananas,4,19.96,79.84,15.97,63.87
+3615,FamilyFood Express,30-01-2025,Rice,4,5.58,22.32,4.05,18.27
+3610,FamilyFood Express,28-08-2024,Cereal,4,20.65,82.6,12.39,70.21
+3608,FamilyFood Express,9/4/2025,Carrots,3,4.71,14.13,2.83,11.3
+3607,FamilyFood Express,6/3/2025,Rice,1,15.55,15.55,3.11,12.44
+3600,FamilyFood Express,15-05-2024,Milk,2,10.26,20.52,3.08,17.44
+3594,FamilyFood Express,4/4/2024,Tomatoes,1,11.12,11.12,0,11.12
+3591,FamilyFood Express,24-07-2024,Eggs,2,4.65,9.3,4.79,4.51
+3588,FamilyFood Express,14-07-2024,Cheese,4,21.82,87.28,0,87.28
+3587,FamilyFood Express,18-06-2024,Chicken Breast,1,23.98,23.98,3.6,20.38
+3582,FamilyFood Express,25-04-2025,Onions,1,13.25,13.25,0,13.25
+3580,FamilyFood Express,9/2/2025,Potatoes,2,28.8,57.6,8.64,48.96
+3579,FamilyFood Express,14-03-2025,Milk,1,27.6,27.6,2.76,24.84
+3578,FamilyFood Express,20-05-2024,Milk,3,29.53,88.59,4.74,83.85
+3577,FamilyFood Express,21-02-2024,Apples,1,2.78,2.78,0,2.78
+3546,FamilyFood Express,5/3/2024,Apples,4,2.26,9.04,0.9,8.14
+3545,FamilyFood Express,26-09-2024,Milk,1,23.81,23.81,4.68,19.13
+3541,FamilyFood Express,8/3/2024,Salmon,5,4.55,22.75,3.41,19.34
+3538,FamilyFood Express,5/10/2023,Eggs,4,4.12,16.48,1.65,14.83
+3535,FamilyFood Express,29-12-2024,Onions,3,12.3,36.9,7.38,29.52
+3532,FamilyFood Express,26-07-2025,Orange Juice,4,23.12,92.48,2.47,90.01
+3531,FamilyFood Express,24-06-2025,Milk,5,12.57,62.85,2.74,60.11
+3529,FamilyFood Express,4/10/2023,Cheese,2,18.55,37.1,3.4,33.7
+3527,FamilyFood Express,3/3/2025,Yogurt,2,2.12,4.24,2.52,1.72
+3526,FamilyFood Express,17-12-2023,Bread,3,25.52,76.56,15.31,61.25
+3525,FamilyFood Express,12/2/2025,Bread,2,9.92,19.84,0,19.84
+3522,FamilyFood Express,28-08-2024,Yogurt,4,25.22,100.88,0,100.88
+3513,FamilyFood Express,15-01-2025,Pasta,4,28.3,113.2,1.81,111.39
+3509,FamilyFood Express,25-07-2024,Apples,4,22.55,90.2,9.02,81.18
+3507,FamilyFood Express,30-03-2024,Carrots,3,15.45,46.35,6.95,39.4
+3506,FamilyFood Express,10/7/2024,Bread,3,21.65,64.95,6.5,58.45
+3504,FamilyFood Express,19-03-2025,Orange Juice,3,15.59,46.77,1.25,45.52
+3503,FamilyFood Express,5/2/2025,Chicken Breast,2,3.52,7.04,3.22,3.82
+3501,FamilyFood Express,9/3/2024,Yogurt,2,10.78,21.56,0,21.56
+3500,FamilyFood Express,21-01-2025,Salmon,1,8.9,8.9,1.06,7.84
+3497,FamilyFood Express,6/1/2024,Chicken Breast,5,3.8,19,1.9,17.1
+3496,FamilyFood Express,8/2/2024,Orange Juice,4,28.55,114.2,0,114.2
+3492,FamilyFood Express,25-08-2024,Potatoes,5,1.18,5.9,0.59,5.31
+3481,FamilyFood Express,22-06-2024,Tomatoes,2,1.98,3.96,0.4,3.56
+3480,FamilyFood Express,21-07-2025,Rice,3,4.12,12.36,3.07,9.29
+3474,FamilyFood Express,14-08-2023,Bananas,3,23.45,70.35,10.55,59.8
+3471,FamilyFood Express,24-09-2023,Cheese,4,5.04,20.16,4.03,16.13
+3463,FamilyFood Express,21-04-2024,Eggs,2,4.77,9.54,0,9.54
+3458,FamilyFood Express,24-12-2023,Chicken Breast,1,12.34,12.34,1.85,10.49
+3449,FamilyFood Express,6/10/2024,Orange Juice,2,29.06,58.12,1.72,56.4
+3444,FamilyFood Express,26-03-2024,Eggs,5,26.74,133.7,0,133.7
+3444,FamilyFood Express,28-04-2025,Tomatoes,3,21.01,63.03,9.45,53.58
+3442,FamilyFood Express,3/10/2024,Salmon,4,19.31,77.24,3.86,73.38
+3441,FamilyFood Express,12/7/2025,Bananas,1,16.47,16.47,4.57,11.9
+3439,FamilyFood Express,10/2/2024,Bananas,2,12.97,25.94,4.49,21.45
+3434,FamilyFood Express,18-07-2024,Orange Juice,2,20.7,41.4,4.14,37.26
+3430,FamilyFood Express,27-09-2023,Potatoes,4,24.42,97.68,0,97.68
+3426,FamilyFood Express,5/7/2024,Cereal,3,4.6,13.8,1.38,12.42
+3419,FamilyFood Express,6/2/2024,Yogurt,1,18.98,18.98,4.78,14.2
+3417,FamilyFood Express,28-12-2024,Ground Beef,2,9.71,19.42,1.94,17.48
+3417,FamilyFood Express,10/4/2025,Pasta,2,23.58,47.16,9.43,37.73
+3399,FamilyFood Express,19-03-2024,Ground Beef,3,19.42,58.26,5.83,52.43
+3396,FamilyFood Express,9/2/2025,Onions,4,4.89,19.56,2.93,16.63
+3392,FamilyFood Express,21-11-2023,Chicken Breast,1,21.83,21.83,0,21.83
+3390,FamilyFood Express,19-08-2023,Chicken Breast,5,20.55,102.75,0,102.75
+3370,FamilyFood Express,15-11-2023,Bread,4,4.88,19.52,0,19.52
+3369,FamilyFood Express,30-05-2024,Bread,3,23.18,69.54,6.95,62.59
+3365,FamilyFood Express,23-04-2025,Potatoes,1,10.86,10.86,1.63,9.23
+3363,FamilyFood Express,8/1/2024,Chicken Breast,2,3.3,6.6,2.11,4.49
+3362,FamilyFood Express,13-03-2025,Cereal,2,24.16,48.32,9.66,38.66
+3361,FamilyFood Express,20-06-2024,Bread,2,11.96,23.92,1.81,22.11
+3353,FamilyFood Express,5/4/2024,Carrots,3,12.88,38.64,7.73,30.91
+3352,FamilyFood Express,20-03-2024,Eggs,2,26.03,52.06,7.81,44.25
+3347,FamilyFood Express,19-10-2024,Bread,5,24.13,120.65,18.1,102.55
+3347,FamilyFood Express,31-12-2024,Cheese,4,10.21,40.84,8.17,32.67
+3344,FamilyFood Express,3/2/2024,Ground Beef,5,11.31,56.55,4.68,51.87
+3340,FamilyFood Express,29-09-2023,Potatoes,1,6.34,6.34,1.27,5.07
+3339,FamilyFood Express,27-05-2025,Yogurt,5,16.7,83.5,3.09,80.41
+3332,FamilyFood Express,9/2/2025,Rice,1,7.27,7.27,1.45,5.82
+3330,FamilyFood Express,1/10/2023,Eggs,1,12.11,12.11,2.42,9.69
+3329,FamilyFood Express,28-10-2024,Apples,3,10.52,31.56,0,31.56
+3324,FamilyFood Express,4/3/2025,Rice,2,2.01,4.02,0,4.02
+3321,FamilyFood Express,3/5/2024,Tomatoes,1,5.35,5.35,1.07,4.28
+3317,FamilyFood Express,19-07-2025,Milk,4,4.44,17.76,2.21,15.55
+3316,FamilyFood Express,6/9/2024,Eggs,5,25.72,128.6,12.86,115.74
+3308,FamilyFood Express,21-10-2023,Ground Beef,2,3.64,7.28,2.35,4.93
+3303,FamilyFood Express,11/8/2024,Bananas,1,3.97,3.97,4.55,-0.58
+3296,FamilyFood Express,29-06-2024,Rice,3,22.67,68.01,13.6,54.41
+3293,FamilyFood Express,16-02-2025,Carrots,1,6.05,6.05,0,6.05
+3292,FamilyFood Express,11/4/2025,Tomatoes,4,11.27,45.08,0,45.08
+3290,FamilyFood Express,9/11/2023,Apples,1,17.53,17.53,1.75,15.78
+3290,FamilyFood Express,11/9/2023,Eggs,3,11.64,34.92,6.98,27.94
+3290,FamilyFood Express,15-02-2024,Milk,5,25.1,125.5,18.82,106.68
+3281,FamilyFood Express,7/4/2025,Rice,2,13.29,26.58,5.32,21.26
+3275,FamilyFood Express,6/2/2024,Cheese,2,26.06,52.12,5.21,46.91
+3274,FamilyFood Express,2/3/2024,Potatoes,5,4.15,20.75,4.15,16.6
+3273,FamilyFood Express,18-03-2025,Apples,4,23.97,95.88,14.38,81.5
+3267,FamilyFood Express,2/12/2023,Bread,1,8.76,8.76,0,8.76
+3267,FamilyFood Express,15-06-2025,Pasta,3,19.73,59.19,5.92,53.27
+3262,FamilyFood Express,12/9/2024,Cereal,1,21.69,21.69,2.17,19.52
+3258,FamilyFood Express,26-10-2024,Ground Beef,3,6.98,20.94,4.11,16.83
+3255,FamilyFood Express,21-09-2024,Eggs,3,16.66,49.98,4.81,45.17
+3252,FamilyFood Express,11/8/2023,Eggs,3,22.77,68.31,3.9,64.41
+3252,FamilyFood Express,22-05-2025,Salmon,3,7.53,22.59,2.26,20.33
+3248,FamilyFood Express,22-03-2025,Tomatoes,2,9.66,19.32,0,19.32
+3248,FamilyFood Express,1/2/2025,Yogurt,5,9.12,45.6,4.56,41.04
+3245,FamilyFood Express,11/2/2025,Cereal,3,24.68,74.04,0,74.04
+3240,FamilyFood Express,6/12/2024,Cheese,4,8.24,32.96,3.3,29.66
+3236,FamilyFood Express,8/6/2025,Onions,1,9.83,9.83,1.97,7.86
+3230,FamilyFood Express,27-03-2024,Pasta,2,8.62,17.24,3.35,13.89
+3218,FamilyFood Express,23-03-2025,Tomatoes,2,11.08,22.16,0,22.16
+3209,FamilyFood Express,25-09-2023,Cheese,1,5.67,5.67,0.57,5.1
+3200,FamilyFood Express,28-02-2024,Orange Juice,1,11.51,11.51,1.73,9.78
+3198,FamilyFood Express,29-05-2025,Carrots,5,8.5,42.5,6.38,36.12
+3194,FamilyFood Express,6/4/2024,Orange Juice,3,9.88,29.64,3.54,26.1
+3194,FamilyFood Express,22-06-2025,Tomatoes,4,25.76,103.04,3.15,99.89
+3188,FamilyFood Express,12/8/2024,Eggs,3,5.09,15.27,3.28,11.99
+3187,FamilyFood Express,13-12-2024,Potatoes,1,22.2,22.2,2.59,19.61
+3184,FamilyFood Express,20-04-2025,Pasta,5,28.1,140.5,21.07,119.43
+3181,FamilyFood Express,17-12-2024,Eggs,3,6.3,18.9,3.78,15.12
+3174,FamilyFood Express,16-02-2024,Orange Juice,2,3.66,7.32,0.73,6.59
+3170,FamilyFood Express,31-07-2025,Cereal,2,13.74,27.48,0,27.48
+3170,FamilyFood Express,13-10-2023,Tomatoes,4,13.32,53.28,7.99,45.29
+3165,FamilyFood Express,12/8/2024,Potatoes,2,2.84,5.68,0,5.68
+3161,FamilyFood Express,8/9/2024,Cheese,5,27.59,137.95,20.69,117.26
+3161,FamilyFood Express,22-06-2025,Salmon,3,11.39,34.17,5.13,29.04
+3153,FamilyFood Express,16-10-2023,Bananas,2,3.61,7.22,1.44,5.78
+3147,FamilyFood Express,12/11/2024,Rice,2,15.24,30.48,0,30.48
+3146,FamilyFood Express,27-07-2025,Rice,4,6.14,24.56,4.91,19.65
+3144,FamilyFood Express,9/1/2025,Ground Beef,5,17.19,85.95,2.59,83.36
+3143,FamilyFood Express,13-12-2024,Ground Beef,4,19.52,78.08,1.44,76.64
+3142,FamilyFood Express,19-03-2025,Salmon,4,14.37,57.48,0,57.48
+3141,FamilyFood Express,6/2/2024,Yogurt,3,1.7,5.1,1.02,4.08
+3139,FamilyFood Express,19-10-2024,Pasta,1,12.05,12.05,3.51,8.54
+3131,FamilyFood Express,12/10/2024,Ground Beef,2,5.16,10.32,1.55,8.77
+3126,FamilyFood Express,24-11-2024,Ground Beef,2,24.1,48.2,7.23,40.97
+3116,FamilyFood Express,28-05-2024,Milk,2,15.17,30.34,1.18,29.16
+3114,FamilyFood Express,8/7/2024,Eggs,2,24.04,48.08,0,48.08
+3110,FamilyFood Express,17-10-2023,Carrots,3,15.41,46.23,1.12,45.11
+3102,FamilyFood Express,18-06-2025,Chicken Breast,3,28.14,84.42,16.88,67.54
+3093,FamilyFood Express,8/1/2025,Cheese,2,15.9,31.8,4.77,27.03
+3091,FamilyFood Express,2/12/2024,Bananas,5,26.6,133,13.3,119.7
+3088,FamilyFood Express,8/9/2023,Cereal,2,15.38,30.76,2.07,28.69
+3086,FamilyFood Express,22-02-2025,Cheese,2,1.11,2.22,1.06,1.16
+3085,FamilyFood Express,3/1/2024,Apples,3,26.42,79.26,3.41,75.85
+3078,FamilyFood Express,1/2/2025,Cheese,1,16.63,16.63,3.33,13.3
+3068,FamilyFood Express,8/8/2024,Orange Juice,1,24.06,24.06,2.41,21.65
+3068,FamilyFood Express,14-12-2024,Pasta,2,25.27,50.54,10.11,40.43
+3068,FamilyFood Express,28-09-2023,Salmon,1,24.39,24.39,2.44,21.95
+3067,FamilyFood Express,7/3/2024,Bananas,1,1.69,1.69,0,1.69
+3063,FamilyFood Express,9/4/2025,Eggs,4,29.14,116.56,11.66,104.9
+3060,FamilyFood Express,14-11-2023,Ground Beef,1,17.17,17.17,2.52,14.65
+3045,FamilyFood Express,23-07-2025,Milk,1,2.75,2.75,1.99,0.76
+3042,FamilyFood Express,15-03-2024,Carrots,1,16.13,16.13,1.61,14.52
+3041,FamilyFood Express,16-02-2025,Yogurt,5,8.85,44.25,8.85,35.4
+3039,FamilyFood Express,18-04-2025,Carrots,4,23.82,95.28,9.53,85.75
+3037,FamilyFood Express,5/8/2024,Pasta,5,19.06,95.3,0,95.3
+3035,FamilyFood Express,28-07-2025,Chicken Breast,5,25.3,126.5,1.38,125.12
+3034,FamilyFood Express,12/9/2024,Bread,4,23.93,95.72,19.14,76.58
+3024,FamilyFood Express,25-07-2024,Milk,2,4.09,8.18,3.28,4.9
+3017,FamilyFood Express,6/11/2024,Tomatoes,5,19.64,98.2,19.64,78.56
+3009,FamilyFood Express,20-11-2023,Potatoes,3,2.06,6.18,1.78,4.4
+3007,FamilyFood Express,1/3/2024,Salmon,1,25.25,25.25,2.53,22.72
+3002,FamilyFood Express,21-06-2024,Tomatoes,1,10.44,10.44,1.57,8.87
+2996,FamilyFood Express,25-10-2024,Orange Juice,5,16.99,84.95,8.5,76.45
+2988,FamilyFood Express,26-07-2024,Cereal,4,2.32,9.28,0,9.28
+2983,FamilyFood Express,16-04-2025,Milk,2,15.34,30.68,3.07,27.61
+2982,FamilyFood Express,15-02-2024,Cheese,4,29.09,116.36,11.64,104.72
+2978,FamilyFood Express,26-09-2024,Carrots,1,15.35,15.35,0,15.35
+2975,FamilyFood Express,5/6/2025,Onions,2,14.48,28.96,2.9,26.06
+2964,FamilyFood Express,28-06-2025,Orange Juice,1,6.25,6.25,1.57,4.68
+2964,FamilyFood Express,16-10-2023,Potatoes,1,15.49,15.49,2.32,13.17
+2958,FamilyFood Express,6/3/2025,Eggs,2,22.13,44.26,1.13,43.13
+2946,FamilyFood Express,14-11-2023,Chicken Breast,5,23.51,117.55,17.63,99.92
+2936,FamilyFood Express,2/8/2024,Potatoes,4,14.95,59.8,4.17,55.63
+2934,FamilyFood Express,28-03-2025,Bread,2,11.82,23.64,4.45,19.19
+2931,FamilyFood Express,8/2/2024,Rice,2,22.56,45.12,9.02,36.1
+2929,FamilyFood Express,26-02-2024,Bananas,5,14.81,74.05,0,74.05
+2924,FamilyFood Express,22-12-2024,Chicken Breast,2,29.17,58.34,0,58.34
+2923,FamilyFood Express,15-12-2024,Eggs,5,29.17,145.85,29.17,116.68
+2923,FamilyFood Express,31-03-2025,Tomatoes,1,1.24,1.24,0.25,0.99
+2922,FamilyFood Express,9/3/2025,Potatoes,1,8.08,8.08,1.21,6.87
+2904,FamilyFood Express,16-01-2025,Yogurt,5,18.59,92.95,3.51,89.44
+2899,FamilyFood Express,29-03-2025,Apples,5,6.03,30.15,2.55,27.6
+2891,FamilyFood Express,28-06-2025,Ground Beef,2,5.48,10.96,4.08,6.88
+2889,FamilyFood Express,31-01-2024,Orange Juice,5,20.66,103.3,0,103.3
+2887,FamilyFood Express,16-06-2024,Chicken Breast,2,20.86,41.72,4.17,37.55
+2886,FamilyFood Express,4/8/2024,Tomatoes,3,22,66,6.6,59.4
+2885,FamilyFood Express,24-08-2023,Pasta,3,18.84,56.52,0,56.52
+2880,FamilyFood Express,2/10/2024,Salmon,3,7.06,21.18,4.06,17.12
+2876,FamilyFood Express,17-01-2025,Eggs,5,16.48,82.4,3.26,79.14
+2876,FamilyFood Express,2/4/2025,Orange Juice,2,2.49,4.98,0,4.98
+2874,FamilyFood Express,18-10-2024,Pasta,3,25.01,75.03,4.41,70.62
+2874,FamilyFood Express,30-05-2025,Rice,5,22.01,110.05,22.01,88.04
+2871,FamilyFood Express,2/3/2024,Cereal,4,24.9,99.6,2.2,97.4
+2871,FamilyFood Express,3/5/2024,Rice,4,25.01,100.04,15.01,85.03
+2868,FamilyFood Express,22-09-2024,Salmon,5,22.66,113.3,11.33,101.97
+2867,FamilyFood Express,26-02-2024,Eggs,3,2.87,8.61,2.84,5.77
+2865,FamilyFood Express,30-07-2025,Bananas,2,13.81,27.62,3.34,24.28
+2862,FamilyFood Express,8/3/2025,Bread,3,10.39,31.17,0,31.17
+2858,FamilyFood Express,30-07-2024,Carrots,4,15.11,60.44,9.07,51.37
+2858,FamilyFood Express,27-08-2023,Chicken Breast,2,22.02,44.04,8.81,35.23
+2848,FamilyFood Express,1/9/2023,Bananas,4,3.12,12.48,2.5,9.98
+2845,FamilyFood Express,19-04-2024,Onions,1,1.03,1.03,0.15,0.88
+2838,FamilyFood Express,23-09-2023,Milk,3,3.69,11.07,1.66,9.41
+2824,FamilyFood Express,26-08-2023,Pasta,2,7.46,14.92,0,14.92
+2821,FamilyFood Express,31-03-2025,Eggs,3,4.38,13.14,1.31,11.83
+2816,FamilyFood Express,17-05-2025,Pasta,5,26.83,134.15,4.99,129.16
+2816,FamilyFood Express,14-03-2024,Potatoes,2,18.69,37.38,1.58,35.8
+2800,FamilyFood Express,2/1/2024,Yogurt,2,22.31,44.62,0,44.62
+2796,FamilyFood Express,3/12/2023,Onions,4,27.01,108.04,10.8,97.24
+2795,FamilyFood Express,25-06-2024,Onions,2,25.56,51.12,7.67,43.45
+2791,FamilyFood Express,13-01-2025,Carrots,1,18.52,18.52,0,18.52
+2790,FamilyFood Express,16-02-2024,Milk,5,22.6,113,22.6,90.4
+2789,FamilyFood Express,27-11-2024,Rice,5,24.94,124.7,4.39,120.31
+2786,FamilyFood Express,23-07-2024,Rice,2,4.4,8.8,3.49,5.31
+2785,FamilyFood Express,5/12/2023,Bread,4,26.53,106.12,1.42,104.7
+2776,FamilyFood Express,12/11/2024,Carrots,1,2.3,2.3,0.23,2.07
+2773,FamilyFood Express,4/5/2024,Bananas,5,29.6,148,22.2,125.8
+2771,FamilyFood Express,30-05-2024,Milk,1,16.01,16.01,3.2,12.81
+2771,FamilyFood Express,29-10-2024,Salmon,1,1.22,1.22,0.12,1.1
+2768,FamilyFood Express,21-08-2024,Chicken Breast,3,10.54,31.62,0,31.62
+2761,FamilyFood Express,6/7/2024,Apples,4,13.79,55.16,11.03,44.13
+2758,FamilyFood Express,28-07-2025,Milk,2,6.55,13.1,4.9,8.2
+2753,FamilyFood Express,5/3/2025,Cereal,5,4.79,23.95,4.79,19.16
+2752,FamilyFood Express,20-11-2023,Yogurt,3,27.88,83.64,16.73,66.91
+2746,FamilyFood Express,2/4/2025,Cereal,1,27.73,27.73,3.14,24.59
+2743,FamilyFood Express,13-06-2025,Cheese,3,2.99,8.97,4.4,4.57
+2739,FamilyFood Express,10/4/2024,Onions,4,5.88,23.52,0,23.52
+2734,FamilyFood Express,11/2/2024,Salmon,2,12.22,24.44,0,24.44
+2731,FamilyFood Express,12/12/2023,Onions,2,22.44,44.88,4.49,40.39
+2713,FamilyFood Express,3/6/2025,Onions,5,0.99,4.95,3.25,1.7
+2698,FamilyFood Express,28-03-2025,Tomatoes,3,3.53,10.59,2.12,8.47
+2697,FamilyFood Express,5/8/2025,Cereal,2,20.42,40.84,0,40.84
+2697,FamilyFood Express,28-10-2024,Chicken Breast,5,23.36,116.8,11.68,105.12
+2692,FamilyFood Express,27-08-2023,Yogurt,3,16.52,49.56,0,49.56
+2685,FamilyFood Express,1/7/2025,Cheese,1,20.54,20.54,4.91,15.63
+2684,FamilyFood Express,28-11-2023,Chicken Breast,4,11.59,46.36,6.95,39.41
+2684,FamilyFood Express,7/5/2024,Eggs,5,20.65,103.25,20.65,82.6
+2680,FamilyFood Express,9/2/2025,Bananas,1,25.92,25.92,2.19,23.73
+2680,FamilyFood Express,8/10/2023,Eggs,4,25.01,100.04,2.7,97.34
+2679,FamilyFood Express,13-01-2025,Cereal,3,5.5,16.5,1.37,15.13
+2678,FamilyFood Express,26-10-2023,Carrots,4,5.17,20.68,4.88,15.8
+2677,FamilyFood Express,28-02-2025,Bananas,5,13.67,68.35,2.97,65.38
+2667,FamilyFood Express,18-04-2025,Bananas,5,7.49,37.45,3.28,34.17
+2657,FamilyFood Express,4/9/2024,Tomatoes,5,20.69,103.45,3.49,99.96
+2654,FamilyFood Express,28-05-2024,Pasta,2,20.41,40.82,6.12,34.7
+2653,FamilyFood Express,10/11/2024,Orange Juice,1,27.05,27.05,5.41,21.64
+2646,FamilyFood Express,23-11-2023,Chicken Breast,5,3.63,18.15,3.25,14.9
+2646,FamilyFood Express,16-07-2024,Milk,2,19.56,39.12,7.82,31.3
+2644,FamilyFood Express,16-06-2025,Apples,2,19.25,38.5,1.67,36.83
+2641,FamilyFood Express,23-06-2024,Salmon,2,5.05,10.1,2.44,7.66
+2638,FamilyFood Express,2/10/2023,Carrots,2,27.26,54.52,0,54.52
+2631,FamilyFood Express,5/12/2024,Chicken Breast,4,8.03,32.12,2.74,29.38
+2625,FamilyFood Express,21-03-2025,Ground Beef,2,8.79,17.58,0,17.58
+2623,FamilyFood Express,19-05-2025,Ground Beef,1,29.24,29.24,0,29.24
+2622,FamilyFood Express,15-05-2025,Ground Beef,1,8.71,8.71,0,8.71
+2615,FamilyFood Express,21-04-2025,Onions,2,9.72,19.44,4.71,14.73
+2612,FamilyFood Express,19-03-2025,Bread,5,2.08,10.4,3.62,6.78
+2612,FamilyFood Express,23-09-2023,Onions,2,3.13,6.26,2.2,4.06
+2604,FamilyFood Express,15-09-2023,Pasta,5,12.04,60.2,3.7,56.5
+2600,FamilyFood Express,11/7/2024,Potatoes,2,22.26,44.52,8.9,35.62
+2592,FamilyFood Express,5/2/2024,Tomatoes,1,23.61,23.61,3.54,20.07
+2591,FamilyFood Express,8/7/2025,Bread,4,19.12,76.48,11.47,65.01
+2584,FamilyFood Express,11/5/2024,Orange Juice,4,27.08,108.32,21.66,86.66
+2584,FamilyFood Express,7/6/2024,Rice,1,29.61,29.61,1.39,28.22
+2578,FamilyFood Express,17-09-2024,Yogurt,3,13.65,40.95,8.19,32.76
+2565,FamilyFood Express,2/9/2024,Chicken Breast,1,22.01,22.01,3.3,18.71
+2562,FamilyFood Express,2/7/2025,Bread,4,6.2,24.8,3.72,21.08
+2562,FamilyFood Express,28-12-2023,Potatoes,2,8.06,16.12,0,16.12
+2560,FamilyFood Express,20-11-2023,Cheese,2,6.05,12.1,0,12.1
+2559,FamilyFood Express,7/8/2023,Pasta,1,15.33,15.33,3.07,12.26
+2557,FamilyFood Express,5/4/2024,Milk,4,12.23,48.92,2.24,46.68
+2545,FamilyFood Express,21-10-2023,Milk,5,2.97,14.85,2.97,11.88
+2526,FamilyFood Express,24-02-2025,Carrots,5,2.35,11.75,1.92,9.83
+2525,FamilyFood Express,14-06-2024,Tomatoes,4,29.78,119.12,2.76,116.36
+2524,FamilyFood Express,12/11/2024,Chicken Breast,5,12.53,62.65,12.53,50.12
+2519,FamilyFood Express,28-05-2024,Cheese,2,27.93,55.86,0,55.86
+2499,FamilyFood Express,11/8/2023,Chicken Breast,3,13.16,39.48,7.9,31.58
+2496,FamilyFood Express,31-01-2024,Cereal,4,22.41,89.64,4.41,85.23
+2494,FamilyFood Express,3/2/2025,Bread,3,29.97,89.91,17.98,71.93
+2494,FamilyFood Express,14-05-2025,Ground Beef,2,3.06,6.12,2.77,3.35
+2494,FamilyFood Express,9/2/2025,Yogurt,5,12.9,64.5,4.45,60.05
+2489,FamilyFood Express,16-03-2025,Carrots,4,2.45,9.8,0.98,8.82
+2480,FamilyFood Express,9/7/2024,Bananas,1,24.86,24.86,1.26,23.6
+2479,FamilyFood Express,26-11-2024,Milk,2,20.65,41.3,2.61,38.69
+2468,FamilyFood Express,7/5/2024,Apples,3,10.6,31.8,1.14,30.66
+2465,FamilyFood Express,25-12-2024,Tomatoes,1,8.93,8.93,0.89,8.04
+2442,FamilyFood Express,7/4/2024,Cheese,1,27.86,27.86,2.79,25.07
+2425,FamilyFood Express,13-07-2024,Apples,5,10.84,54.2,2.61,51.59
+2419,FamilyFood Express,10/3/2024,Eggs,1,28.03,28.03,2.39,25.64
+2415,FamilyFood Express,9/10/2024,Tomatoes,4,21.31,85.24,12.79,72.45
+2412,FamilyFood Express,27-09-2023,Orange Juice,3,17.92,53.76,10.75,43.01
+2406,FamilyFood Express,5/11/2023,Orange Juice,4,21.64,86.56,4.14,82.42
+2402,FamilyFood Express,16-09-2024,Eggs,3,20.29,60.87,1.8,59.07
+2398,FamilyFood Express,18-10-2023,Potatoes,1,4.06,4.06,0.41,3.65
+2392,FamilyFood Express,30-10-2023,Cheese,4,14.72,58.88,0,58.88
+2391,FamilyFood Express,23-06-2025,Onions,2,12,24,2.4,21.6
+2391,FamilyFood Express,31-10-2024,Salmon,2,4.48,8.96,0.9,8.06
+2389,FamilyFood Express,14-03-2024,Tomatoes,3,24.67,74.01,1.29,72.72
+2388,FamilyFood Express,3/4/2024,Ground Beef,5,17.53,87.65,1.87,85.78
+2388,FamilyFood Express,10/1/2025,Pasta,5,2.03,10.15,2.15,8
+2387,FamilyFood Express,20-02-2025,Yogurt,1,8.65,8.65,0.87,7.78
+2381,FamilyFood Express,1/9/2024,Rice,5,15.22,76.1,2.22,73.88
+2380,FamilyFood Express,15-02-2024,Onions,1,24.88,24.88,0,24.88
+2376,FamilyFood Express,1/11/2024,Chicken Breast,2,12.24,24.48,4.9,19.58
+2374,FamilyFood Express,21-03-2025,Chicken Breast,3,10.54,31.62,0,31.62
+2369,FamilyFood Express,3/4/2024,Cheese,2,28.34,56.68,5.67,51.01
+2353,FamilyFood Express,21-02-2025,Bananas,5,18.17,90.85,0,90.85
+2350,FamilyFood Express,21-05-2024,Bread,4,10.06,40.24,4.02,36.22
+2343,FamilyFood Express,27-06-2024,Milk,1,8.88,8.88,0.89,7.99
+2341,FamilyFood Express,6/8/2024,Carrots,1,17.6,17.6,4.29,13.31
+2341,FamilyFood Express,18-09-2024,Pasta,1,4.02,4.02,1.96,2.06
+2337,FamilyFood Express,24-05-2024,Apples,2,15.96,31.92,3.74,28.18
+2336,FamilyFood Express,5/3/2024,Yogurt,5,10.77,53.85,8.08,45.77
+2335,FamilyFood Express,1/11/2024,Bananas,4,22.95,91.8,1.13,90.67
+2330,FamilyFood Express,6/12/2023,Salmon,3,20.63,61.89,1.41,60.48
+2323,FamilyFood Express,13-04-2024,Cereal,3,16.23,48.69,9.74,38.95
+2320,FamilyFood Express,26-12-2024,Tomatoes,3,24.98,74.94,11.24,63.7
+2317,FamilyFood Express,13-11-2024,Carrots,2,11.37,22.74,4.55,18.19
+2315,FamilyFood Express,29-05-2025,Potatoes,2,27.38,54.76,4.51,50.25
+2314,FamilyFood Express,18-01-2025,Cheese,3,21.35,64.05,4.22,59.83
+2312,FamilyFood Express,29-05-2025,Orange Juice,4,26.16,104.64,15.7,88.94
+2298,FamilyFood Express,21-08-2023,Chicken Breast,5,2.69,13.45,1.34,12.11
+2295,FamilyFood Express,23-07-2025,Chicken Breast,1,19.73,19.73,3.95,15.78
+2294,FamilyFood Express,7/9/2024,Eggs,4,17.67,70.68,14.14,56.54
+2294,FamilyFood Express,2/5/2024,Rice,5,27.95,139.75,13.98,125.77
+2292,FamilyFood Express,17-02-2024,Potatoes,3,8.91,26.73,2.67,24.06
+2290,FamilyFood Express,12/10/2023,Bananas,5,4.66,23.3,2.17,21.13
+2288,FamilyFood Express,9/6/2024,Rice,5,5.54,27.7,4.88,22.82
+2284,FamilyFood Express,29-08-2024,Cereal,3,18.14,54.42,0,54.42
+2276,FamilyFood Express,18-11-2023,Onions,5,29.94,149.7,29.94,119.76
+2276,FamilyFood Express,23-10-2024,Orange Juice,5,29.13,145.65,14.57,131.08
+2275,FamilyFood Express,6/6/2025,Rice,4,21.1,84.4,0,84.4
+2262,FamilyFood Express,26-08-2024,Apples,4,9.34,37.36,3.74,33.62
+2260,FamilyFood Express,13-05-2024,Chicken Breast,1,26.67,26.67,0,26.67
+2260,FamilyFood Express,26-03-2024,Onions,5,3.21,16.05,1.92,14.13
+2259,FamilyFood Express,25-10-2024,Onions,2,9.82,19.64,4.39,15.25
+2245,FamilyFood Express,27-04-2024,Ground Beef,3,15.3,45.9,6.88,39.02
+2235,FamilyFood Express,16-07-2024,Orange Juice,1,23.92,23.92,1.49,22.43
+2234,FamilyFood Express,22-12-2023,Potatoes,5,16.26,81.3,0,81.3
+2233,FamilyFood Express,24-11-2023,Rice,5,21.2,106,2.39,103.61
+2232,FamilyFood Express,22-06-2025,Cereal,2,2.28,4.56,0,4.56
+2229,FamilyFood Express,6/12/2023,Bread,3,29.65,88.95,13.34,75.61
+2228,FamilyFood Express,23-08-2023,Orange Juice,2,25,50,5,45
+2218,FamilyFood Express,19-01-2025,Orange Juice,3,29.27,87.81,8.78,79.03
+2217,FamilyFood Express,3/5/2025,Cheese,1,2.79,2.79,4.39,-1.6
+2215,FamilyFood Express,21-07-2024,Chicken Breast,2,9.42,18.84,4.9,13.94
+2213,FamilyFood Express,23-07-2024,Pasta,5,15.5,77.5,0,77.5
+2210,FamilyFood Express,15-07-2024,Salmon,2,17.56,35.12,3.88,31.24
+2208,FamilyFood Express,12/11/2023,Ground Beef,2,14.52,29.04,2.9,26.14
+2204,FamilyFood Express,9/10/2023,Eggs,5,11.9,59.5,0,59.5
+2196,FamilyFood Express,11/9/2023,Pasta,2,3.41,6.82,0.68,6.14
+2195,FamilyFood Express,19-08-2023,Milk,2,27.13,54.26,2.52,51.74
+2193,FamilyFood Express,25-07-2024,Milk,4,13.72,54.88,1.56,53.32
+2192,FamilyFood Express,31-12-2023,Bananas,5,11.2,56,5.6,50.4
+2188,FamilyFood Express,14-08-2023,Bread,4,25.48,101.92,2.6,99.32
+2169,FamilyFood Express,22-11-2024,Pasta,5,15.16,75.8,3.54,72.26
+2163,FamilyFood Express,20-09-2024,Bread,5,25.54,127.7,4.98,122.72
+2163,FamilyFood Express,6/2/2025,Chicken Breast,1,29.21,29.21,0,29.21
+2160,FamilyFood Express,31-01-2024,Pasta,1,21.68,21.68,0,21.68
+2143,FamilyFood Express,8/3/2024,Carrots,2,5.66,11.32,2.26,9.06
+2139,FamilyFood Express,11/9/2023,Yogurt,1,17.79,17.79,0,17.79
+2137,FamilyFood Express,29-03-2025,Cereal,2,23.12,46.24,4.62,41.62
+2133,FamilyFood Express,19-03-2025,Cereal,2,28.99,57.98,4.29,53.69
+2133,FamilyFood Express,4/5/2025,Milk,1,6.59,6.59,0,6.59
+2130,FamilyFood Express,1/8/2025,Tomatoes,1,17.26,17.26,3.89,13.37
+2127,FamilyFood Express,19-06-2025,Orange Juice,3,3.22,9.66,3.38,6.28
+2124,FamilyFood Express,4/4/2025,Orange Juice,5,9.14,45.7,6.86,38.84
+2121,FamilyFood Express,5/2/2024,Chicken Breast,2,13.94,27.88,1.86,26.02
+2113,FamilyFood Express,12/1/2025,Onions,3,4.32,12.96,1.3,11.66
+2106,FamilyFood Express,17-08-2023,Chicken Breast,2,23.09,46.18,3.6,42.58
+2106,FamilyFood Express,30-04-2024,Pasta,1,13.57,13.57,1.36,12.21
+2104,FamilyFood Express,10/7/2025,Eggs,4,28.04,112.16,11.22,100.94
+2100,FamilyFood Express,27-03-2024,Carrots,1,10.79,10.79,1.08,9.71
+2083,FamilyFood Express,3/4/2024,Rice,1,11.52,11.52,4.62,6.9
+2070,FamilyFood Express,13-06-2024,Chicken Breast,4,5.33,21.32,3.25,18.07
+2063,FamilyFood Express,7/10/2024,Yogurt,3,3.36,10.08,0,10.08
+2056,FamilyFood Express,7/1/2024,Tomatoes,1,6.58,6.58,0.66,5.92
+2044,FamilyFood Express,30-09-2024,Cheese,3,28.93,86.79,17.36,69.43
+2041,FamilyFood Express,10/8/2024,Chicken Breast,4,19.38,77.52,0,77.52
+2040,FamilyFood Express,31-05-2024,Tomatoes,2,21.48,42.96,4.3,38.66
+2037,FamilyFood Express,16-04-2025,Cheese,4,14.56,58.24,1.3,56.94
+2036,FamilyFood Express,14-12-2023,Rice,3,25.19,75.57,0,75.57
+2035,FamilyFood Express,12/12/2024,Ground Beef,5,16.81,84.05,12.61,71.44
+2025,FamilyFood Express,28-10-2024,Chicken Breast,4,17.81,71.24,7.12,64.12
+2020,FamilyFood Express,5/2/2025,Apples,4,15.03,60.12,9.02,51.1
+2020,FamilyFood Express,9/7/2024,Milk,1,28.81,28.81,0,28.81
+2020,FamilyFood Express,14-01-2024,Yogurt,4,4.09,16.36,1.64,14.72
+1990,FamilyFood Express,28-11-2024,Chicken Breast,1,15.45,15.45,1.9,13.55
+1990,FamilyFood Express,11/4/2025,Onions,3,7.48,22.44,2.24,20.2
+1987,FamilyFood Express,1/8/2025,Potatoes,4,16.52,66.08,0,66.08
+1986,FamilyFood Express,22-11-2024,Pasta,1,9.26,9.26,1.85,7.41
+1982,FamilyFood Express,4/11/2024,Cereal,3,14.14,42.42,4.24,38.18
+1981,FamilyFood Express,7/12/2023,Rice,4,18.77,75.08,7.51,67.57
+1977,FamilyFood Express,13-12-2023,Rice,3,14.21,42.63,4.26,38.37
+1972,FamilyFood Express,22-10-2024,Apples,5,27.48,137.4,27.48,109.92
+1971,FamilyFood Express,9/3/2024,Cereal,1,23.7,23.7,2.37,21.33
+1969,FamilyFood Express,12/7/2025,Apples,2,29.77,59.54,11.91,47.63
+1964,FamilyFood Express,31-01-2024,Onions,1,17.01,17.01,2.85,14.16
+1962,FamilyFood Express,16-09-2024,Milk,1,25.7,25.7,3.66,22.04
+1960,FamilyFood Express,12/12/2023,Salmon,1,20.21,20.21,4.15,16.06
+1949,FamilyFood Express,10/2/2024,Rice,1,25.14,25.14,3.77,21.37
+1945,FamilyFood Express,14-10-2024,Milk,2,21.28,42.56,8.51,34.05
+1944,FamilyFood Express,16-10-2024,Carrots,2,23.61,47.22,7.08,40.14
+1939,FamilyFood Express,4/10/2023,Rice,5,14.11,70.55,7.05,63.5
+1932,FamilyFood Express,19-05-2024,Salmon,3,5.52,16.56,0,16.56
+1931,FamilyFood Express,4/9/2024,Onions,1,18,18,0,18
+1924,FamilyFood Express,23-11-2023,Orange Juice,3,27.03,81.09,8.11,72.98
+1920,FamilyFood Express,6/5/2024,Apples,2,25.33,50.66,10.13,40.53
+1919,FamilyFood Express,21-03-2024,Yogurt,4,27.95,111.8,16.77,95.03
+1916,FamilyFood Express,31-01-2024,Orange Juice,3,24.79,74.37,14.87,59.5
+1911,FamilyFood Express,24-07-2024,Salmon,2,28.25,56.5,2.45,54.05
+1907,FamilyFood Express,13-05-2025,Ground Beef,1,19.24,19.24,4.87,14.37
+1901,FamilyFood Express,3/4/2024,Bread,3,2.99,8.97,0,8.97
+1897,FamilyFood Express,12/8/2023,Bread,5,7.54,37.7,3.27,34.43
+1894,FamilyFood Express,6/4/2025,Potatoes,3,18.39,55.17,3.78,51.39
+1893,FamilyFood Express,9/10/2024,Tomatoes,4,15.17,60.68,3.57,57.11
+1887,FamilyFood Express,11/1/2025,Salmon,3,14.32,42.96,4.3,38.66
+1878,FamilyFood Express,2/12/2023,Potatoes,1,5.98,5.98,3.43,2.55
+1878,FamilyFood Express,9/6/2025,Potatoes,3,17.5,52.5,3.88,48.62
+1872,FamilyFood Express,9/6/2024,Cheese,1,24.9,24.9,1.27,23.63
+1862,FamilyFood Express,24-12-2023,Ground Beef,5,18.66,93.3,9.33,83.97
+1861,FamilyFood Express,5/12/2023,Carrots,4,1.33,5.32,0.53,4.79
+1858,FamilyFood Express,13-11-2023,Milk,5,27.2,136,3.89,132.11
+1857,FamilyFood Express,11/4/2025,Orange Juice,4,12.94,51.76,1.87,49.89
+1845,FamilyFood Express,12/1/2024,Milk,4,12.23,48.92,1.22,47.7
+1842,FamilyFood Express,17-03-2024,Ground Beef,2,20.21,40.42,3.37,37.05
+1841,FamilyFood Express,19-02-2024,Pasta,3,27.4,82.2,2.55,79.65
+1841,FamilyFood Express,2/11/2024,Yogurt,2,21.3,42.6,4.26,38.34
+1838,FamilyFood Express,22-10-2024,Tomatoes,5,5.7,28.5,4.27,24.23
+1832,FamilyFood Express,17-10-2023,Carrots,3,7.83,23.49,4.7,18.79
+1831,FamilyFood Express,8/1/2025,Orange Juice,1,3.93,3.93,3.12,0.81
+1829,FamilyFood Express,19-03-2024,Bread,2,28.79,57.58,0,57.58
+1829,FamilyFood Express,15-12-2023,Potatoes,4,22.96,91.84,9.18,82.66
+1828,FamilyFood Express,12/3/2024,Milk,2,28.2,56.4,11.28,45.12
+1823,FamilyFood Express,25-02-2024,Tomatoes,4,18.29,73.16,7.32,65.84
+1822,FamilyFood Express,12/10/2024,Cereal,3,12.03,36.09,5.41,30.68
+1821,FamilyFood Express,2/11/2024,Onions,2,13.46,26.92,2.69,24.23
+1815,FamilyFood Express,11/1/2025,Pasta,3,24.26,72.78,7.28,65.5
+1803,FamilyFood Express,14-07-2025,Ground Beef,2,22.38,44.76,8.95,35.81
+1802,FamilyFood Express,13-01-2025,Apples,1,9.41,9.41,3.75,5.66
+1797,FamilyFood Express,13-02-2024,Rice,4,22.6,90.4,4.79,85.61
+1794,FamilyFood Express,22-03-2025,Orange Juice,5,19.3,96.5,14.47,82.03
+1793,FamilyFood Express,11/9/2023,Carrots,3,13.16,39.48,5.92,33.56
+1783,FamilyFood Express,9/6/2025,Salmon,4,23.3,93.2,9.32,83.88
+1782,FamilyFood Express,8/2/2024,Apples,1,14.63,14.63,1.46,13.17
+1771,FamilyFood Express,5/6/2025,Carrots,5,18.26,91.3,4.26,87.04
+1762,FamilyFood Express,24-07-2025,Orange Juice,4,3.06,12.24,2.45,9.79
+1753,FamilyFood Express,7/8/2024,Tomatoes,4,28.53,114.12,17.12,97
+1749,FamilyFood Express,16-10-2024,Tomatoes,1,14.41,14.41,1.34,13.07
+1744,FamilyFood Express,17-12-2024,Tomatoes,4,6.91,27.64,2.55,25.09
+1742,FamilyFood Express,6/9/2023,Potatoes,4,22.94,91.76,13.76,78
+1741,FamilyFood Express,13-06-2024,Tomatoes,3,12.13,36.39,3.64,32.75
+1732,FamilyFood Express,27-04-2025,Apples,3,21.92,65.76,6.58,59.18
+1727,FamilyFood Express,7/2/2025,Chicken Breast,2,1.54,3.08,0.62,2.46
+1726,FamilyFood Express,6/5/2024,Onions,2,3.49,6.98,1.4,5.58
+1725,FamilyFood Express,17-10-2024,Rice,5,28.98,144.9,4.01,140.89
+1724,FamilyFood Express,14-06-2024,Apples,2,20.91,41.82,4.18,37.64
+1721,FamilyFood Express,3/6/2025,Ground Beef,5,5.94,29.7,2.97,26.73
+1719,FamilyFood Express,22-07-2025,Rice,2,3.24,6.48,3.48,3
+1717,FamilyFood Express,12/4/2025,Yogurt,3,21.02,63.06,12.61,50.45
+1711,FamilyFood Express,23-02-2025,Onions,2,21.97,43.94,8.79,35.15
+1710,FamilyFood Express,21-02-2025,Potatoes,4,12.88,51.52,10.3,41.22
+1699,FamilyFood Express,30-07-2024,Salmon,3,9.79,29.37,4.41,24.96
+1697,FamilyFood Express,1/2/2024,Milk,2,20.84,41.68,2.27,39.41
+1693,FamilyFood Express,10/7/2024,Onions,2,13.71,27.42,5.48,21.94
+1689,FamilyFood Express,17-03-2024,Bread,1,22.16,22.16,4.43,17.73
+1686,FamilyFood Express,8/4/2024,Yogurt,5,2.35,11.75,1.76,9.99
+1681,FamilyFood Express,19-03-2025,Apples,3,14.57,43.71,6.56,37.15
+1674,FamilyFood Express,8/5/2025,Orange Juice,3,7.53,22.59,0,22.59
+1672,FamilyFood Express,2/5/2024,Bananas,3,28.07,84.21,2.68,81.53
+1672,FamilyFood Express,21-07-2024,Carrots,1,27.33,27.33,5.47,21.86
+1660,FamilyFood Express,21-01-2024,Bread,1,8.11,8.11,0.81,7.3
+1659,FamilyFood Express,21-03-2025,Apples,1,4.83,4.83,0.97,3.86
+1659,FamilyFood Express,14-03-2025,Pasta,5,29.57,147.85,29.57,118.28
+1653,FamilyFood Express,5/7/2025,Cereal,3,9.88,29.64,5.93,23.71
+1653,FamilyFood Express,27-06-2025,Potatoes,2,20.95,41.9,8.38,33.52
+1652,FamilyFood Express,23-07-2025,Potatoes,5,8.24,41.2,4.12,37.08
+1651,FamilyFood Express,30-11-2024,Cereal,5,18.28,91.4,18.28,73.12
+1647,FamilyFood Express,15-06-2025,Bananas,4,13.4,53.6,8.04,45.56
+1645,FamilyFood Express,2/4/2024,Cheese,2,25.74,51.48,7.72,43.76
+1634,FamilyFood Express,3/6/2025,Orange Juice,5,26.94,134.7,20.2,114.5
+1627,FamilyFood Express,16-03-2024,Ground Beef,2,6.52,13.04,1.96,11.08
+1613,FamilyFood Express,14-08-2023,Chicken Breast,1,18,18,3.6,14.4
+1611,FamilyFood Express,16-07-2025,Cereal,4,14.89,59.56,0,59.56
+1609,FamilyFood Express,30-03-2024,Bread,5,12.58,62.9,0,62.9
+1606,FamilyFood Express,13-11-2023,Bread,5,19.65,98.25,19.65,78.6
+1602,FamilyFood Express,12/4/2025,Cereal,3,17.34,52.02,7.8,44.22
+1601,FamilyFood Express,25-07-2024,Chicken Breast,4,7.24,28.96,0,28.96
+1595,FamilyFood Express,17-05-2025,Rice,4,9.11,36.44,3.64,32.8
+1590,FamilyFood Express,16-05-2025,Rice,2,2.26,4.52,0.68,3.84
+1579,FamilyFood Express,9/10/2024,Potatoes,4,5.58,22.32,4.46,17.86
+1554,FamilyFood Express,19-05-2025,Potatoes,3,23.03,69.09,4.6,64.49
+1550,FamilyFood Express,18-07-2024,Eggs,3,8.93,26.79,4.02,22.77
+1539,FamilyFood Express,24-12-2023,Milk,2,12.04,24.08,4.83,19.25
+1535,FamilyFood Express,7/3/2024,Eggs,4,23.23,92.92,18.58,74.34
+1534,FamilyFood Express,2/2/2024,Onions,4,27.28,109.12,2.2,106.92
+1530,FamilyFood Express,18-11-2024,Bananas,1,9.63,9.63,1.93,7.7
+1528,FamilyFood Express,21-07-2024,Salmon,5,19.85,99.25,0,99.25
+1525,FamilyFood Express,23-04-2025,Yogurt,4,10.51,42.04,6.31,35.73
+1519,FamilyFood Express,18-10-2023,Bananas,4,12.15,48.6,9.72,38.88
+1514,FamilyFood Express,4/6/2025,Ground Beef,4,16.98,67.92,3.03,64.89
+1510,FamilyFood Express,23-09-2023,Chicken Breast,4,29.81,119.24,3.64,115.6
+1508,FamilyFood Express,15-02-2024,Pasta,2,21.33,42.66,8.53,34.13
+1505,FamilyFood Express,16-04-2025,Rice,3,22.06,66.18,6.62,59.56
+1502,FamilyFood Express,17-10-2023,Potatoes,5,5.89,29.45,0,29.45
+1496,FamilyFood Express,27-08-2024,Carrots,1,5.97,5.97,0.6,5.37
+1488,FamilyFood Express,18-10-2023,Ground Beef,3,29.56,88.68,2.52,86.16
+1483,FamilyFood Express,30-05-2024,Rice,2,24.94,49.88,7.48,42.4
+1480,FamilyFood Express,23-04-2024,Cereal,5,3.03,15.15,0,15.15
+1478,FamilyFood Express,1/3/2025,Tomatoes,5,28.51,142.55,14.26,128.29
+1475,FamilyFood Express,4/6/2024,Bread,1,25.1,25.1,3.77,21.33
+1474,FamilyFood Express,11/9/2023,Tomatoes,4,17.99,71.96,0,71.96
+1472,FamilyFood Express,8/12/2024,Milk,5,25.44,127.2,3.2,124
+1470,FamilyFood Express,24-08-2024,Tomatoes,1,18.15,18.15,0,18.15
+1464,FamilyFood Express,9/10/2023,Cereal,5,1.66,8.3,1.66,6.64
+1452,FamilyFood Express,4/11/2023,Tomatoes,1,17.53,17.53,2.15,15.38
+1444,FamilyFood Express,11/10/2023,Cereal,5,12.26,61.3,9.19,52.11
+1440,FamilyFood Express,21-02-2025,Salmon,4,6.03,24.12,2.48,21.64
+1439,FamilyFood Express,26-05-2025,Apples,2,21.65,43.3,4.33,38.97
+1436,FamilyFood Express,24-06-2024,Cheese,1,8.94,8.94,0.89,8.05
+1436,FamilyFood Express,12/11/2024,Ground Beef,4,20.71,82.84,16.57,66.27
+1434,FamilyFood Express,15-10-2024,Onions,2,20.84,41.68,8.34,33.34
+1430,FamilyFood Express,22-11-2024,Bananas,2,21.91,43.82,8.76,35.06
+1422,FamilyFood Express,17-11-2023,Salmon,5,15.2,76,15.2,60.8
+1420,FamilyFood Express,28-07-2025,Bread,2,12.1,24.2,2.25,21.95
+1410,FamilyFood Express,30-11-2024,Orange Juice,4,21.36,85.44,17.09,68.35
+1400,FamilyFood Express,11/9/2023,Eggs,3,6.46,19.38,4.24,15.14
+1387,FamilyFood Express,31-12-2024,Eggs,3,25.97,77.91,7.79,70.12
+1379,FamilyFood Express,15-10-2023,Yogurt,2,11.89,23.78,4.76,19.02
+1372,FamilyFood Express,25-03-2024,Tomatoes,3,15.99,47.97,3.84,44.13
+1356,FamilyFood Express,9/6/2024,Cheese,2,12.63,25.26,3.79,21.47
+1349,FamilyFood Express,15-09-2023,Onions,3,7.53,22.59,0,22.59
+1341,FamilyFood Express,15-04-2024,Milk,1,19.69,19.69,1.97,17.72
+1339,FamilyFood Express,23-03-2025,Orange Juice,4,28.69,114.76,17.21,97.55
+1333,FamilyFood Express,5/6/2024,Rice,5,2.37,11.85,1.43,10.42
+1333,FamilyFood Express,1/12/2024,Salmon,1,19.37,19.37,1.94,17.43
+1320,FamilyFood Express,2/6/2025,Yogurt,4,10.1,40.4,6.06,34.34
+1319,FamilyFood Express,1/11/2023,Onions,5,10.96,54.8,8.22,46.58
+1317,FamilyFood Express,10/3/2025,Onions,2,29.69,59.38,8.91,50.47
+1310,FamilyFood Express,14-07-2024,Eggs,4,28.55,114.2,1.38,112.82
+1307,FamilyFood Express,29-07-2024,Tomatoes,2,1.44,2.88,1.03,1.85
+1282,FamilyFood Express,18-10-2023,Yogurt,5,8.22,41.1,4.11,36.99
+1274,FamilyFood Express,21-09-2024,Cereal,1,7.82,7.82,1.17,6.65
+1272,FamilyFood Express,19-05-2024,Ground Beef,2,8.5,17,1.36,15.64
+1266,FamilyFood Express,10/5/2024,Salmon,5,24.42,122.1,24.42,97.68
+1256,FamilyFood Express,9/2/2024,Cereal,3,15.02,45.06,9.01,36.05
+1251,FamilyFood Express,18-01-2024,Bananas,3,9.72,29.16,2.08,27.08
+1243,FamilyFood Express,11/5/2024,Milk,5,22.31,111.55,11.16,100.39
+1241,FamilyFood Express,18-10-2023,Cheese,1,5.04,5.04,0.76,4.28
+1231,FamilyFood Express,6/2/2025,Pasta,3,9.61,28.83,2.88,25.95
+1224,FamilyFood Express,8/10/2024,Orange Juice,3,7.32,21.96,4.29,17.67
+1207,FamilyFood Express,6/2/2025,Potatoes,1,19.02,19.02,3.8,15.22
+1201,FamilyFood Express,12/2/2024,Cereal,4,14.44,57.76,5.78,51.98
+1200,FamilyFood Express,25-10-2024,Cheese,5,20.91,104.55,4.53,100.02
+1197,FamilyFood Express,13-05-2024,Chicken Breast,1,7.62,7.62,1.52,6.1
+1195,FamilyFood Express,23-09-2023,Onions,3,14.85,44.55,2.65,41.9
+1188,FamilyFood Express,16-01-2025,Bananas,4,10.74,42.96,0,42.96
+1187,FamilyFood Express,26-02-2024,Bread,1,25.98,25.98,0,25.98
+1185,FamilyFood Express,12/12/2023,Milk,2,21.3,42.6,4.26,38.34
+1172,FamilyFood Express,22-10-2023,Onions,3,1.13,3.39,2.88,0.51
+1166,FamilyFood Express,11/9/2024,Onions,2,3.74,7.48,1.05,6.43
+1158,FamilyFood Express,1/11/2023,Tomatoes,3,8.35,25.05,2.38,22.67
+1157,FamilyFood Express,23-04-2024,Orange Juice,1,17.86,17.86,1.79,16.07
+1154,FamilyFood Express,2/2/2025,Apples,4,14.54,58.16,11.63,46.53
+1153,FamilyFood Express,5/7/2025,Apples,4,29.31,117.24,17.59,99.65
+1138,FamilyFood Express,23-11-2024,Milk,3,3.76,11.28,2.31,8.97
+1132,FamilyFood Express,19-10-2024,Bread,1,8.6,8.6,0,8.6
+1132,FamilyFood Express,28-01-2025,Bread,2,10.32,20.64,3.32,17.32
+1126,FamilyFood Express,27-08-2024,Bananas,1,10.83,10.83,1.08,9.75
+1108,FamilyFood Express,23-09-2024,Chicken Breast,5,14.65,73.25,0,73.25
+1106,FamilyFood Express,18-03-2025,Onions,1,20.72,20.72,0,20.72
+1104,FamilyFood Express,31-07-2025,Onions,1,2.51,2.51,0.25,2.26
+1104,FamilyFood Express,22-06-2024,Tomatoes,2,29.67,59.34,11.87,47.47
+1100,FamilyFood Express,25-12-2023,Salmon,5,3.26,16.3,3.26,13.04
+1096,FamilyFood Express,6/5/2024,Chicken Breast,5,6.78,33.9,0,33.9
+1090,FamilyFood Express,30-06-2025,Cheese,4,17.15,68.6,13.72,54.88
+1086,FamilyFood Express,10/7/2025,Tomatoes,2,21.68,43.36,0,43.36
+1072,FamilyFood Express,4/2/2025,Chicken Breast,3,15.56,46.68,9.34,37.34
+1058,FamilyFood Express,22-04-2024,Carrots,4,4.21,16.84,2.53,14.31
+1056,FamilyFood Express,16-03-2025,Yogurt,5,19.68,98.4,2.72,95.68
+1053,FamilyFood Express,17-02-2025,Orange Juice,2,18.56,37.12,7.42,29.7
+1049,FamilyFood Express,8/3/2025,Yogurt,3,17.47,52.41,4.75,47.66
+1046,FamilyFood Express,9/3/2024,Pasta,5,17.43,87.15,17.43,69.72
+1043,FamilyFood Express,19-06-2024,Rice,2,5.34,10.68,4.22,6.46
+1042,FamilyFood Express,13-03-2024,Ground Beef,1,9.26,9.26,1.39,7.87
+1040,FamilyFood Express,11/6/2025,Eggs,2,23.49,46.98,3.4,43.58
+1023,FamilyFood Express,18-03-2025,Onions,1,27.53,27.53,4.13,23.4
+1018,FamilyFood Express,29-12-2024,Onions,3,21.63,64.89,12.98,51.91
+1009,FamilyFood Express,14-11-2024,Onions,2,21.02,42.04,4.2,37.84
+1006,FamilyFood Express,30-03-2024,Rice,5,21.95,109.75,0,109.75
